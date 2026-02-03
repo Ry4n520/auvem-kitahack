@@ -22,10 +22,15 @@ if (!fs.existsSync('uploads')) {
     fs.mkdirSync('uploads');
 }
 
+console.log("DEBUG: Env Var Status");
+const apiKey = process.env.GEMINI_API_KEY;
+console.log("- Key exists:", !!apiKey);
+console.log("- Key type:", typeof apiKey);
+console.log("- Key length:", apiKey ? apiKey.length : 0);
+console.log("- Key start:", apiKey ? apiKey.substring(0, 4) + "****" : "N/A");
+
 // Initialize Gemini
-const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-// Respecting user's choice of model, though falling back to 1.5-flash if 2.5 fails is wise.
-// We'll stick to their string but note that PDF support requires 1.5-pro or 1.5-flash.
+const genAI = new GoogleGenerativeAI(apiKey);
 const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
 // Analysis Endpoint (JSON Input)
