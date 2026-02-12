@@ -1,12 +1,12 @@
-version: '3.8'
+# version: "3.8"
 
 services:
   server:
     build: ./server
     ports:
       - "3000:3000"
-    env_file:
-      - ./server/.env
+    # env_file:
+    #   - ./server/.env
     environment:
       - PORT=3000
     volumes:
