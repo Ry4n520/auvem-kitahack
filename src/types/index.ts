@@ -1,4 +1,4 @@
-export type RiskLevel = 'Low' | 'Medium' | 'High';
+export type RiskLevel = 'Low' | 'Medium' | 'High' | 'Critical';
 
 export interface HealthInsight {
   id: string;

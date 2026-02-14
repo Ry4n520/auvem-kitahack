@@ -132,7 +132,7 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
                                 type="file"
                                 ref={fileInputRef}
                                 className="hidden"
-                                accept=".pdf,image/*"
+                                accept=".pdf,image/png,image/jpeg,image/jpg"
                                 onChange={handleFileSelect}
                             />
                             <div className="bg-blue-50 p-4 rounded-full mb-4">
@@ -146,7 +146,7 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
                             ) : (
                                 <div>
                                     <p className="font-medium text-slate-900">Click to Upload Blood Report</p>
-                                    <p className="text-sm text-slate-500 mt-1">Supports PDF, JPG, PNG</p>
+                                    <p className="text-sm text-slate-500 mt-1">Supports PDF & Images (PNG/JPG)</p>
                                 </div>
                             )}
                         </div>

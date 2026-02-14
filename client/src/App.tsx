@@ -60,6 +60,17 @@ function App() {
       {/* Main Dashboard Area */}
       <main className="flex-1 p-6 md:p-8 overflow-y-auto">
         <header className="mb-8">
+          <a
+            href="http://localhost:5173/"
+            className="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-white shadow-sm border border-slate-200 hover:bg-slate-50 hover:shadow transition-all mb-6 group gap-2"
+            title="Go to Home Dashboard"
+          >
+            <img
+              src="/images/house.png"
+              alt="Home"
+              className="w-5 h-5 object-contain opacity-70 group-hover:opacity-100 transition-opacity"
+            />
+          </a>
           <div className="flex items-center gap-3 mb-2">
             <div className="bg-blue-600 p-2 rounded-lg shadow-lg shadow-blue-200">
               <Activity className="w-6 h-6 text-white" />
@@ -67,7 +78,7 @@ function App() {
             <h1 className="text-3xl font-bold text-slate-800 tracking-tight">Blood Lab Analyzer</h1>
           </div>
           <p className="text-slate-500 max-w-2xl">
-            Upload your blood test report or manually enter values to get an instant AI-powered health analysis using Gemini 1.5 Flash.
+            Upload your blood test report or manually enter values to get an instant AI-powered health analysis using Gemini 2.5 Flash.
           </p>
         </header>
 

@@ -1,52 +1,50 @@
+import { useEffect, useState } from 'react';
 import { Card } from '../components/Card';
 import { RiskBadge } from '../components/RiskBadge';
-import type { HealthInsight } from '../types';
+import { getLatestReport, getReport, type Report } from '../lib/api';
 
-type InsightWithImage = HealthInsight & {
-  src: string;
-  alt: string;
-};
-
-const sampleInsights: InsightWithImage[] = [
-  {
-    id: '1',
-    title: 'Vitamin D Level',
-    riskLevel: 'Medium',
-    explanation:
-      'Your vitamin D is slightly below the optimal range. This is common and can be improved with diet and safe sun exposure.',
-    whyItMatters:
-      'Vitamin D supports bone health, immune function, and mood regulation.',
-    category: 'Nutrition',
-    src: '/images/nutrition.png',
-    alt: 'nutrition',
-  },
-  {
-    id: '2',
-    title: 'Cholesterol Profile',
-    riskLevel: 'Low',
-    explanation:
-      'Your total cholesterol, LDL, and HDL are within healthy ranges.',
-    whyItMatters:
-      'Balanced cholesterol supports cardiovascular health and reduces risk of heart disease.',
-    category: 'Heart Health',
-    src: '/images/heart.png',
-    alt: 'heart',
-  },
-  {
-    id: '3',
-    title: 'Blood Sugar (Glucose)',
-    riskLevel: 'Low',
-    explanation:
-      'Your fasting glucose is in the normal range, suggesting good metabolic health.',
-    whyItMatters:
-      'Stable blood sugar helps maintain energy levels and supports long-term metabolic health.',
-    category: 'Metabolism',
-    src: '/images/metabolism.png',
-    alt: 'metabolism',
-  },
-];
+import { useSearchParams } from 'react-router-dom';
 
 export function HealthInsights() {
+  const [report, setReport] = useState<Report | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [searchParams] = useSearchParams();
+  const reportId = searchParams.get('id');
+
+  useEffect(() => {
+    const fetcher = reportId ? () => getReport(reportId) : getLatestReport;
+
+    fetcher()
+      .then(setReport)
+      .catch((err) => console.error(err))
+      .finally(() => setLoading(false));
+  }, [reportId]);
+
+  if (loading) return <div className="p-10 text-center">Loading insights...</div>;
+
+  if (!report) {
+    return (
+      <div className="p-10 text-center border-2 border-dashed border-gray-300 rounded-xl">
+        <h2 className="text-xl font-bold text-gray-700">No Insights Available</h2>
+        <p className="text-gray-500 mt-2">Upload a report to generate insights.</p>
+      </div>
+    );
+  }
+
+  const insights = report.analysis.detailedInsights || [];
+
+  // Maps categories to images (simplified logic)
+  const getIcon = (category: string) => {
+    const cat = category.toLowerCase();
+    if (cat.includes('heart') || cat.includes('cardio')) return '/images/heart.png';
+    if (cat.includes('metabol') || cat.includes('sugar')) return '/images/metabolism.png';
+    if (cat.includes('nutri') || cat.includes('vitamin')) return '/images/nutrition.png';
+    if (cat.includes('immun') || cat.includes('white blood cell')) return '/images/immune.png';
+    if (cat.includes('hormones') || cat.includes('estrogen')) return '/images/hormones.png';
+    if (cat.includes('organ') || cat.includes('liver')) return '/images/organ.png';
+    return '/images/cardiogram.png'; // Default
+  };
+
   return (
     <div className="space-y-10">
       <div className="border-b border-gray-200 pb-8">
@@ -62,38 +60,46 @@ export function HealthInsights() {
         <h2 className="mb-6 font-serif text-xl font-bold text-gray-900">
           Your Report Summary
         </h2>
-        <div className="space-y-6">
-          {sampleInsights.map((insight) => (
-            <Card key={insight.id} className="border-l-4 border-l-primary-500">
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-                <div>
-                  <span className="text-xs font-bold uppercase tracking-wider text-primary-600" >
-                    {insight.category}
-                  </span>
-                  <img src={insight.src} alt={insight.alt} className="w-10 h-10 object-contain" />
-                  <h3 className="mt-1 font-serif text-xl font-bold text-gray-900">
-                    {insight.title}
-                  </h3>
+        {insights.length > 0 ? (
+          <div className="space-y-6">
+            {insights.map((insight, idx) => (
+              <Card key={idx} className="border-l-4 border-l-primary-500">
+                <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                  <div>
+                    <span className="text-xs font-bold uppercase tracking-wider text-primary-600" >
+                      {insight.category}
+                    </span>
+                    <img src={getIcon(insight.category)} alt={insight.category} className="w-10 h-10 object-contain mt-2" />
+                    <h3 className="mt-1 font-serif text-xl font-bold text-gray-900">
+                      {insight.title}
+                    </h3>
+                  </div>
+                  <RiskBadge level={insight.riskLevel} />
                 </div>
-                <RiskBadge level={insight.riskLevel} />
-              </div>
-              <div className="mt-6 space-y-4">
-                <div>
-                  <p className="text-sm font-bold text-gray-800">What we found</p>
-                  <p className="mt-1 text-base font-medium text-gray-700 leading-relaxed">
-                    {insight.explanation}
-                  </p>
+                <div className="mt-6 space-y-4">
+                  <div>
+                    <p className="text-sm font-bold text-gray-800">What we found</p>
+                    <p className="mt-1 text-base font-medium text-gray-700 leading-relaxed">
+                      {insight.explanation}
+                    </p>
+                  </div>
+                  {insight.whyItMatters && (
+                    <div className="rounded-lg bg-gray-50/80 p-4">
+                      <p className="text-sm font-bold text-gray-800">Why it matters</p>
+                      <p className="mt-1 text-base font-medium text-gray-700 leading-relaxed">
+                        {insight.whyItMatters}
+                      </p>
+                    </div>
+                  )}
                 </div>
-                <div className="rounded-lg bg-gray-50/80 p-4">
-                  <p className="text-sm font-bold text-gray-800">Why it matters</p>
-                  <p className="mt-1 text-base font-medium text-gray-700 leading-relaxed">
-                    {insight.whyItMatters}
-                  </p>
-                </div>
-              </div>
-            </Card>
-          ))}
-        </div>
+              </Card>
+            ))}
+          </div>
+        ) : (
+          <div className="p-6 bg-yellow-50 text-yellow-800 rounded-lg">
+            No detailed insights were generated for this report.
+          </div>
+        )}
       </section>
     </div>
   );

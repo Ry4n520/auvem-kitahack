@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Card } from '../components/Card';
+import { getLatestReport, type Report } from '../lib/api';
 
 type TabId = 'diet' | 'exercise' | 'sleep' | 'lifestyle';
 
@@ -10,101 +11,64 @@ const tabs: { id: TabId; label: string; icon: string }[] = [
   { id: 'lifestyle', label: 'Lifestyle', icon: './images/time-management.png' },
 ];
 
-interface SuggestedMeal {
-  name: string;
-  description: string;
-  imageUrl: string;
-  youtubeVideoId: string;
-  benefits: string;
-}
-
-const suggestedMeals: SuggestedMeal[] = [
-  {
-    name: 'Baked Salmon with Vegetables',
-    description: 'Omega-3 rich salmon with roasted broccoli and sweet potato. High in Vitamin D and heart-healthy fats.',
-    imageUrl: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600',
-    youtubeVideoId: 'dNFrnedpnWo',
-    benefits: 'Vitamin D, Omega-3, protein',
-  },
-  {
-    name: 'Hearty Oatmeal with Berries & Nuts',
-    description: 'Steel-cut oats topped with mixed berries, walnuts, and a drizzle of honey. Fiber-packed and blood-sugar friendly.',
-    imageUrl: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600',
-    youtubeVideoId: 'vORxS-o6_Kk',
-    benefits: 'Fiber, vitamins, heart health',
-  },
-  {
-    name: 'Mediterranean Chickpea Bowl',
-    description: 'Chickpeas, quinoa, olives, cucumber, and feta over greens. Full of fiber, protein, and healthy fats.',
-    imageUrl: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600',
-    youtubeVideoId: '8b-5s2tY1Wo',
-    benefits: 'Fiber, plant protein, antioxidants',
-  },
-];
-
-const recommendations: Record<
-  TabId,
-  { title: string; description: string; steps: string[] }[]
-> = {
-  diet: [
-    {
-      title: 'Increase Vitamin D intake',
-      description:
-        'Based on your levels, consider adding vitamin D-rich foods or a supplement (consult your doctor).',
-      steps: [
-        'Eat fatty fish 2–3 times per week (salmon, mackerel)',
-        'Include fortified dairy or plant milk',
-        'Consider 10–15 minutes of midday sun exposure when safe',
-      ],
-    },
-    {
-      title: 'Fiber and heart health',
-      description:
-        'Aim for 25–30g of fiber daily to support cholesterol and digestion.',
-      steps: [
-        'Add oats, legumes, and whole grains to meals',
-        'Snack on nuts, seeds, and vegetables',
-        'Include fruits with skin when possible',
-      ],
-    },
-  ],
-  exercise: [
-    {
-      title: 'Moderate aerobic activity',
-      description: '150 minutes per week of moderate activity supports heart health and metabolism.',
-      steps: [
-        'Walk briskly 30 minutes most days',
-        'Try swimming or cycling 2–3 times per week',
-        'Include light strength training twice per week',
-      ],
-    },
-  ],
-  sleep: [
-    {
-      title: 'Sleep hygiene',
-      description: '7–8 hours of quality sleep supports recovery and metabolic health.',
-      steps: [
-        'Keep a consistent sleep schedule',
-        'Limit screens 1 hour before bed',
-        'Keep your bedroom cool and dark',
-      ],
-    },
-  ],
-  lifestyle: [
-    {
-      title: 'Stress management',
-      description: 'Chronic stress can affect blood markers. Small daily habits help.',
-      steps: [
-        'Practice 5–10 minutes of deep breathing or meditation',
-        'Stay connected with friends and family',
-        'Consider time outdoors when possible',
-      ],
-    },
-  ],
+const getMealImage = (mealName: string): string => {
+  const name = mealName.toLowerCase();
+  
+  // Map meal keywords to their corresponding images
+  if (name.includes('salmon')) return './images/meals/salmon_rice_bowl.jpg';
+  if (name.includes('chicken')) return './images/meals/grilled_chicken_salad.jpg';
+  if (name.includes('oatmeal') || name.includes('berries')) return './images/meals/oatmeal_berries.jpg';
+  if (name.includes('quinoa') || name.includes('stir-fry') || name.includes('bell pepper')) return './images/meals/quinoa_vege.jpg';
+  if (name.includes('yogurt') || name.includes('parfait')) return './images/meals/greek_yogurt.jpg';
+  if (name.includes('shrimp') || name.includes('spinach') || name.includes('omelet')) return './images/meals/shrimp.jpg';
+  if (name.includes('avocado') || name.includes('toast')) return './images/meals/avocado.jpg';
+  if (name.includes('chickpea') || name.includes('chili') || name.includes('stew')) return './images/meals/chickpea.jpg';
+  if (name.includes('tuna') || name.includes('lettuce wrap')) return './images/meals/tuna.jpg';
+  if (name.includes('turkey') || name.includes('cauliflower')) return './images/meals/cauliflower.jpg';
+  if (name.includes('sweet potato') || name.includes('beans')) return './images/meals/sweet_potato.jpg';
+  if (name.includes('tofu') || name.includes('black bean')) return './images/meals/tofu.jpg';
+  if (name.includes('lentil') || name.includes('soup')) return './images/meals/stew.jpg';
+  if (name.includes('egg') || name.includes('brown rice')) return './images/meals/brown_rice.jpg';
+  
+  // Default fallback
+  return "Not Available";
 };
 
 export function DietLifestyle() {
   const [activeTab, setActiveTab] = useState<TabId>('diet');
+  const [report, setReport] = useState<Report | null>(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    getLatestReport()
+      .then(setReport)
+      .catch((err) => console.error(err))
+      .finally(() => setLoading(false));
+  }, []);
+
+  if (loading) return <div className="p-10 text-center">Loading recommendations...</div>;
+
+  if (!report || !report.analysis.dietLifestyle) {
+    // Fallback or empty state if no data
+    return (
+      <div className="p-10 text-center border-2 border-dashed border-gray-300 rounded-xl">
+        <h2 className="text-xl font-bold text-gray-700">No Lifestyle Data Available</h2>
+        <p className="text-gray-500 mt-2">Upload a report to generate personalized diet and lifestyle plans.</p>
+      </div>
+    );
+  }
+
+  const { diet, exercise, sleep, lifestyle } = report.analysis.dietLifestyle;
+
+  // Normalize data for display
+  const recommendations: Record<TabId, any[]> = {
+    diet: diet?.recommendations || [],
+    exercise: exercise || [],
+    sleep: sleep || [],
+    lifestyle: lifestyle || []
+  };
+
+  const meals = diet?.suggestedMeals || [];
 
   return (
     <div className="space-y-10">
@@ -127,11 +91,10 @@ export function DietLifestyle() {
               key={tab.id}
               type="button"
               onClick={() => setActiveTab(tab.id)}
-              className={`flex items-center gap-2 rounded-lg px-5 py-3 text-sm font-bold transition-colors ${
-                activeTab === tab.id
-                  ? 'bg-primary-600 text-white shadow-sm'
-                  : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900'
-              }`}
+              className={`flex items-center gap-2 rounded-lg px-5 py-3 text-sm font-bold transition-colors ${activeTab === tab.id
+                ? 'bg-primary-600 text-white shadow-sm'
+                : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900'
+                }`}
             >
               <img src={tab.icon} alt={tab.label} className="w-5 h-5 object-contain" />
               {tab.label}
@@ -139,21 +102,30 @@ export function DietLifestyle() {
           ))}
         </div>
 
-        {activeTab === 'diet' && (
+        {activeTab === 'diet' && meals.length > 0 && (
           <div className="mt-8">
             <h3 className="mb-6 font-serif text-xl font-bold text-gray-900">
               Suggested Meals
             </h3>
             <div className="space-y-8">
-              {suggestedMeals.map((meal, idx) => (
+              {meals.map((meal: any, idx: number) => (
                 <Card key={idx} className="overflow-hidden border-l-4 border-l-accent-500">
                   <div className="flex flex-col gap-6 lg:flex-row">
-                    <div className="shrink-0 lg:w-80">
-                      <img
-                        src={meal.imageUrl}
-                        alt={meal.name}
-                        className="h-48 w-full object-cover lg:h-56"
-                      />
+                  <div className="shrink-0 lg:w-80 bg-gray-100 flex items-center justify-center rounded-lg overflow-hidden min-h-[200px]">
+                      {getMealImage(meal.name) ? (
+                        <img
+                          src={getMealImage(meal.name)}
+                          alt={meal.name}
+                          className="h-full w-full object-cover"
+                          onError={(e) => {
+                            (e.target as HTMLImageElement).style.display = 'none';
+                            (e.target as HTMLImageElement).nextElementSibling?.removeAttribute('hidden');
+                          }}
+                        />
+                      ) : null}
+                      <span className={`text-gray-400 text-sm font-medium p-8 ${getMealImage(meal.name) ? 'hidden' : ''}`}>
+                        {getMealImage(meal.name) ? 'Image not found' : 'Meal Image Placeholder'}
+                      </span>
                     </div>
                     <div className="flex-1 p-2 lg:p-0">
                       <span className="text-xs font-bold uppercase tracking-wider text-accent-600">
@@ -165,20 +137,10 @@ export function DietLifestyle() {
                       <p className="mt-2 font-medium text-gray-700">
                         {meal.description}
                       </p>
-                      <div className="mt-6">
-                        <p className="mb-2 text-sm font-bold text-gray-800">
-                          How to cook — Video tutorial
-                        </p>
-                        <div className="aspect-video w-full max-w-lg overflow-hidden rounded-lg">
-                          <iframe
-                            src={`https://www.youtube.com/embed/${meal.youtubeVideoId}`}
-                            title={`How to make ${meal.name}`}
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowFullScreen
-                            className="h-full w-full"
-                          />
-                        </div>
-                      </div>
+                      {/* Search query link could go here */}
+                      <p className="mt-4 text-xs text-gray-500">
+                        Tip: Search "{meal.searchQuery || meal.name}" on YouTube for recipes.
+                      </p>
                     </div>
                   </div>
                 </Card>
@@ -188,27 +150,35 @@ export function DietLifestyle() {
         )}
 
         <div className="mt-8 space-y-6">
-          {recommendations[activeTab].map((rec, i) => (
-            <Card key={i} className="border-l-4 border-l-accent-500">
-              <h3 className="font-serif text-xl font-bold text-gray-900">
-                {rec.title}
-              </h3>
-              <p className="mt-3 text-base font-medium text-gray-700 leading-relaxed">
-                {rec.description}
-              </p>
-              <ul className="mt-5 space-y-3">
-                {rec.steps.map((step, j) => (
-                  <li
-                    key={j}
-                    className="flex items-start gap-3 text-base font-medium text-gray-800"
-                  >
-                    <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accent-500" />
-                    {step}
-                  </li>
-                ))}
-              </ul>
-            </Card>
-          ))}
+          {recommendations[activeTab] && recommendations[activeTab].length > 0 ? (
+            recommendations[activeTab].map((rec: any, i: number) => (
+              <Card key={i} className="border-l-4 border-l-accent-500">
+                <h3 className="font-serif text-xl font-bold text-gray-900">
+                  {rec.title}
+                </h3>
+                <p className="mt-3 text-base font-medium text-gray-700 leading-relaxed">
+                  {rec.description}
+                </p>
+                {rec.steps && (
+                  <ul className="mt-5 space-y-3">
+                    {rec.steps.map((step: string, j: number) => (
+                      <li
+                        key={j}
+                        className="flex items-start gap-3 text-base font-medium text-gray-800"
+                      >
+                        <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accent-500" />
+                        {step}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </Card>
+            ))
+          ) : (
+            <div className="p-4 bg-gray-50 text-gray-500 rounded-lg">
+              No specific recommendations for this category.
+            </div>
+          )}
         </div>
       </section>
     </div>

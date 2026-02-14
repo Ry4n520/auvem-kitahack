@@ -1,46 +1,66 @@
+import { useEffect, useState } from 'react';
 import { Card } from '../components/Card';
 import { RiskBadge } from '../components/RiskBadge';
+import { getLatestReport, type Report } from '../lib/api';
 
-const summaryCards = [
-  {
-    id: 'heart',
-    title: 'Heart Health',
-    score: 82,
-    riskLevel: 'Low' as const,
-    icon: '/images/heart.png',
-    description: 'Your cardiovascular markers are within healthy ranges.',
-  },
-  {
-    id: 'nutrition',
-    title: 'Nutrition',
-    score: 75,
-    riskLevel: 'Medium' as const,
-    icon: '/images/nutrition.png',
-    description: 'Consider optimizing vitamin D and B12 intake.',
-  },
-  {
-    id: 'metabolism',
-    title: 'Metabolism',
-    score: 88,
-    riskLevel: 'Low' as const,
-    icon: '/images/metabolism.png',
-    description: 'Metabolic markers suggest good metabolic health.',
-  },
-];
+const categoryIcons: Record<string, string> = {
+  'Nutrition': '/images/nutrition.png',
+  'Heart Health': '/images/heart.png',
+  'Metabolism': '/images/metabolism.png',
+  'Immunity': '/images/immune.png',
+  'Hormones': '/images/dna.png',
+  'Organ Health': '/images/liver.png',
+  'Other': '/images/cardiogram.png'
+};
 
 export function Home() {
-  const overallScore = Math.round(
-    summaryCards.reduce((acc, c) => acc + c.score, 0) / summaryCards.length
-  );
+  const [report, setReport] = useState<Report | null>(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    getLatestReport()
+      .then(setReport)
+      .catch((err) => console.error(err))
+      .finally(() => setLoading(false));
+  }, []);
+
+  if (loading) return <div className="p-10 text-center">Loading health data...</div>;
+
+  if (!report) {
+    return (
+      <div className="p-10 text-center border-2 border-dashed border-gray-300 rounded-xl">
+        <h2 className="text-xl font-bold text-gray-700">No Health Reports Found</h2>
+        <p className="text-gray-500 mt-2">Upload a blood test report or enter data in the Client App to see analysis here.</p>
+        <a href="http://localhost" className="mt-4 inline-block bg-primary-600 text-white px-4 py-2 rounded-lg font-bold">
+          Go to Upload
+        </a>
+      </div>
+    );
+  }
+
+  // Calculate score based on markers status (Mock logic since we don't have a real score model yet)
+  const markers = report.analysis.results;
+  const normalCount = markers.filter(m => m.status === 'Normal').length;
+  const overallScore = Math.round((normalCount / markers.length) * 100) || 0;
+
+  const insights = report.analysis.detailedInsights || [];
+
+  const getIcon = (category: string) => {
+    return categoryIcons[category] || categoryIcons['Other'];
+  };
 
   return (
     <div className="space-y-10">
       <div className="border-b border-gray-200 pb-8">
-        <h1 className="font-serif text-3xl font-bold tracking-tight text-gray-900">
-          Health Overview
-        </h1>
+        <div className="flex items-center">
+          <h1 className="font-serif text-3xl font-bold tracking-tight text-gray-900">
+            VitaSense
+          </h1>
+          <img src="./images/logo.png" alt="Logo" className="w-24 h-24 object-contain" />
+        </div>
+
         <p className="mt-2 text-base font-medium text-gray-600">
-          Your personalized health summary based on your latest reports
+          Your personalized health summary based on your latest report
         </p>
       </div>
 
@@ -52,18 +72,18 @@ export function Home() {
           <div className="flex items-center justify-between">
             <div>
               <p className="text-sm font-bold text-gray-700">
-                Based on your latest blood test analysis
+                Based on analysis from {new Date(report.timestamp).toLocaleDateString()}
               </p>
               <p className="mt-2 font-serif text-5xl font-bold text-gray-900">{overallScore}</p>
               <p className="mt-2 text-base font-medium text-gray-600">
-                Categories: Heart, Nutrition, Metabolism
+                {markers.length} biomarkers analyzed
               </p>
               <p className="mt-1 text-sm font-medium text-gray-500">
-                Last report: Feb 5, 2025
+                Summary: {report.analysis.summary.substring(0, 100)}...
               </p>
             </div>
             <div className="flex h-28 w-28 items-center justify-center rounded-full bg-primary-100 text-5xl">
-              <img src="/images/checked.png" alt="checked" className="w-10 h-10 object-contain"/>
+              <img src="/images/checked.png" alt="checked" className="w-10 h-10 object-contain" />
             </div>
           </div>
         </Card>
@@ -71,31 +91,53 @@ export function Home() {
 
       <section>
         <h2 className="mb-6 font-serif text-xl font-bold text-gray-900">
-          Category Summary
+          Key Insights
         </h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {summaryCards.map((card) => (
-            <Card key={card.id} className="border-l-4 border-l-primary-500 transition-shadow">
-              <div className="flex items-start justify-between">
-              <img
-                src={card.icon}
-                alt={card.title}
-                className="h-10 w-10 object-contain"
-              />
-                <RiskBadge level={card.riskLevel} />
-              </div>
-              <h3 className="mt-4 font-serif text-xl font-bold text-gray-900">
-                {card.title}
-              </h3>
-              <p className="mt-2 font-serif text-4xl font-bold text-gray-900">
-                {card.score}
-              </p>
-              <p className="mt-2 text-base font-medium text-gray-600">
-                {card.description}
-              </p>
-            </Card>
-          ))}
-        </div>
+        {insights.length > 0 ? (
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {insights.slice(0, 3).map((insight: any, idx: number) => (
+              <Card key={idx} className="border-l-4 border-l-primary-500 transition-shadow">
+                <div className="flex items-start justify-between">
+                  <div className="flex items-center gap-2">
+                    <div className="w-8 h-8 rounded-full bg-primary-50 flex items-center justify-center">
+                      <img
+                        src={getIcon(insight.category)}
+                        alt={insight.category}
+                        className="w-5 h-5 object-contain"
+                        onError={(e) => {
+                          (e.target as HTMLImageElement).src = '/images/checklist.png';
+                        }}
+                      />
+                    </div>
+                    <span className="text-xs font-bold uppercase tracking-wider text-primary-600">
+                      {insight.category}
+                    </span>
+                  </div>
+                  <RiskBadge level={insight.riskLevel} />
+                </div>
+                <h3 className="mt-4 font-serif text-xl font-bold text-gray-900">
+                  {insight.title}
+                </h3>
+                <p className="mt-2 text-base font-medium text-gray-600 line-clamp-3">
+                  {insight.simplifiedExplanation || insight.explanation}
+                </p>
+              </Card>
+            ))}
+          </div>
+        ) : (
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {/* Fallback to show markers if no detailed insights */}
+            {markers.slice(0, 3).map((marker, idx) => (
+              <Card key={idx} className="border-l-4 border-l-gray-300">
+                <div className="flex justify-between">
+                  <h3 className="font-bold text-gray-900">{marker.name}</h3>
+                  <span className="text-sm font-medium">{marker.status}</span>
+                </div>
+                <p className="mt-2 text-gray-600 line-clamp-3">{marker.analysis}</p>
+              </Card>
+            ))}
+          </div>
+        )}
       </section>
     </div>
   );
