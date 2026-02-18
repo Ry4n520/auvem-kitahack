@@ -1,0 +1,3346 @@
+{
+  "reports": [
+    {
+      "id": "1771388037003",
+      "timestamp": "2026-02-18T04:13:57.003Z",
+      "type": "PDF Upload",
+      "extracted_markers": [
+        {
+          "id": "HGB",
+          "name": "Hemoglobin",
+          "value": 14.5,
+          "unit": "g/dL",
+          "range": {
+            "min": 13,
+            "max": 16.5
+          }
+        },
+        {
+          "id": "RBC",
+          "name": "RBC Count",
+          "value": 4.79,
+          "unit": "million/cmm",
+          "range": {
+            "min": 4.5,
+            "max": 5.5
+          }
+        },
+        {
+          "id": "HCT",
+          "name": "Hematocrit",
+          "value": 43.3,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 49
+          }
+        },
+        {
+          "id": "MCV",
+          "name": "MCV",
+          "value": 90.3,
+          "unit": "fL",
+          "range": {
+            "min": 83,
+            "max": 101
+          }
+        },
+        {
+          "id": "MCH",
+          "name": "MCH",
+          "value": 30.2,
+          "unit": "pg",
+          "range": {
+            "min": 27.1,
+            "max": 32.5
+          }
+        },
+        {
+          "id": "MCHC",
+          "name": "MCHC",
+          "value": 33.4,
+          "unit": "g/dL",
+          "range": {
+            "min": 32.5,
+            "max": 36.7
+          }
+        },
+        {
+          "id": "RDW",
+          "name": "RDW CV",
+          "value": 13.6,
+          "unit": "%",
+          "range": {
+            "min": 11.6,
+            "max": 14
+          }
+        },
+        {
+          "id": "WBC",
+          "name": "WBC Count",
+          "value": 10570,
+          "unit": "/cmm",
+          "range": {
+            "min": 4000,
+            "max": 10000
+          }
+        },
+        {
+          "id": "NEUT_P",
+          "name": "Neutrophils %",
+          "value": 73,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 80
+          }
+        },
+        {
+          "id": "LYMPH_P",
+          "name": "Lymphocytes %",
+          "value": 19,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 40
+          }
+        },
+        {
+          "id": "EOS_P",
+          "name": "Eosinophils %",
+          "value": 2,
+          "unit": "%",
+          "range": {
+            "min": 1,
+            "max": 6
+          }
+        },
+        {
+          "id": "MONO_P",
+          "name": "Monocytes %",
+          "value": 6,
+          "unit": "%",
+          "range": {
+            "min": 2,
+            "max": 10
+          }
+        },
+        {
+          "id": "BASO_P",
+          "name": "Basophils %",
+          "value": 0,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "NEUT_A",
+          "name": "Neutrophils Absolute",
+          "value": 7716,
+          "unit": "/cmm",
+          "range": {
+            "min": 2000,
+            "max": 6700
+          }
+        },
+        {
+          "id": "LYMPH_A",
+          "name": "Lymphocytes Absolute",
+          "value": 2008,
+          "unit": "/cmm",
+          "range": {
+            "min": 1100,
+            "max": 3300
+          }
+        },
+        {
+          "id": "EOS_A",
+          "name": "Eosinophils Absolute",
+          "value": 211,
+          "unit": "/cmm",
+          "range": {
+            "min": 0,
+            "max": 400
+          }
+        },
+        {
+          "id": "MONO_A",
+          "name": "Monocytes Absolute",
+          "value": 634,
+          "unit": "/cmm",
+          "range": {
+            "min": 200,
+            "max": 700
+          }
+        },
+        {
+          "id": "BASO_A",
+          "name": "Basophils Absolute",
+          "value": 0,
+          "unit": "/cmm",
+          "range": {
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "id": "PLT",
+          "name": "Platelet Count",
+          "value": 150000,
+          "unit": "/cmm",
+          "range": {
+            "min": 150000,
+            "max": 410000
+          }
+        },
+        {
+          "id": "MPV",
+          "name": "MPV",
+          "value": 14,
+          "unit": "fL",
+          "range": {
+            "min": 7.5,
+            "max": 10.3
+          }
+        },
+        {
+          "id": "ESR",
+          "name": "ESR",
+          "value": 7,
+          "unit": "mm/1hr",
+          "range": {
+            "min": 0,
+            "max": 14
+          }
+        },
+        {
+          "id": "CHOLESTEROL",
+          "name": "Cholesterol",
+          "value": 189,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 199
+          }
+        },
+        {
+          "id": "TRIGLYCERIDE",
+          "name": "Triglyceride",
+          "value": 168,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 149
+          }
+        },
+        {
+          "id": "HDL",
+          "name": "HDL Cholesterol",
+          "value": 60,
+          "unit": "mg/dL",
+          "range": {
+            "min": 40,
+            "max": 60
+          }
+        },
+        {
+          "id": "LDL",
+          "name": "Direct LDL",
+          "value": 100.39,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 99
+          }
+        },
+        {
+          "id": "VLDL",
+          "name": "VLDL",
+          "value": 33.6,
+          "unit": "mg/dL",
+          "range": {
+            "min": 15,
+            "max": 35
+          }
+        },
+        {
+          "id": "CHOL_HDL_RATIO",
+          "name": "CHOL/HDL Ratio",
+          "value": 3.1,
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 5
+          }
+        },
+        {
+          "id": "LDL_HDL_RATIO",
+          "name": "LDL/HDL Ratio",
+          "value": 1.7,
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 3.5
+          }
+        },
+        {
+          "id": "FBS",
+          "name": "Fasting Blood Sugar",
+          "value": 141,
+          "unit": "mg/dL",
+          "range": {
+            "min": 74,
+            "max": 106
+          }
+        },
+        {
+          "id": "HBA1C",
+          "name": "HbA1c",
+          "value": 7.1,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 5.6
+          }
+        },
+        {
+          "id": "MBG",
+          "name": "Mean Blood Glucose",
+          "value": 157.07,
+          "unit": "mg/dL",
+          "range": {
+            "min": null,
+            "max": null
+          }
+        },
+        {
+          "id": "T3",
+          "name": "T3 - Triiodothyronine",
+          "value": 1.01,
+          "unit": "ng/mL",
+          "range": {
+            "min": 0.58,
+            "max": 1.59
+          }
+        },
+        {
+          "id": "T4",
+          "name": "T4 - Thyroxine",
+          "value": 7.84,
+          "unit": "mg/mL",
+          "range": {
+            "min": 4.87,
+            "max": 11.72
+          }
+        },
+        {
+          "id": "TSH",
+          "name": "TSH - Thyroid Stimulating Hormone",
+          "value": 0.8199,
+          "unit": "microIU/mL",
+          "range": {
+            "min": 0.35,
+            "max": 4.94
+          }
+        },
+        {
+          "id": "MICROALBUMIN",
+          "name": "Microalbumin (per urine volume)",
+          "value": 10.5,
+          "unit": "mg/L",
+          "range": {
+            "min": 0,
+            "max": 16.7
+          }
+        },
+        {
+          "id": "TOTAL_PROTEIN",
+          "name": "Total Protein",
+          "value": 7,
+          "unit": "g/dL",
+          "range": {
+            "min": 6.3,
+            "max": 8.2
+          }
+        },
+        {
+          "id": "ALBUMIN",
+          "name": "Albumin",
+          "value": 4.2,
+          "unit": "g/dL",
+          "range": {
+            "min": 3.5,
+            "max": 5
+          }
+        },
+        {
+          "id": "GLOBULIN",
+          "name": "Globulin",
+          "value": 2.8,
+          "unit": "g/dL",
+          "range": {
+            "min": 2.3,
+            "max": 3.5
+          }
+        },
+        {
+          "id": "AG_RATIO",
+          "name": "A/G Ratio",
+          "value": 1.5,
+          "unit": "",
+          "range": {
+            "min": 1.3,
+            "max": 1.7
+          }
+        },
+        {
+          "id": "TBIL",
+          "name": "Total Bilirubin",
+          "value": 0.7,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0.2,
+            "max": 1.3
+          }
+        },
+        {
+          "id": "CBIL",
+          "name": "Conjugated Bilirubin",
+          "value": 0.3,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 0.3
+          }
+        },
+        {
+          "id": "UCBIL",
+          "name": "Unconjugated Bilirubin",
+          "value": 0.2,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 1.1
+          }
+        },
+        {
+          "id": "DBIL",
+          "name": "Delta Bilirubin",
+          "value": 0.2,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 0.2
+          }
+        },
+        {
+          "id": "IRON",
+          "name": "Iron",
+          "value": 103,
+          "unit": "micro g/dL",
+          "range": {
+            "min": 49,
+            "max": 181
+          }
+        },
+        {
+          "id": "TIBC",
+          "name": "Total Iron Binding Capacity (TIBC)",
+          "value": 352,
+          "unit": "",
+          "range": {
+            "min": 261,
+            "max": 462
+          }
+        },
+        {
+          "id": "TRANSFERRIN_SAT",
+          "name": "Transferrin Saturation",
+          "value": 29.26,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 50
+          }
+        },
+        {
+          "id": "HOMOCYSTEINE",
+          "name": "Homocysteine, Serum",
+          "value": 23.86,
+          "unit": "micromol/L",
+          "range": {
+            "min": 6,
+            "max": 14.8
+          }
+        },
+        {
+          "id": "CREATININE",
+          "name": "Creatinine, Serum",
+          "value": 0.83,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0.66,
+            "max": 1.25
+          }
+        },
+        {
+          "id": "UREA",
+          "name": "Urea",
+          "value": 18,
+          "unit": "mg/dL",
+          "range": {
+            "min": 19.3,
+            "max": 43
+          }
+        },
+        {
+          "id": "BUN",
+          "name": "Blood Urea Nitrogen",
+          "value": 8.41,
+          "unit": "mg/dL",
+          "range": {
+            "min": 9,
+            "max": 20
+          }
+        },
+        {
+          "id": "URIC_ACID",
+          "name": "Uric Acid",
+          "value": 4.9,
+          "unit": "mg/dL",
+          "range": {
+            "min": 3.5,
+            "max": 8.5
+          }
+        },
+        {
+          "id": "CALCIUM",
+          "name": "Calcium",
+          "value": 9.1,
+          "unit": "mg/dL",
+          "range": {
+            "min": 8.4,
+            "max": 10.2
+          }
+        },
+        {
+          "id": "SGPT",
+          "name": "SGPT",
+          "value": 48,
+          "unit": "U/L",
+          "range": {
+            "min": 0,
+            "max": 50
+          }
+        },
+        {
+          "id": "SGOT",
+          "name": "SGOT",
+          "value": 27,
+          "unit": "U/L",
+          "range": {
+            "min": 17,
+            "max": 59
+          }
+        },
+        {
+          "id": "SODIUM",
+          "name": "Sodium (Na+)",
+          "value": 143,
+          "unit": "mmol/L",
+          "range": {
+            "min": 136,
+            "max": 145
+          }
+        },
+        {
+          "id": "POTASSIUM",
+          "name": "Potassium (K+)",
+          "value": 4.9,
+          "unit": "mmol/L",
+          "range": {
+            "min": 3.5,
+            "max": 5.1
+          }
+        },
+        {
+          "id": "CHLORIDE",
+          "name": "Chloride (Cl-)",
+          "value": 105,
+          "unit": "mmol/L",
+          "range": {
+            "min": 98,
+            "max": 107
+          }
+        },
+        {
+          "id": "VITAMIN_D",
+          "name": "25(OH) Vitamin D",
+          "value": 8.98,
+          "unit": "ng/mL",
+          "range": {
+            "min": 10,
+            "max": 30
+          }
+        },
+        {
+          "id": "VITAMIN_B12",
+          "name": "Vitamin B12",
+          "value": 148,
+          "unit": "pg/mL",
+          "range": {
+            "min": 187,
+            "max": 833
+          }
+        },
+        {
+          "id": "PSA",
+          "name": "PSA-Prostate Specific Antigen, Total",
+          "value": 0.573,
+          "unit": "ng/mL",
+          "range": {
+            "min": 0,
+            "max": 4
+          }
+        },
+        {
+          "id": "IGE",
+          "name": "IgE",
+          "value": 492.3,
+          "unit": "IU/mL",
+          "range": {
+            "min": 0,
+            "max": 87
+          }
+        },
+        {
+          "id": "HIV",
+          "name": "HIV I & II Ab/Ag",
+          "value": 0.07,
+          "unit": "S/Co",
+          "range": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "id": "HBSAG",
+          "name": "HBsAg",
+          "value": 0.29,
+          "unit": "S/Co",
+          "range": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "id": "HBA1_ELEC",
+          "name": "Hb AL % (Electrophoresis)",
+          "value": 84.4,
+          "unit": "%",
+          "range": {
+            "min": 96.8,
+            "max": 97.8
+          }
+        },
+        {
+          "id": "HBA2_ELEC",
+          "name": "Hb A2 % (Electrophoresis)",
+          "value": 2.8,
+          "unit": "%",
+          "range": {
+            "min": 2.2,
+            "max": 3.2
+          }
+        },
+        {
+          "id": "P2_PEAK",
+          "name": "P2 Peak %",
+          "value": 5.5,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 10
+          }
+        },
+        {
+          "id": "P3_PEAK",
+          "name": "P3 Peak %",
+          "value": 5.2,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 10
+          }
+        },
+        {
+          "id": "F_HB",
+          "name": "Foetal Hb %",
+          "value": 0.3,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "id": "URINE_GLUCOSE",
+          "name": "Urine Glucose",
+          "value": "Present (+)",
+          "unit": "",
+          "range": {
+            "min": null,
+            "max": null
+          }
+        },
+        {
+          "id": "URINE_PH",
+          "name": "Urine pH",
+          "value": 6,
+          "unit": "",
+          "range": {
+            "min": 4.6,
+            "max": 8
+          }
+        },
+        {
+          "id": "URINE_SG",
+          "name": "Urine Specific Gravity",
+          "value": 1.03,
+          "unit": "",
+          "range": {
+            "min": 1.005,
+            "max": 1.03
+          }
+        },
+        {
+          "id": "URINE_PROTEIN",
+          "name": "Urine Protein",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "min": null,
+            "max": null
+          }
+        },
+        {
+          "id": "URINE_PUS_CELLS",
+          "name": "Urine Pus Cells",
+          "value": "1-2",
+          "unit": "/hpf",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "URINE_RBC",
+          "name": "Urine Red Cells",
+          "value": "Nil",
+          "unit": "/hpf",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "URINE_EPITHELIAL_CELLS",
+          "name": "Urine Epithelial Cells",
+          "value": "1-2",
+          "unit": "/hpf",
+          "range": {
+            "min": 0,
+            "max": 5
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "Your tests indicate **uncontrolled diabetes** with a **Fasting Blood Sugar** of **141 mg/dL** and **HbA1c** of **7.10%**. You also have significant **Vitamin D deficiency** (**8.98 ng/mL**), **low Vitamin B12** (**<148 pg/mL**), and **elevated Homocysteine** (**23.86 micromol/L**), which are important for nerve and heart health. Additionally, **Total WBC** is **high** at **10570 /cmm** with **elevated IgE** at **492.30 IU/mL**, possibly indicating an infection or allergic response.",
+        "results": [
+          {
+            "name": "Hemoglobin",
+            "status": "Normal",
+            "analysis": "Hemoglobin levels are within the healthy range, indicating adequate oxygen-carrying capacity in your blood.",
+            "value": 14.5,
+            "unit": "g/dL",
+            "range": {
+              "min": 13,
+              "max": 16.5
+            }
+          },
+          {
+            "name": "RBC Count",
+            "status": "Normal",
+            "analysis": "Your red blood cell count is within the normal limits.",
+            "value": 4.79,
+            "unit": "million/cmm",
+            "range": {
+              "min": 4.5,
+              "max": 5.5
+            }
+          },
+          {
+            "name": "Hematocrit",
+            "status": "Normal",
+            "analysis": "The percentage of red blood cells in your blood is normal.",
+            "value": 43.3,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 49
+            }
+          },
+          {
+            "name": "MCV",
+            "status": "Normal",
+            "analysis": "The average size of your red blood cells is normal, indicating no common types of anemia based on cell size.",
+            "value": 90.3,
+            "unit": "fL",
+            "range": {
+              "min": 83,
+              "max": 101
+            }
+          },
+          {
+            "name": "MCH",
+            "status": "Normal",
+            "analysis": "The average amount of hemoglobin in your red blood cells is normal.",
+            "value": 30.2,
+            "unit": "pg",
+            "range": {
+              "min": 27.1,
+              "max": 32.5
+            }
+          },
+          {
+            "name": "MCHC",
+            "status": "Normal",
+            "analysis": "The average concentration of hemoglobin in your red blood cells is normal.",
+            "value": 33.4,
+            "unit": "g/dL",
+            "range": {
+              "min": 32.5,
+              "max": 36.7
+            }
+          },
+          {
+            "name": "RDW CV",
+            "status": "Normal",
+            "analysis": "The variation in the size of your red blood cells is normal.",
+            "value": 13.6,
+            "unit": "%",
+            "range": {
+              "min": 11.6,
+              "max": 14
+            }
+          },
+          {
+            "name": "WBC Count",
+            "status": "High",
+            "analysis": "Your total white blood cell count is slightly elevated, which can indicate your body is fighting an infection, inflammation, or stress.",
+            "value": 10570,
+            "unit": "/cmm",
+            "range": {
+              "min": 4000,
+              "max": 10000
+            }
+          },
+          {
+            "name": "Neutrophils %",
+            "status": "Normal",
+            "analysis": "The percentage of neutrophils, a type of white blood cell, is within the normal range.",
+            "value": 73,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 80
+            }
+          },
+          {
+            "name": "Lymphocytes %",
+            "status": "Low",
+            "analysis": "The percentage of lymphocytes is slightly below the normal range, often seen when other white blood cells (like neutrophils) are elevated, leading to a relative decrease.",
+            "value": 19,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 40
+            }
+          },
+          {
+            "name": "Eosinophils %",
+            "status": "Normal",
+            "analysis": "The percentage of eosinophils, a type of white blood cell often associated with allergies or parasitic infections, is normal.",
+            "value": 2,
+            "unit": "%",
+            "range": {
+              "min": 1,
+              "max": 6
+            }
+          },
+          {
+            "name": "Monocytes %",
+            "status": "Normal",
+            "analysis": "The percentage of monocytes, involved in immune response and fighting chronic infections, is normal.",
+            "value": 6,
+            "unit": "%",
+            "range": {
+              "min": 2,
+              "max": 10
+            }
+          },
+          {
+            "name": "Basophils %",
+            "status": "Normal",
+            "analysis": "The percentage of basophils, involved in allergic reactions, is normal.",
+            "value": 0,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Neutrophils Absolute",
+            "status": "High",
+            "analysis": "The absolute count of neutrophils is elevated, consistent with the high total WBC, suggesting a possible infection or inflammation.",
+            "value": 7716,
+            "unit": "/cmm",
+            "range": {
+              "min": 2000,
+              "max": 6700
+            }
+          },
+          {
+            "name": "Lymphocytes Absolute",
+            "status": "Normal",
+            "analysis": "Despite the low percentage, your absolute lymphocyte count is within the healthy range.",
+            "value": 2008,
+            "unit": "/cmm",
+            "range": {
+              "min": 1100,
+              "max": 3300
+            }
+          },
+          {
+            "name": "Eosinophils Absolute",
+            "status": "Normal",
+            "analysis": "Your absolute eosinophil count is normal.",
+            "value": 211,
+            "unit": "/cmm",
+            "range": {
+              "min": 0,
+              "max": 400
+            }
+          },
+          {
+            "name": "Monocytes Absolute",
+            "status": "Normal",
+            "analysis": "Your absolute monocyte count is normal.",
+            "value": 634,
+            "unit": "/cmm",
+            "range": {
+              "min": 200,
+              "max": 700
+            }
+          },
+          {
+            "name": "Basophils Absolute",
+            "status": "Normal",
+            "analysis": "Your absolute basophil count is normal.",
+            "value": 0,
+            "unit": "/cmm",
+            "range": {
+              "min": 0,
+              "max": 100
+            }
+          },
+          {
+            "name": "Platelet Count",
+            "status": "Normal",
+            "analysis": "Your platelet count is at the lower end of the normal range, indicating adequate cells for blood clotting.",
+            "value": 150000,
+            "unit": "/cmm",
+            "range": {
+              "min": 150000,
+              "max": 410000
+            }
+          },
+          {
+            "name": "MPV",
+            "status": "High",
+            "analysis": "Your Mean Platelet Volume (MPV) is elevated, meaning your platelets are larger than average. This can indicate increased platelet turnover, where your body is producing more new platelets.",
+            "value": 14,
+            "unit": "fL",
+            "range": {
+              "min": 7.5,
+              "max": 10.3
+            }
+          },
+          {
+            "name": "ESR",
+            "status": "Normal",
+            "analysis": "Your Erythrocyte Sedimentation Rate is normal, which is a good sign as it is a non-specific marker for inflammation.",
+            "value": 7,
+            "unit": "mm/1hr",
+            "range": {
+              "min": 0,
+              "max": 14
+            }
+          },
+          {
+            "name": "Cholesterol",
+            "status": "Normal",
+            "analysis": "Your total cholesterol is at a desirable level, which is good for cardiovascular health.",
+            "value": 189,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 199
+            }
+          },
+          {
+            "name": "Triglyceride",
+            "status": "High",
+            "analysis": "Your triglyceride level is borderline high, which can increase the risk of heart disease and pancreatitis if very high.",
+            "value": 168,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 149
+            }
+          },
+          {
+            "name": "HDL Cholesterol",
+            "status": "Normal",
+            "analysis": "Your 'good' cholesterol (HDL) is at an optimal level, which helps protect against heart disease.",
+            "value": 60,
+            "unit": "mg/dL",
+            "range": {
+              "min": 40,
+              "max": 60
+            }
+          },
+          {
+            "name": "Direct LDL",
+            "status": "High",
+            "analysis": "Your 'bad' cholesterol (LDL) is slightly above the optimal level. While not significantly high, keeping it below 100 mg/dL is ideal for reducing cardiovascular risk, especially given other risk factors.",
+            "value": 100.39,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 99
+            }
+          },
+          {
+            "name": "VLDL",
+            "status": "Normal",
+            "analysis": "Your VLDL levels are within the normal range, but at the higher end, consistent with borderline high triglycerides.",
+            "value": 33.6,
+            "unit": "mg/dL",
+            "range": {
+              "min": 15,
+              "max": 35
+            }
+          },
+          {
+            "name": "CHOL/HDL Ratio",
+            "status": "Normal",
+            "analysis": "This ratio, indicating overall cholesterol balance, is within a healthy range.",
+            "value": 3.1,
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 5
+            }
+          },
+          {
+            "name": "LDL/HDL Ratio",
+            "status": "Normal",
+            "analysis": "This ratio, also indicating cholesterol balance, is within a healthy range.",
+            "value": 1.7,
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 3.5
+            }
+          },
+          {
+            "name": "Fasting Blood Sugar",
+            "status": "High",
+            "analysis": "Your fasting blood sugar is elevated, which is indicative of diabetes.",
+            "value": 141,
+            "unit": "mg/dL",
+            "range": {
+              "min": 74,
+              "max": 106
+            }
+          },
+          {
+            "name": "HbA1c",
+            "status": "High",
+            "analysis": "Your HbA1c is elevated, indicating an average blood glucose level over the past 2-3 months consistent with uncontrolled diabetes. A value above 7.0% suggests poor control for a diabetic patient.",
+            "value": 7.1,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 5.6
+            }
+          },
+          {
+            "name": "Mean Blood Glucose",
+            "status": "High",
+            "analysis": "This is a calculated estimate of your average blood glucose based on your HbA1c, confirming elevated blood sugar over time.",
+            "value": 157.07,
+            "unit": "mg/dL",
+            "range": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "name": "T3 - Triiodothyronine",
+            "status": "Normal",
+            "analysis": "Your T3 hormone levels are normal.",
+            "value": 1.01,
+            "unit": "ng/mL",
+            "range": {
+              "min": 0.58,
+              "max": 1.59
+            }
+          },
+          {
+            "name": "T4 - Thyroxine",
+            "status": "Normal",
+            "analysis": "Your T4 hormone levels are normal.",
+            "value": 7.84,
+            "unit": "mg/mL",
+            "range": {
+              "min": 4.87,
+              "max": 11.72
+            }
+          },
+          {
+            "name": "TSH - Thyroid Stimulating Hormone",
+            "status": "Normal",
+            "analysis": "Your TSH level is normal, suggesting healthy thyroid gland function.",
+            "value": 0.8199,
+            "unit": "microIU/mL",
+            "range": {
+              "min": 0.35,
+              "max": 4.94
+            }
+          },
+          {
+            "name": "Microalbumin (per urine volume)",
+            "status": "Normal",
+            "analysis": "Your urine microalbumin level is normal, which is good as elevated levels can be an early sign of kidney damage, especially important given your diabetes diagnosis.",
+            "value": 10.5,
+            "unit": "mg/L",
+            "range": {
+              "min": 0,
+              "max": 16.7
+            }
+          },
+          {
+            "name": "Total Protein",
+            "status": "Normal",
+            "analysis": "Your total protein levels in blood are normal.",
+            "value": 7,
+            "unit": "g/dL",
+            "range": {
+              "min": 6.3,
+              "max": 8.2
+            }
+          },
+          {
+            "name": "Albumin",
+            "status": "Normal",
+            "analysis": "Your albumin levels, crucial for maintaining fluid balance and transporting substances, are normal.",
+            "value": 4.2,
+            "unit": "g/dL",
+            "range": {
+              "min": 3.5,
+              "max": 5
+            }
+          },
+          {
+            "name": "Globulin",
+            "status": "Normal",
+            "analysis": "Your globulin levels, involved in immunity and other functions, are normal.",
+            "value": 2.8,
+            "unit": "g/dL",
+            "range": {
+              "min": 2.3,
+              "max": 3.5
+            }
+          },
+          {
+            "name": "A/G Ratio",
+            "status": "Normal",
+            "analysis": "Your albumin-to-globulin ratio is normal.",
+            "value": 1.5,
+            "unit": "",
+            "range": {
+              "min": 1.3,
+              "max": 1.7
+            }
+          },
+          {
+            "name": "Total Bilirubin",
+            "status": "Normal",
+            "analysis": "Your total bilirubin is normal, indicating healthy liver function regarding bilirubin processing.",
+            "value": 0.7,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0.2,
+              "max": 1.3
+            }
+          },
+          {
+            "name": "Conjugated Bilirubin",
+            "status": "Normal",
+            "analysis": "Your conjugated bilirubin is at the upper limit of normal, but still within range.",
+            "value": 0.3,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 0.3
+            }
+          },
+          {
+            "name": "Unconjugated Bilirubin",
+            "status": "Normal",
+            "analysis": "Your unconjugated bilirubin is normal.",
+            "value": 0.2,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 1.1
+            }
+          },
+          {
+            "name": "Delta Bilirubin",
+            "status": "Normal",
+            "analysis": "Your delta bilirubin is at the upper limit of normal, but still within range.",
+            "value": 0.2,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 0.2
+            }
+          },
+          {
+            "name": "Iron",
+            "status": "Normal",
+            "analysis": "Your serum iron level is within the healthy range.",
+            "value": 103,
+            "unit": "micro g/dL",
+            "range": {
+              "min": 49,
+              "max": 181
+            }
+          },
+          {
+            "name": "Total Iron Binding Capacity (TIBC)",
+            "status": "Normal",
+            "analysis": "Your TIBC, a measure of the blood's capacity to bind iron with transferrin, is normal.",
+            "value": 352,
+            "unit": "",
+            "range": {
+              "min": 261,
+              "max": 462
+            }
+          },
+          {
+            "name": "Transferrin Saturation",
+            "status": "Normal",
+            "analysis": "Your transferrin saturation, indicating how much iron is bound in your blood, is normal.",
+            "value": 29.26,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 50
+            }
+          },
+          {
+            "name": "Homocysteine, Serum",
+            "status": "High",
+            "analysis": "Your homocysteine level is elevated. High levels can increase the risk of cardiovascular disease, and are often associated with deficiencies in B vitamins like B12 and folate.",
+            "value": 23.86,
+            "unit": "micromol/L",
+            "range": {
+              "min": 6,
+              "max": 14.8
+            }
+          },
+          {
+            "name": "Creatinine, Serum",
+            "status": "Normal",
+            "analysis": "Your creatinine level is normal, suggesting healthy kidney function.",
+            "value": 0.83,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0.66,
+              "max": 1.25
+            }
+          },
+          {
+            "name": "Urea",
+            "status": "Low",
+            "analysis": "Your urea level is slightly low. While less common, this can sometimes be seen with low protein intake, overhydration, or certain liver conditions, though your liver enzymes are normal.",
+            "value": 18,
+            "unit": "mg/dL",
+            "range": {
+              "min": 19.3,
+              "max": 43
+            }
+          },
+          {
+            "name": "Blood Urea Nitrogen",
+            "status": "Low",
+            "analysis": "Your BUN level is slightly low, consistent with your low urea result. This is usually not clinically concerning in isolation but warrants review if other symptoms are present.",
+            "value": 8.41,
+            "unit": "mg/dL",
+            "range": {
+              "min": 9,
+              "max": 20
+            }
+          },
+          {
+            "name": "Uric Acid",
+            "status": "Normal",
+            "analysis": "Your uric acid level is normal.",
+            "value": 4.9,
+            "unit": "mg/dL",
+            "range": {
+              "min": 3.5,
+              "max": 8.5
+            }
+          },
+          {
+            "name": "Calcium",
+            "status": "Normal",
+            "analysis": "Your blood calcium level is normal.",
+            "value": 9.1,
+            "unit": "mg/dL",
+            "range": {
+              "min": 8.4,
+              "max": 10.2
+            }
+          },
+          {
+            "name": "SGPT",
+            "status": "Normal",
+            "analysis": "Your SGPT (ALT) is normal, indicating healthy liver function.",
+            "value": 48,
+            "unit": "U/L",
+            "range": {
+              "min": 0,
+              "max": 50
+            }
+          },
+          {
+            "name": "SGOT",
+            "status": "Normal",
+            "analysis": "Your SGOT (AST) is normal, also indicating healthy liver function.",
+            "value": 27,
+            "unit": "U/L",
+            "range": {
+              "min": 17,
+              "max": 59
+            }
+          },
+          {
+            "name": "Sodium (Na+)",
+            "status": "Normal",
+            "analysis": "Your sodium level is normal.",
+            "value": 143,
+            "unit": "mmol/L",
+            "range": {
+              "min": 136,
+              "max": 145
+            }
+          },
+          {
+            "name": "Potassium (K+)",
+            "status": "Normal",
+            "analysis": "Your potassium level is normal.",
+            "value": 4.9,
+            "unit": "mmol/L",
+            "range": {
+              "min": 3.5,
+              "max": 5.1
+            }
+          },
+          {
+            "name": "Chloride (Cl-)",
+            "status": "Normal",
+            "analysis": "Your chloride level is normal.",
+            "value": 105,
+            "unit": "mmol/L",
+            "range": {
+              "min": 98,
+              "max": 107
+            }
+          },
+          {
+            "name": "25(OH) Vitamin D",
+            "status": "Low",
+            "analysis": "Your Vitamin D level is deficient, which is very common. Low Vitamin D can impact bone health, immune function, mood, and potentially increase risk for several chronic diseases.",
+            "value": 8.98,
+            "unit": "ng/mL",
+            "range": {
+              "min": 10,
+              "max": 30
+            }
+          },
+          {
+            "name": "Vitamin B12",
+            "status": "Low",
+            "analysis": "Your Vitamin B12 level is low. This is important for nerve function, red blood cell formation, and DNA synthesis. Deficiency can lead to anemia, fatigue, and neurological symptoms.",
+            "value": 148,
+            "unit": "pg/mL",
+            "range": {
+              "min": 187,
+              "max": 833
+            }
+          },
+          {
+            "name": "PSA-Prostate Specific Antigen, Total",
+            "status": "Normal",
+            "analysis": "Your PSA level is normal for your age, indicating no current signs of prostate issues.",
+            "value": 0.573,
+            "unit": "ng/mL",
+            "range": {
+              "min": 0,
+              "max": 4
+            }
+          },
+          {
+            "name": "IgE",
+            "status": "High",
+            "analysis": "Your IgE level is significantly elevated. This typically indicates an allergic predisposition (atopy) or a current allergic reaction, or possibly a parasitic infection.",
+            "value": 492.3,
+            "unit": "IU/mL",
+            "range": {
+              "min": 0,
+              "max": 87
+            }
+          },
+          {
+            "name": "HIV I & II Ab/Ag",
+            "status": "Normal",
+            "analysis": "The test for HIV I & II antibodies and p24 antigen is non-reactive, indicating no detectable HIV infection.",
+            "value": 0.07,
+            "unit": "S/Co",
+            "range": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          {
+            "name": "HBsAg",
+            "status": "Normal",
+            "analysis": "The test for Hepatitis B surface antigen is non-reactive, indicating no active Hepatitis B infection.",
+            "value": 0.29,
+            "unit": "S/Co",
+            "range": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          {
+            "name": "Hb AL % (Electrophoresis)",
+            "status": "Low",
+            "analysis": "Your Hb AL (likely adult hemoglobin A) is lower than the reference range. While the overall interpretation states 'Negative for typical beta thalassemia trait' and other red cell indices are normal, this low value may warrant further investigation for other hemoglobin variants or alpha thalassemia, which often requires DNA analysis.",
+            "value": 84.4,
+            "unit": "%",
+            "range": {
+              "min": 96.8,
+              "max": 97.8
+            }
+          },
+          {
+            "name": "Hb A2 % (Electrophoresis)",
+            "status": "Normal",
+            "analysis": "Your Hb A2 level is normal, which helps rule out common forms of beta thalassemia trait.",
+            "value": 2.8,
+            "unit": "%",
+            "range": {
+              "min": 2.2,
+              "max": 3.2
+            }
+          },
+          {
+            "name": "P2 Peak %",
+            "status": "Normal",
+            "analysis": "This peak, which can indicate glycated hemoglobin, is within normal limits.",
+            "value": 5.5,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 10
+            }
+          },
+          {
+            "name": "P3 Peak %",
+            "status": "Normal",
+            "analysis": "This peak is within normal limits, suggesting no significant presence of denatured hemoglobin forms.",
+            "value": 5.2,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 10
+            }
+          },
+          {
+            "name": "Foetal Hb %",
+            "status": "Normal",
+            "analysis": "Your foetal hemoglobin levels are within the normal range for an adult.",
+            "value": 0.3,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          {
+            "name": "Urine Glucose",
+            "status": "High",
+            "analysis": "The presence of glucose in your urine indicates very high blood sugar levels that exceed the kidney's ability to reabsorb it, confirming uncontrolled diabetes.",
+            "value": "Present (+)",
+            "unit": "",
+            "range": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "name": "Urine pH",
+            "status": "Normal",
+            "analysis": "Your urine pH is within the normal range.",
+            "value": 6,
+            "unit": "",
+            "range": {
+              "min": 4.6,
+              "max": 8
+            }
+          },
+          {
+            "name": "Urine Specific Gravity",
+            "status": "Normal",
+            "analysis": "Your urine specific gravity is at the upper limit of normal, suggesting concentrated urine, possibly due to dehydration or the body trying to excrete excess solutes.",
+            "value": 1.03,
+            "unit": "",
+            "range": {
+              "min": 1.005,
+              "max": 1.03
+            }
+          },
+          {
+            "name": "Urine Protein",
+            "status": "Normal",
+            "analysis": "No protein was detected in your urine, which is a positive sign for kidney health, especially given your diabetes.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "name": "Urine Pus Cells",
+            "status": "High",
+            "analysis": "A small number of pus cells (white blood cells) were detected in your urine. While 1-2 cells per high power field is often considered clinically insignificant unless accompanied by symptoms, the reference range indicates 'Absent'. This could suggest minor inflammation or contamination.",
+            "value": "1-2",
+            "unit": "/hpf",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Red Cells",
+            "status": "Normal",
+            "analysis": "No red blood cells were detected in your urine, which is normal.",
+            "value": "Nil",
+            "unit": "/hpf",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Urine Epithelial Cells",
+            "status": "Normal",
+            "analysis": "A normal number of epithelial cells were observed in your urine.",
+            "value": "1-2",
+            "unit": "/hpf",
+            "range": {
+              "min": 0,
+              "max": 5
+            }
+          }
+        ],
+        "detailedInsights": [
+          {
+            "category": "Metabolism",
+            "title": "Uncontrolled Diabetes",
+            "riskLevel": "High",
+            "explanation": "Your Fasting Blood Sugar of 141 mg/dL and HbA1c of 7.10% are both significantly elevated, indicating uncontrolled diabetes. The presence of glucose in your urine further supports this. Your HbA1c suggests a poor level of blood sugar control over the last 2-3 months.",
+            "whyItMatters": "Poorly controlled diabetes significantly increases the risk for serious long-term complications, including heart disease, kidney damage, nerve damage, eye problems, and increased susceptibility to infections.",
+            "simplifiedExplanation": "Your blood sugar is too high, showing uncontrolled diabetes. This needs urgent attention to prevent future health problems."
+          },
+          {
+            "category": "Nutrition",
+            "title": "Severe Vitamin D Deficiency",
+            "riskLevel": "High",
+            "explanation": "Your 25(OH) Vitamin D level is critically low at 8.98 ng/mL, falling into the 'deficiency' category. This is below the minimum recommended level for sufficiency (30-100 ng/mL) and even insufficiency (10-30 ng/mL).",
+            "whyItMatters": "Vitamin D is crucial for bone health, immune function, mood regulation, and plays a role in glucose metabolism. Severe deficiency can lead to bone weakening (osteomalacia), muscle pain, fatigue, and may worsen diabetes control. It is also linked to a higher risk of infections and certain chronic diseases.",
+            "simplifiedExplanation": "You have very low Vitamin D, which can affect your bones, immune system, and overall health, especially with diabetes. You need to boost it."
+          },
+          {
+            "category": "Heart Health",
+            "title": "Elevated Homocysteine and Borderline High Triglycerides",
+            "riskLevel": "Medium",
+            "explanation": "Your homocysteine level is elevated at 23.86 micromol/L, which can contribute to cardiovascular risk. Your triglycerides are borderline high at 168.0 mg/dL, and LDL is just above optimal at 100.39 mg/dL. While total cholesterol and HDL are good, these factors combined warrant attention.",
+            "whyItMatters": "High homocysteine is an independent risk factor for heart disease and stroke. Elevated triglycerides and LDL increase the risk of atherosclerosis, leading to coronary artery disease and other cardiovascular problems. Managing these, especially alongside diabetes, is vital for heart health.",
+            "simplifiedExplanation": "Your homocysteine and some fats in your blood are slightly high, increasing your risk for heart problems. It's important to address this."
+          },
+          {
+            "category": "Immunity",
+            "title": "Elevated White Blood Cells and IgE Levels",
+            "riskLevel": "Medium",
+            "explanation": "Your Total WBC Count (10570 /cmm) and absolute Neutrophils (7716 /cmm) are elevated, often indicating an ongoing infection or inflammatory process. Your IgE level is also significantly high at 492.30 IU/mL, strongly suggesting an allergic predisposition or an active allergic response.",
+            "whyItMatters": "Chronic inflammation or undetected infections can impact overall health and complicate diabetes management. High IgE indicates a heightened allergic state, which can manifest as various allergic conditions (e.g., asthma, hay fever, eczema) and impacts quality of life. Identifying and managing triggers is important.",
+            "simplifiedExplanation": "Your white blood cells are high, suggesting your body is fighting something like an infection or inflammation. Your very high allergy marker (IgE) means you might have allergies that need attention."
+          },
+          {
+            "category": "Nutrition",
+            "title": "Low Vitamin B12",
+            "riskLevel": "Medium",
+            "explanation": "Your Vitamin B12 level is low (<148 pg/mL, below the reference range of 187-833 pg/mL). This often correlates with elevated homocysteine, as B12 is essential for its metabolism.",
+            "whyItMatters": "Vitamin B12 deficiency can lead to megaloblastic anemia, fatigue, weakness, and neurological symptoms like numbness, tingling, or difficulty with balance. It's particularly important for nervous system health and energy production. In individuals with diabetes, especially those on metformin, B12 deficiency is more common.",
+            "simplifiedExplanation": "Your Vitamin B12 is low, which can cause fatigue and nerve problems. This is especially important for your energy and overall well-being."
+          },
+          {
+            "category": "Other",
+            "title": "Low Adult Hemoglobin A on Electrophoresis",
+            "riskLevel": "Low",
+            "explanation": "Your Hb AL (adult hemoglobin A) is 84.4%, which is lower than the reference range (96.8 - 97.8%). While the report concludes 'Negative for typical beta thalassemia trait' due to normal HbA2 and Foetal Hb, this reduced HbA percentage could suggest other hemoglobin variants or alpha thalassemia, which often requires DNA analysis for confirmation, as noted by the lab.",
+            "whyItMatters": "Some hemoglobin variants are benign, while others can cause mild anemia or, in combination with other variants, more severe blood disorders. Understanding the cause of reduced adult hemoglobin ensures proper diagnosis and management, even if asymptomatic.",
+            "simplifiedExplanation": "Your main type of hemoglobin is a bit low, but common conditions like beta thalassemia are ruled out. This might mean another harmless variation or something that needs more specialized testing."
+          }
+        ],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [
+              {
+                "title": "Prioritize Blood Sugar Control",
+                "description": "Focus on foods that stabilize blood glucose levels to manage your diabetes effectively and prevent complications.",
+                "steps": [
+                  "Choose whole, unprocessed foods like vegetables, fruits, and whole grains.",
+                  "Limit sugary drinks, refined carbohydrates, and processed foods.",
+                  "Incorporate lean proteins and healthy fats into every meal to slow glucose absorption."
+                ]
+              },
+              {
+                "title": "Boost Vitamin D Intake",
+                "description": "Increase your intake of Vitamin D through food sources and consider supplementation under medical guidance to address your deficiency.",
+                "steps": [
+                  "Consume fatty fish (salmon, mackerel), fortified dairy products, and eggs.",
+                  "Discuss Vitamin D supplementation with your doctor to reach optimal levels.",
+                  "Aim for safe sun exposure, if appropriate for your skin type and location."
+                ]
+              },
+              {
+                "title": "Address Vitamin B12 and Homocysteine Levels",
+                "description": "Integrate foods rich in Vitamin B12 and folate to help normalize homocysteine levels and support neurological health.",
+                "steps": [
+                  "Include B12-rich foods like meat, fish, eggs, dairy, and fortified cereals.",
+                  "Eat folate-rich foods such as leafy green vegetables, legumes, and fortified grains.",
+                  "Consult your doctor about potential B12 or folate supplementation, especially given your homocysteine level."
+                ]
+              },
+              {
+                "title": "Improve Heart Health with Lipid-Lowering Diet",
+                "description": "Adopt a diet that helps lower triglycerides and LDL cholesterol to reduce your cardiovascular risk.",
+                "steps": [
+                  "Reduce intake of saturated and trans fats found in red meat, fried foods, and processed snacks.",
+                  "Increase soluble fiber from oats, beans, apples, and citrus fruits.",
+                  "Consume omega-3 fatty acids from fatty fish or flaxseeds to help lower triglycerides."
+                ]
+              }
+            ],
+            "suggestedMeals": [
+              {
+                "name": "Salmon Rice Bowl",
+                "description": "A balanced meal featuring omega-3 rich salmon, brown rice (for slower glucose release), and vegetables. This is excellent for heart health and providing Vitamin D and B12.",
+                "benefits": "Rich in Omega-3 fatty acids (heart health, lower triglycerides), Vitamin D (bone health, immunity), Vitamin B12 (nerve function), and complex carbohydrates.",
+                "searchQuery": "diabetes friendly salmon brown rice bowl recipe"
+              },
+              {
+                "name": "Oatmeal with Berries",
+                "description": "A high-fiber breakfast that helps regulate blood sugar and supports heart health, fortified with B12 if prepared with milk or plant-based alternatives.",
+                "benefits": "High in soluble fiber (blood sugar control, cholesterol reduction), antioxidants (berries), and potentially B12 (if fortified milk is used).",
+                "searchQuery": "low glycemic oatmeal berries recipe"
+              },
+              {
+                "name": "Chickpea Salad with Lemon-Tahini Dressing",
+                "description": "A protein and fiber-rich vegetarian option that is good for blood sugar control, folate, and B vitamins if fortified.",
+                "benefits": "Excellent source of fiber (blood sugar management), plant-based protein, and folate. Can be made B12-friendly with fortified nutritional yeast.",
+                "searchQuery": "chickpea salad low glycemic lemon tahini"
+              },
+              {
+                "name": "Grilled Chicken Breast with Steamed Broccoli",
+                "description": "A lean protein and vegetable combination that is low in saturated fat, beneficial for blood sugar, heart health, and provides B12.",
+                "benefits": "Lean protein (muscle maintenance, satiety), low in saturated fat, good source of Vitamin B12, and various vitamins/minerals from broccoli.",
+                "searchQuery": "diabetes friendly grilled chicken broccoli recipe"
+              }
+            ]
+          },
+          "exercise": [
+            {
+              "title": "Regular Aerobic Exercise",
+              "description": "Engage in moderate-intensity aerobic activities for at least 150 minutes per week to improve insulin sensitivity, cardiovascular health, and mood.",
+              "steps": [
+                "Start with brisk walking, swimming, or cycling for 30 minutes, five times a week.",
+                "Gradually increase duration or intensity as your fitness improves."
+              ]
+            },
+            {
+              "title": "Incorporate Strength Training",
+              "description": "Add 2-3 sessions of strength training per week to build muscle mass, which helps improve glucose metabolism and bone density.",
+              "steps": [
+                "Use bodyweight exercises (push-ups, squats), resistance bands, or weights.",
+                "Focus on major muscle groups and ensure proper form to prevent injury."
+              ]
+            }
+          ],
+          "sleep": [
+            {
+              "title": "Prioritize Quality Sleep",
+              "description": "Aim for 7-9 hours of consistent, high-quality sleep per night, as poor sleep can negatively impact blood sugar control, immunity, and overall well-being.",
+              "steps": [
+                "Establish a regular sleep schedule, even on weekends.",
+                "Create a relaxing bedtime routine (e.g., warm bath, reading, meditation).",
+                "Ensure your bedroom is dark, quiet, and cool."
+              ]
+            }
+          ],
+          "lifestyle": [
+            {
+              "title": "Manage Stress Effectively",
+              "description": "Chronic stress can elevate blood sugar levels and suppress the immune system. Finding healthy ways to manage stress is crucial.",
+              "steps": [
+                "Practice relaxation techniques like deep breathing, meditation, or yoga.",
+                "Dedicate time to hobbies or activities you enjoy.",
+                "Seek support from friends, family, or a professional if stress feels overwhelming."
+              ]
+            },
+            {
+              "title": "Sun Exposure for Vitamin D",
+              "description": "Safely increase your sun exposure to naturally boost Vitamin D levels, being mindful of UV radiation and skin protection.",
+              "steps": [
+                "Aim for 10-30 minutes of midday sun exposure (depending on skin type and location) several times a week, without sunscreen on exposed skin.",
+                "Avoid prolonged exposure and protect your skin from sunburn."
+              ]
+            },
+            {
+              "title": "Identify and Manage Allergens",
+              "description": "Given your high IgE, work to identify and minimize exposure to potential allergens to reduce allergic responses and improve respiratory health.",
+              "steps": [
+                "Consider allergy testing to pinpoint specific triggers (e.g., pollen, dust mites, pet dander, certain foods).",
+                "Maintain a clean living environment and use air purifiers if environmental allergens are suspected.",
+                "Discuss antihistamines or other allergy management strategies with your healthcare provider."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1771387710795",
+      "timestamp": "2026-02-18T04:08:30.795Z",
+      "type": "PDF Upload",
+      "extracted_markers": [
+        {
+          "id": "pcv_01",
+          "name": "Packed Cell Volume (PCV)",
+          "value": 57.5,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 50
+          }
+        },
+        {
+          "id": "mcv_01",
+          "name": "Mean Corpuscular Volume (MCV)",
+          "value": 87.75,
+          "unit": "fL",
+          "range": {
+            "min": 83,
+            "max": 101
+          }
+        },
+        {
+          "id": "mch_01",
+          "name": "MCH",
+          "value": 27.2,
+          "unit": "pg",
+          "range": {
+            "min": 27,
+            "max": 32
+          }
+        },
+        {
+          "id": "mchc_01",
+          "name": "MCHC",
+          "value": 32.8,
+          "unit": "g/dL",
+          "range": {
+            "min": 32.5,
+            "max": 34.5
+          }
+        },
+        {
+          "id": "rdw_01",
+          "name": "RDW",
+          "value": 13.6,
+          "unit": "%",
+          "range": {
+            "min": 11.6,
+            "max": 14
+          }
+        },
+        {
+          "id": "hemoglobin_01",
+          "name": "Hemoglobin (Hb)",
+          "value": 12.5,
+          "unit": "g/dL",
+          "range": {
+            "min": 13,
+            "max": 17
+          }
+        },
+        {
+          "id": "rbc_01",
+          "name": "Total RBC count",
+          "value": 5.2,
+          "unit": "mill/cumm",
+          "range": {
+            "min": 4.5,
+            "max": 5.5
+          }
+        },
+        {
+          "id": "wbc_01",
+          "name": "Total WBC count",
+          "value": 9000,
+          "unit": "cumm",
+          "range": {
+            "min": 4000,
+            "max": 11000
+          }
+        },
+        {
+          "id": "neutrophils_01",
+          "name": "Neutrophils",
+          "value": 60,
+          "unit": "%",
+          "range": {
+            "min": 50,
+            "max": 62
+          }
+        },
+        {
+          "id": "lymphocytes_01",
+          "name": "Lymphocytes",
+          "value": 31,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 40
+          }
+        },
+        {
+          "id": "eosinophils_01",
+          "name": "Eosinophils",
+          "value": 1,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 6
+          }
+        },
+        {
+          "id": "monocytes_01",
+          "name": "Monocytes",
+          "value": 7,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 10
+          }
+        },
+        {
+          "id": "basophils_01",
+          "name": "Basophils",
+          "value": 1,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "platelet_01",
+          "name": "Platelet Count",
+          "value": 150000,
+          "unit": "cumm",
+          "range": {
+            "min": 150000,
+            "max": 410000
+          }
+        },
+        {
+          "id": "esr_01",
+          "name": "ESR",
+          "value": 5,
+          "unit": "mm/hr",
+          "range": {
+            "min": 0,
+            "max": 15
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "Your blood test indicates **low hemoglobin** at **12.5 g/dL**, suggesting **anemia**, while your **Packed Cell Volume (PCV)** is **high** at **57.5%**, potentially pointing to **dehydration**. Your **platelet count** is also **borderline low** at **150,000 cumm**, warranting monitoring. All other measured blood cell counts and inflammatory markers appear healthy.",
+        "results": [
+          {
+            "name": "Packed Cell Volume (PCV)",
+            "status": "High",
+            "analysis": "PCV, or hematocrit, measures the percentage of red blood cells in your blood. An elevated PCV, especially when combined with low hemoglobin and normal RBC count, can indicate dehydration where blood is more concentrated.",
+            "value": 57.5,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 50
+            }
+          },
+          {
+            "name": "Mean Corpuscular Volume (MCV)",
+            "status": "Normal",
+            "analysis": "MCV measures the average size of your red blood cells. A normal value means your red blood cells are of typical size.",
+            "value": 87.75,
+            "unit": "fL",
+            "range": {
+              "min": 83,
+              "max": 101
+            }
+          },
+          {
+            "name": "MCH",
+            "status": "Normal",
+            "analysis": "MCH measures the average amount of hemoglobin in each red blood cell. Your value is within the normal range, indicating typical hemoglobin content per cell.",
+            "value": 27.2,
+            "unit": "pg",
+            "range": {
+              "min": 27,
+              "max": 32
+            }
+          },
+          {
+            "name": "MCHC",
+            "status": "Normal",
+            "analysis": "MCHC measures the average concentration of hemoglobin inside red blood cells. Your result is within the normal range, suggesting a healthy concentration.",
+            "value": 32.8,
+            "unit": "g/dL",
+            "range": {
+              "min": 32.5,
+              "max": 34.5
+            }
+          },
+          {
+            "name": "RDW",
+            "status": "Normal",
+            "analysis": "RDW measures the variation in the size of your red blood cells. A normal RDW indicates that your red blood cells are relatively uniform in size.",
+            "value": 13.6,
+            "unit": "%",
+            "range": {
+              "min": 11.6,
+              "max": 14
+            }
+          },
+          {
+            "name": "Hemoglobin (Hb)",
+            "status": "Low",
+            "analysis": "Hemoglobin is the protein in red blood cells that carries oxygen from your lungs to the rest of your body. A low hemoglobin level indicates anemia, meaning your blood's oxygen-carrying capacity is reduced. The report itself recommends further confirmation for anemia.",
+            "value": 12.5,
+            "unit": "g/dL",
+            "range": {
+              "min": 13,
+              "max": 17
+            }
+          },
+          {
+            "name": "Total RBC count",
+            "status": "Normal",
+            "analysis": "This count measures the total number of red blood cells. Your value is within the normal range, indicating an adequate number of these oxygen-carrying cells.",
+            "value": 5.2,
+            "unit": "mill/cumm",
+            "range": {
+              "min": 4.5,
+              "max": 5.5
+            }
+          },
+          {
+            "name": "Total WBC count",
+            "status": "Normal",
+            "analysis": "This measures the total number of white blood cells, which are critical components of your immune system. Your count is within the healthy range.",
+            "value": 9000,
+            "unit": "cumm",
+            "range": {
+              "min": 4000,
+              "max": 11000
+            }
+          },
+          {
+            "name": "Neutrophils",
+            "status": "Normal",
+            "analysis": "Neutrophils are a type of white blood cell that primarily fights bacterial infections. Their percentage is within the normal range.",
+            "value": 60,
+            "unit": "%",
+            "range": {
+              "min": 50,
+              "max": 62
+            }
+          },
+          {
+            "name": "Lymphocytes",
+            "status": "Normal",
+            "analysis": "Lymphocytes are crucial white blood cells for fighting viral infections and providing long-term immunity. Their percentage is within the normal range.",
+            "value": 31,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 40
+            }
+          },
+          {
+            "name": "Eosinophils",
+            "status": "Normal",
+            "analysis": "Eosinophils are involved in allergic reactions and fighting parasitic infections. Their percentage is within the normal range.",
+            "value": 1,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 6
+            }
+          },
+          {
+            "name": "Monocytes",
+            "status": "Normal",
+            "analysis": "Monocytes are a type of white blood cell that help clean up dead cells and fight chronic infections. Their percentage is within the normal range.",
+            "value": 7,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 10
+            }
+          },
+          {
+            "name": "Basophils",
+            "status": "Normal",
+            "analysis": "Basophils are involved in allergic reactions and inflammatory responses. Their percentage is within the normal range.",
+            "value": 1,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Platelet Count",
+            "status": "Borderline",
+            "analysis": "Platelets are small cells essential for blood clotting and stopping bleeding. Your count is at the very lowest end of the normal range, which is borderline and warrants monitoring.",
+            "value": 150000,
+            "unit": "cumm",
+            "range": {
+              "min": 150000,
+              "max": 410000
+            }
+          },
+          {
+            "name": "ESR",
+            "status": "Normal",
+            "analysis": "ESR is a non-specific test that can indicate inflammation in the body. A normal ESR suggests no significant systemic inflammation.",
+            "value": 5,
+            "unit": "mm/hr",
+            "range": {
+              "min": 0,
+              "max": 15
+            }
+          }
+        ],
+        "detailedInsights": [
+          {
+            "category": "Nutrition",
+            "title": "Potential Iron Status & Nutrient Absorption",
+            "riskLevel": "Medium",
+            "explanation": "Your **hemoglobin (Hb)** level is **low at 12.5 g/dL**, indicating a reduced capacity for oxygen transport, which is often a sign of anemia. While other red blood cell indices (MCV, MCH, MCHC) are normal, this low Hb suggests a need to evaluate your nutritional intake, particularly iron, B12, and folate, which are vital for healthy blood production.",
+            "whyItMatters": "Sustained low hemoglobin can lead to symptoms like fatigue, weakness, and impaired physical and cognitive function. Optimizing your nutrient intake is crucial for red blood cell production and overall vitality.",
+            "simplifiedExplanation": "Low oxygen-carrying protein suggests potential nutritional gaps, especially iron."
+          },
+          {
+            "category": "Heart Health",
+            "title": "Cardiovascular Oxygen Support",
+            "riskLevel": "Low",
+            "explanation": "Your **Hemoglobin (Hb)** is **low at 12.5 g/dL**, indicating a reduced oxygen-carrying capacity of your blood. While your heart health markers are not directly measured here, persistent low hemoglobin can make your heart work harder to deliver sufficient oxygen to your tissues, potentially causing strain over time. Maintaining adequate hemoglobin levels supports efficient cardiovascular function.",
+            "whyItMatters": "Efficient oxygen delivery is vital for proper function of all organs, including the heart. Addressing low hemoglobin ensures your heart and entire cardiovascular system operate optimally.",
+            "simplifiedExplanation": "Low oxygen in your blood means your heart has to work harder."
+          },
+          {
+            "category": "Metabolism",
+            "title": "Underlying Metabolic Balance",
+            "riskLevel": "Low",
+            "explanation": "While direct metabolic markers like glucose and lipids were not assessed, your overall stable blood profile, including normal white blood cell counts and differentiation, suggests a general state of cellular health. This foundation is important for efficient metabolic processes, which rely on healthy cells and lack of systemic inflammation (indicated by your normal ESR).",
+            "whyItMatters": "Proper cellular function and a lack of inflammation are fundamental for efficient energy production, nutrient utilization, and overall metabolic health, influencing everything from energy levels to weight management.",
+            "simplifiedExplanation": "Your blood cells appear healthy, supporting good metabolism."
+          },
+          {
+            "category": "Immunity",
+            "title": "Robust Immune System",
+            "riskLevel": "Low",
+            "explanation": "Your **Total White Blood Cell (WBC) count is normal at 9000 cumm**, and the percentages of all individual white blood cell types (Neutrophils, Lymphocytes, Eosinophils, Monocytes, Basophils) are within their respective healthy ranges. This indicates that your body possesses a well-balanced and effective immune system, capable of defending against infections and maintaining general health. Your **ESR is also normal at 5 mm/hr**, confirming no significant systemic inflammation.",
+            "whyItMatters": "A strong and balanced immune system is essential for protecting your body from illness, fighting off pathogens, and supporting overall wellness throughout your life.",
+            "simplifiedExplanation": "Your immune system is strong and ready to protect you."
+          },
+          {
+            "category": "Hormones",
+            "title": "General Physiological Stability",
+            "riskLevel": "Low",
+            "explanation": "This report does not provide direct measurements of hormone levels. However, a stable and balanced general blood profile, including normal white blood cell counts and an absence of significant inflammation, often reflects a body in relative physiological equilibrium. Severe hormonal imbalances can sometimes manifest with abnormalities in blood cell counts, which are not significantly indicated here beyond the observed anemia.",
+            "whyItMatters": "Hormones regulate nearly every bodily function. Maintaining overall physiological stability, as suggested by your general blood parameters, supports proper endocrine (hormonal) function.",
+            "simplifiedExplanation": "Your blood tests suggest general internal balance, which is good for hormones."
+          },
+          {
+            "category": "Other",
+            "title": "Dehydration and Anemia Confirmation",
+            "riskLevel": "Medium",
+            "explanation": "Your **Packed Cell Volume (PCV) is elevated at 57.5%**, which, when considered alongside your **low Hemoglobin (Hb) of 12.5 g/dL** and normal Red Blood Cell (RBC) count, strongly suggests **dehydration**. Dehydration can concentrate the blood, making the PCV appear high while the absolute amount of hemoglobin might still be low. The report explicitly recommends 'Further confirm for Anemia'. Additionally, your **Platelet Count is borderline low at 150000 cumm**, sitting at the very lowest end of the normal range, which requires monitoring.",
+            "whyItMatters": "Dehydration can impact various bodily functions, from energy levels to kidney health. Anemia causes fatigue and can strain your body's systems. Maintaining adequate platelet levels is crucial for proper blood clotting and preventing excessive bleeding.",
+            "simplifiedExplanation": "You might be dehydrated, have low oxygen-carrying capacity, and your blood clotting cells are at the low end."
+          }
+        ],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [
+              {
+                "title": "Boost Iron and Essential Nutrients",
+                "description": "Increase your intake of iron-rich foods and foods that enhance iron absorption to help address your low hemoglobin levels. Ensure a broad range of vitamins and minerals to support blood cell production.",
+                "steps": [
+                  "Incorporate lean red meat, poultry, fish, beans, lentils, spinach, and fortified cereals into your meals.",
+                  "Pair iron-rich foods with Vitamin C sources like oranges, bell peppers, and berries to enhance iron absorption.",
+                  "Limit consumption of coffee and tea with meals, as they can inhibit iron absorption."
+                ]
+              },
+              {
+                "title": "Prioritize Consistent Hydration",
+                "description": "Given your elevated PCV, ensuring adequate fluid intake is crucial. Proper hydration supports blood volume and can help normalize blood test parameters.",
+                "steps": [
+                  "Drink at least 8-10 glasses of water daily.",
+                  "Include hydrating foods like fruits (watermelon, cucumber) and vegetables.",
+                  "Carry a water bottle as a visual reminder to drink throughout the day."
+                ]
+              },
+              {
+                "title": "Support Platelet Health with Vitamins",
+                "description": "To support your borderline low platelet count, focus on foods rich in vitamins and minerals essential for platelet production.",
+                "steps": [
+                  "Include foods rich in B vitamins (especially B12 and folate), such as leafy greens, eggs, and dairy.",
+                  "Consume foods rich in Vitamin K, like kale, spinach, and broccoli, which are important for blood clotting factors."
+                ]
+              }
+            ],
+            "suggestedMeals": [
+              {
+                "name": "Grilled Chicken Salad",
+                "description": "A lean protein meal with fresh vegetables, providing iron, protein, and various vitamins essential for blood health.",
+                "benefits": "Excellent source of lean protein, iron (from chicken), and various vitamins and minerals from fresh greens.",
+                "searchQuery": "Grilled Chicken Salad recipe"
+              },
+              {
+                "name": "Spinach and Mushroom Omelet",
+                "description": "An excellent breakfast option rich in iron (spinach), high-quality protein (eggs), and other essential vitamins for blood production.",
+                "benefits": "High in bioavailable iron, protein, and B vitamins, supporting red blood cell and platelet health.",
+                "searchQuery": "Spinach Mushroom Omelet recipe"
+              },
+              {
+                "name": "Sweet Potato and Black Bean Chili",
+                "description": "A hearty, plant-based meal rich in iron (black beans), fiber, and vitamins (sweet potato). It's also hydrating.",
+                "benefits": "Excellent source of plant-based iron, fiber, folate, and Vitamin C (from sweet potato) to aid iron absorption.",
+                "searchQuery": "Sweet Potato Black Bean Chili recipe"
+              },
+              {
+                "name": "Oatmeal with Berries",
+                "description": "A nutritious breakfast with fortified oats (potential iron) and antioxidant-rich berries (Vitamin C, supporting iron absorption and overall health).",
+                "benefits": "Provides fiber, potential iron (if fortified), and vitamin C from berries to enhance iron absorption.",
+                "searchQuery": "Oatmeal with Berries recipe"
+              }
+            ]
+          },
+          "exercise": [
+            {
+              "title": "Engage in Moderate Physical Activity",
+              "description": "Regular, moderate exercise can improve circulation and overall energy levels. Listen to your body, especially if you experience fatigue due to low hemoglobin.",
+              "steps": [
+                "Aim for at least 150 minutes of moderate-intensity aerobic exercise per week (e.g., brisk walking, swimming).",
+                "Include strength training exercises 2-3 times a week to build muscle and support overall health.",
+                "Monitor your energy levels and avoid overexertion, particularly during periods of increased fatigue."
+              ]
+            }
+          ],
+          "sleep": [
+            {
+              "title": "Prioritize Restorative Sleep",
+              "description": "Quality sleep is fundamental for recovery, energy production, and overall health, especially when your body is working to correct low hemoglobin levels.",
+              "steps": [
+                "Aim for 7-9 hours of consistent, quality sleep per night.",
+                "Establish a regular sleep schedule, even on weekends, to regulate your body's natural rhythms.",
+                "Create a relaxing bedtime routine and ensure your sleep environment is dark, quiet, and cool."
+              ]
+            }
+          ],
+          "lifestyle": [
+            {
+              "title": "Follow Up with a Healthcare Professional",
+              "description": "It's important to consult with your doctor to discuss these results, especially the low hemoglobin and high PCV, and develop a personalized plan.",
+              "steps": [
+                "Discuss the potential causes of your low hemoglobin (anemia) and high PCV (dehydration) with your doctor.",
+                "Consider further tests as recommended by your physician to confirm anemia and identify its specific type or cause.",
+                "Regularly monitor your blood parameters as advised by your healthcare provider to track progress and adjust interventions."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1771386891351",
+      "timestamp": "2026-02-18T03:54:51.351Z",
+      "type": "PDF Upload",
+      "extracted_markers": [
+        {
+          "id": "marker_1",
+          "name": "Hemoglobin (Hb)",
+          "value": 12.5,
+          "unit": "g/dL",
+          "range": {
+            "min": 13,
+            "max": 17
+          }
+        },
+        {
+          "id": "marker_2",
+          "name": "Packed Cell Volume (PCV)",
+          "value": 57.5,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 50
+          }
+        },
+        {
+          "id": "marker_3",
+          "name": "Mean Corpuscular Volume (MCV)",
+          "value": 87.75,
+          "unit": "fL",
+          "range": {
+            "min": 83,
+            "max": 101
+          }
+        },
+        {
+          "id": "marker_4",
+          "name": "MCH",
+          "value": 27.2,
+          "unit": "pg",
+          "range": {
+            "min": 27,
+            "max": 32
+          }
+        },
+        {
+          "id": "marker_5",
+          "name": "MCHC",
+          "value": 32.8,
+          "unit": "g/dL",
+          "range": {
+            "min": 32.5,
+            "max": 34.5
+          }
+        },
+        {
+          "id": "marker_6",
+          "name": "RDW",
+          "value": 13.6,
+          "unit": "%",
+          "range": {
+            "min": 11.6,
+            "max": 14
+          }
+        },
+        {
+          "id": "marker_7",
+          "name": "Total RBC count",
+          "value": 5.2,
+          "unit": "mill/cumm",
+          "range": {
+            "min": 4.5,
+            "max": 5.5
+          }
+        },
+        {
+          "id": "marker_8",
+          "name": "Total WBC count",
+          "value": 9000,
+          "unit": "cumm",
+          "range": {
+            "min": 4000,
+            "max": 11000
+          }
+        },
+        {
+          "id": "marker_9",
+          "name": "Neutrophils",
+          "value": 60,
+          "unit": "%",
+          "range": {
+            "min": 50,
+            "max": 62
+          }
+        },
+        {
+          "id": "marker_10",
+          "name": "Lymphocytes",
+          "value": 31,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 40
+          }
+        },
+        {
+          "id": "marker_11",
+          "name": "Eosinophils",
+          "value": 1,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 6
+          }
+        },
+        {
+          "id": "marker_12",
+          "name": "Monocytes",
+          "value": 7,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 10
+          }
+        },
+        {
+          "id": "marker_13",
+          "name": "Basophils",
+          "value": 1,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "marker_14",
+          "name": "Platelet Count",
+          "value": 150000,
+          "unit": "cumm",
+          "range": {
+            "min": 150000,
+            "max": 410000
+          }
+        },
+        {
+          "id": "marker_15",
+          "name": "ESR",
+          "value": 5,
+          "unit": "mm/hr",
+          "range": {
+            "min": 0,
+            "max": 15
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "Your blood test shows **low Hemoglobin (12.5 g/dL)**, indicating mild **anemia**, which may lead to fatigue. While other red blood cell parameters are mostly normal, your **Packed Cell Volume (57.5%)** is unusually high, suggesting possible dehydration or a need for re-testing. Your **Platelet Count (150,000 cumm)** is at the lower end of normal, which should be monitored.",
+        "results": [
+          {
+            "name": "Hemoglobin (Hb)",
+            "status": "Low",
+            "analysis": "Hemoglobin is the protein in red blood cells that carries oxygen throughout your body. A low level indicates anemia, meaning your body might not be delivering enough oxygen to your tissues, potentially causing symptoms like fatigue or weakness.",
+            "value": 12.5,
+            "unit": "g/dL",
+            "range": {
+              "min": 13,
+              "max": 17
+            }
+          },
+          {
+            "name": "Packed Cell Volume (PCV)",
+            "status": "High",
+            "analysis": "PCV measures the percentage of red blood cells in your total blood volume. A high PCV usually suggests dehydration or an increased red blood cell mass. However, your high PCV is contradictory to your low Hemoglobin and normal Red Blood Cell count, which suggests a possible lab anomaly or significant dehydration requiring further investigation.",
+            "value": 57.5,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 50
+            }
+          },
+          {
+            "name": "Mean Corpuscular Volume (MCV)",
+            "status": "Normal",
+            "analysis": "MCV measures the average size of your red blood cells. A normal MCV indicates that your red blood cells are of appropriate size, which is important for diagnosing the type of anemia, if present.",
+            "value": 87.75,
+            "unit": "fL",
+            "range": {
+              "min": 83,
+              "max": 101
+            }
+          },
+          {
+            "name": "MCH",
+            "status": "Normal",
+            "analysis": "MCH measures the average amount of hemoglobin in a single red blood cell. A normal MCH, alongside a normal MCV, suggests your red blood cells are carrying a typical amount of hemoglobin individually, despite the overall low hemoglobin level in your blood.",
+            "value": 27.2,
+            "unit": "pg",
+            "range": {
+              "min": 27,
+              "max": 32
+            }
+          },
+          {
+            "name": "MCHC",
+            "status": "Normal",
+            "analysis": "MCHC measures the average concentration of hemoglobin inside a red blood cell. A normal MCHC, like MCV and MCH, points to red blood cells with a normal concentration of hemoglobin, indicating they are not hypochromic.",
+            "value": 32.8,
+            "unit": "g/dL",
+            "range": {
+              "min": 32.5,
+              "max": 34.5
+            }
+          },
+          {
+            "name": "RDW",
+            "status": "Normal",
+            "analysis": "RDW measures the variation in the size of your red blood cells. A normal RDW indicates that your red blood cells are relatively uniform in size. Abnormal RDW can sometimes suggest certain types of anemia or nutritional deficiencies.",
+            "value": 13.6,
+            "unit": "%",
+            "range": {
+              "min": 11.6,
+              "max": 14
+            }
+          },
+          {
+            "name": "Total RBC count",
+            "status": "Normal",
+            "analysis": "This measures the total number of red blood cells in your blood. A normal count suggests you have an adequate quantity of these cells, although their oxygen-carrying capacity (Hemoglobin) is low.",
+            "value": 5.2,
+            "unit": "mill/cumm",
+            "range": {
+              "min": 4.5,
+              "max": 5.5
+            }
+          },
+          {
+            "name": "Total WBC count",
+            "status": "Normal",
+            "analysis": "White blood cells (WBCs) are key components of your immune system. A normal total WBC count suggests a healthy number of these cells to fight off infections and respond to inflammation.",
+            "value": 9000,
+            "unit": "cumm",
+            "range": {
+              "min": 4000,
+              "max": 11000
+            }
+          },
+          {
+            "name": "Neutrophils",
+            "status": "Normal",
+            "analysis": "Neutrophils are a type of white blood cell that primarily targets bacterial infections. Your level is within the healthy range, indicating a normal immune response capacity against bacteria.",
+            "value": 60,
+            "unit": "%",
+            "range": {
+              "min": 50,
+              "max": 62
+            }
+          },
+          {
+            "name": "Lymphocytes",
+            "status": "Normal",
+            "analysis": "Lymphocytes are another type of white blood cell crucial for fighting viral infections and providing long-term immunity. Your level is within the healthy range.",
+            "value": 31,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 40
+            }
+          },
+          {
+            "name": "Eosinophils",
+            "status": "Normal",
+            "analysis": "Eosinophils are white blood cells involved in allergic reactions and combating parasitic infections. Your level is normal.",
+            "value": 1,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 6
+            }
+          },
+          {
+            "name": "Monocytes",
+            "status": "Normal",
+            "analysis": "Monocytes are large white blood cells that act as scavengers, clearing dead cells and fighting certain infections. Your level is normal.",
+            "value": 7,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 10
+            }
+          },
+          {
+            "name": "Basophils",
+            "status": "Normal",
+            "analysis": "Basophils are involved in allergic responses and releasing histamine. Your level is normal.",
+            "value": 1,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Platelet Count",
+            "status": "Low",
+            "analysis": "Platelets are small cell fragments vital for blood clotting and stopping bleeding. Your count is at the absolute lower limit of the normal range, classified as 'Borderline'. While not critically low, it warrants monitoring.",
+            "value": 150000,
+            "unit": "cumm",
+            "range": {
+              "min": 150000,
+              "max": 410000
+            }
+          },
+          {
+            "name": "ESR",
+            "status": "Normal",
+            "analysis": "Erythrocyte Sedimentation Rate (ESR) is a general indicator of inflammation or infection in the body. Your normal ESR suggests there is no significant acute inflammation currently detected.",
+            "value": 5,
+            "unit": "mm/hr",
+            "range": {
+              "min": 0,
+              "max": 15
+            }
+          }
+        ],
+        "detailedInsights": [
+          {
+            "category": "Blood Health",
+            "title": "Mild Anemia Detected",
+            "riskLevel": "Medium",
+            "explanation": "Your Hemoglobin level is **12.5 g/dL**, which is below the healthy range for adult males (13.0-17.0 g/dL), indicating mild anemia. Anemia means your blood has a reduced capacity to carry oxygen, which can lead to symptoms like fatigue, weakness, or shortness of breath. The lab's interpretation explicitly recommends 'Further confirm for Anemia.'",
+            "whyItMatters": "Untreated anemia can lead to persistent fatigue, weakness, reduced exercise capacity, and place extra strain on the heart over time as it works harder to pump oxygen-deficient blood. Identifying and addressing the cause is crucial for your overall health.",
+            "simplifiedExplanation": "You have less oxygen-carrying power in your blood, which can make you feel tired and weak."
+          },
+          {
+            "category": "Hydration Status",
+            "title": "Unusual Red Blood Cell Concentration (PCV)",
+            "riskLevel": "Medium",
+            "explanation": "Your Packed Cell Volume (PCV) is **57.5%**, which is high (normal: 40-50%), indicating a concentrated red blood cell count relative to plasma volume. This finding is contradictory to your low Hemoglobin and normal Red Blood Cell count, which should logically result in a PCV within the normal range. This discrepancy could suggest a state of dehydration, where reduced plasma volume makes the blood appear more concentrated, or it might point to a need for re-evaluation of the blood sample or further specific tests.",
+            "whyItMatters": "Dehydration, if present, can negatively impact various bodily functions, including energy levels, kidney function, and cognitive performance. It's important to clarify this finding to ensure accurate diagnosis and appropriate health management.",
+            "simplifiedExplanation": "Your blood appears more concentrated than normal, which might be due to not drinking enough water, but it's an unusual finding alongside your low hemoglobin. It needs a closer look."
+          },
+          {
+            "category": "Cellular Health",
+            "title": "Reduced Oxygen Delivery Potential",
+            "riskLevel": "Medium",
+            "explanation": "With your Hemoglobin at **12.5 g/dL**, your red blood cells have a diminished capacity to efficiently transport oxygen from your lungs to your body's tissues and organs. While your red blood cell count and individual cell characteristics (MCV, MCH, MCHC) are within normal limits, the overall amount of oxygen-carrying protein is low.",
+            "whyItMatters": "Efficient oxygen transport is vital for all bodily functions, including energy production, muscle performance, and cognitive function. Chronic reduced oxygen delivery can impact stamina, concentration, and overall vitality, making daily tasks feel more difficult.",
+            "simplifiedExplanation": "Your body might not be getting all the oxygen it needs, potentially affecting your energy levels and how well your body functions."
+          },
+          {
+            "category": "Coagulation & Bleeding Risk",
+            "title": "Borderline Low Platelet Count",
+            "riskLevel": "Low",
+            "explanation": "Your Platelet Count is **150,000 cumm**, which is at the very lower limit of the normal range (150,000-410,000 cumm). While the lab categorized this as 'Borderline' and it's not critically low, it means your blood's clotting ability might be slightly less robust compared to someone with a higher count.",
+            "whyItMatters": "Platelets are crucial for forming blood clots and stopping bleeding. Consistently low platelet counts, even borderline, warrant monitoring as they could indicate underlying issues affecting platelet production or destruction. A further drop could increase the risk of bruising or bleeding.",
+            "simplifiedExplanation": "Your blood's ability to clot is at the lowest healthy level, so it's worth keeping an eye on it."
+          }
+        ],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [
+              {
+                "title": "Increase Iron-Rich Food Intake",
+                "description": "Focus on consuming foods naturally rich in iron to help support your hemoglobin levels and address the detected mild anemia. Include both easily absorbed (heme) and plant-based (non-heme) iron sources.",
+                "steps": [
+                  "Incorporate lean red meats (like beef), poultry, and fish into your diet several times a week.",
+                  "Regularly eat plant-based iron sources such as lentils, beans, spinach, kale, and fortified cereals.",
+                  "Pair non-heme iron sources with Vitamin C-rich foods (e.g., citrus fruits, bell peppers, broccoli) to significantly enhance iron absorption."
+                ]
+              },
+              {
+                "title": "Prioritize Optimal Hydration",
+                "description": "Ensure you are consuming adequate fluids throughout the day. This is important for overall health and may help address the unusual high PCV finding.",
+                "steps": [
+                  "Aim to drink at least 8-10 glasses (approximately 2-2.5 liters) of water daily.",
+                  "Carry a reusable water bottle to encourage consistent fluid intake throughout your day.",
+                  "Limit dehydrating beverages like excessive caffeine and sugary drinks."
+                ]
+              }
+            ],
+            "suggestedMeals": [
+              {
+                "name": "Grilled Chicken Breast with Steamed Broccoli",
+                "description": "A lean and healthy meal featuring grilled chicken breast, an excellent source of heme iron, paired with steamed broccoli, which provides Vitamin C to enhance iron absorption.",
+                "benefits": "High in lean protein, easily absorbed iron, and Vitamin C, crucial for combating anemia and supporting overall nutrition.",
+                "searchQuery": "Grilled chicken breast steamed broccoli recipe"
+              },
+              {
+                "name": "Spinach and Mushroom Omelet",
+                "description": "A nutritious breakfast or light meal made with eggs, fresh spinach (a source of non-heme iron), and savory mushrooms.",
+                "benefits": "Provides plant-based iron, high-quality protein, and essential vitamins, making it a good choice for supporting blood health.",
+                "searchQuery": "Spinach mushroom omelet recipe"
+              },
+              {
+                "name": "Mediterranean Chickpea Stew",
+                "description": "A hearty, plant-based stew rich in chickpeas and various vegetables, offering a significant source of non-heme iron and fiber.",
+                "benefits": "Excellent source of plant-based iron, dietary fiber, and a wide array of vitamins and minerals, promoting overall health and aiding in iron intake.",
+                "searchQuery": "Mediterranean chickpea stew recipe"
+              }
+            ]
+          },
+          "exercise": [
+            {
+              "title": "Engage in Moderate Aerobic Activity",
+              "description": "Regular, moderate-intensity aerobic exercise can improve your cardiovascular health, boost circulation, and enhance your body's ability to utilize oxygen, which is beneficial when managing mild anemia.",
+              "steps": [
+                "Aim for at least 30 minutes of brisk walking, jogging, cycling, or swimming most days of the week.",
+                "Gradually increase the intensity and duration of your workouts as your energy levels and stamina improve."
+              ]
+            }
+          ],
+          "sleep": [
+            {
+              "title": "Prioritize Restorative Sleep",
+              "description": "Adequate and high-quality sleep is crucial for cellular repair, hormone regulation, and overall energy restoration, especially important when your body is working to compensate for lower hemoglobin levels.",
+              "steps": [
+                "Aim for 7-9 hours of uninterrupted sleep each night to support your body's recovery processes.",
+                "Establish a consistent sleep schedule by going to bed and waking up at roughly the same time every day, even on weekends."
+              ]
+            }
+          ],
+          "lifestyle": [
+            {
+              "title": "Follow-Up with a Healthcare Professional",
+              "description": "Given the low hemoglobin and the unusual high PCV, it is important to discuss these results with your doctor to determine the underlying cause of the anemia and clarify the PCV discrepancy.",
+              "steps": [
+                "Schedule an appointment with your doctor to review these blood test results thoroughly.",
+                "Discuss potential causes for your mild anemia and the contradictory PCV, and inquire about any further diagnostic tests or re-testing that may be necessary."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1771384480171",
+      "timestamp": "2026-02-18T03:14:40.171Z",
+      "type": "PDF Upload",
+      "extracted_markers": [
+        {
+          "id": "hb_1",
+          "name": "Hemoglobin (Hb)",
+          "value": 12.5,
+          "unit": "g/dL",
+          "range": {
+            "min": 13,
+            "max": 17
+          }
+        },
+        {
+          "id": "pcv_1",
+          "name": "Packed Cell Volume (PCV)",
+          "value": 57.5,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 50
+          }
+        },
+        {
+          "id": "mcv_1",
+          "name": "Mean Corpuscular Volume (MCV)",
+          "value": 87.75,
+          "unit": "fL",
+          "range": {
+            "min": 83,
+            "max": 101
+          }
+        },
+        {
+          "id": "mch_1",
+          "name": "MCH",
+          "value": 27.2,
+          "unit": "pg",
+          "range": {
+            "min": 27,
+            "max": 32
+          }
+        },
+        {
+          "id": "mchc_1",
+          "name": "MCHC",
+          "value": 32.8,
+          "unit": "g/dL",
+          "range": {
+            "min": 32.5,
+            "max": 34.5
+          }
+        },
+        {
+          "id": "rdw_1",
+          "name": "RDW",
+          "value": 13.6,
+          "unit": "%",
+          "range": {
+            "min": 11.6,
+            "max": 14
+          }
+        },
+        {
+          "id": "rbc_1",
+          "name": "Total RBC count",
+          "value": 5.2,
+          "unit": "mill/cumm",
+          "range": {
+            "min": 4.5,
+            "max": 5.5
+          }
+        },
+        {
+          "id": "wbc_1",
+          "name": "Total WBC count",
+          "value": 9000,
+          "unit": "cumm",
+          "range": {
+            "min": 4000,
+            "max": 11000
+          }
+        },
+        {
+          "id": "neut_1",
+          "name": "Neutrophils",
+          "value": 60,
+          "unit": "%",
+          "range": {
+            "min": 50,
+            "max": 62
+          }
+        },
+        {
+          "id": "lymph_1",
+          "name": "Lymphocytes",
+          "value": 31,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 40
+          }
+        },
+        {
+          "id": "eosin_1",
+          "name": "Eosinophils",
+          "value": 1,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 6
+          }
+        },
+        {
+          "id": "mono_1",
+          "name": "Monocytes",
+          "value": 7,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 10
+          }
+        },
+        {
+          "id": "baso_1",
+          "name": "Basophils",
+          "value": 1,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "plt_1",
+          "name": "Platelet Count",
+          "value": 150000,
+          "unit": "cumm",
+          "range": {
+            "min": 150000,
+            "max": 410000
+          }
+        },
+        {
+          "id": "esr_1",
+          "name": "ESR",
+          "value": 5,
+          "unit": "mm/hr",
+          "range": {
+            "min": 0,
+            "max": 15
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "Your blood test results indicate a low Hemoglobin level, which the lab suggests should be further confirmed for anemia. There's also a high Packed Cell Volume (PCV) that, when combined with your low hemoglobin, presents a contradictory picture requiring further clinical review. Your platelet count is at the lower end of the normal range, while other red blood cell indices, white blood cell counts, and inflammatory markers are within normal limits.",
+        "results": [
+          {
+            "name": "Hemoglobin (Hb)",
+            "status": "Low",
+            "analysis": "Hemoglobin is the protein in red blood cells that carries oxygen. A low level indicates anemia, which can cause fatigue and weakness. The lab's interpretation also highlights the need to confirm anemia.",
+            "value": 12.5,
+            "unit": "g/dL",
+            "range": {
+              "min": 13,
+              "max": 17
+            }
+          },
+          {
+            "name": "Packed Cell Volume (PCV)",
+            "status": "High",
+            "analysis": "PCV, also known as Hematocrit, is the percentage of red blood cells in your blood. A high PCV can be seen in dehydration or certain blood disorders, but it is contradictory to a low Hemoglobin level and suggests further investigation is needed to clarify this result.",
+            "value": 57.5,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 50
+            }
+          },
+          {
+            "name": "Mean Corpuscular Volume (MCV)",
+            "status": "Normal",
+            "analysis": "MCV measures the average size of your red blood cells. Your normal MCV indicates that your red blood cells are of an appropriate size, which can help classify the type of anemia if present.",
+            "value": 87.75,
+            "unit": "fL",
+            "range": {
+              "min": 83,
+              "max": 101
+            }
+          },
+          {
+            "name": "MCH",
+            "status": "Normal",
+            "analysis": "MCH measures the average amount of hemoglobin in a single red blood cell. Your normal MCH suggests your red blood cells contain an adequate amount of hemoglobin on average.",
+            "value": 27.2,
+            "unit": "pg",
+            "range": {
+              "min": 27,
+              "max": 32
+            }
+          },
+          {
+            "name": "MCHC",
+            "status": "Normal",
+            "analysis": "MCHC measures the average concentration of hemoglobin inside a red blood cell. Your value is at the lower end but within the normal range, indicating proper hemoglobin concentration.",
+            "value": 32.8,
+            "unit": "g/dL",
+            "range": {
+              "min": 32.5,
+              "max": 34.5
+            }
+          },
+          {
+            "name": "RDW",
+            "status": "Normal",
+            "analysis": "RDW measures the variation in the size of your red blood cells. A normal RDW indicates that your red blood cells are relatively uniform in size.",
+            "value": 13.6,
+            "unit": "%",
+            "range": {
+              "min": 11.6,
+              "max": 14
+            }
+          },
+          {
+            "name": "Total RBC count",
+            "status": "Normal",
+            "analysis": "Your total number of red blood cells is within the healthy range. This, combined with normal MCV, MCH, and MCHC, makes the low hemoglobin and high PCV somewhat unexpected.",
+            "value": 5.2,
+            "unit": "mill/cumm",
+            "range": {
+              "min": 4.5,
+              "max": 5.5
+            }
+          },
+          {
+            "name": "Total WBC count",
+            "status": "Normal",
+            "analysis": "Your total white blood cell count is within the healthy range, suggesting your body's general immune defense is functioning normally.",
+            "value": 9000,
+            "unit": "cumm",
+            "range": {
+              "min": 4000,
+              "max": 11000
+            }
+          },
+          {
+            "name": "Neutrophils",
+            "status": "Normal",
+            "analysis": "Neutrophils are a type of white blood cell important for fighting bacterial infections. Your count is within the normal range.",
+            "value": 60,
+            "unit": "%",
+            "range": {
+              "min": 50,
+              "max": 62
+            }
+          },
+          {
+            "name": "Lymphocytes",
+            "status": "Normal",
+            "analysis": "Lymphocytes are critical for the immune system, fighting viral infections and producing antibodies. Your count is within the normal range.",
+            "value": 31,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 40
+            }
+          },
+          {
+            "name": "Eosinophils",
+            "status": "Normal",
+            "analysis": "Eosinophils are involved in allergic reactions and fighting parasitic infections. Your count is within the normal range.",
+            "value": 1,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 6
+            }
+          },
+          {
+            "name": "Monocytes",
+            "status": "Normal",
+            "analysis": "Monocytes transform into macrophages that 'eat' dead cells and fight pathogens. Your count is within the normal range.",
+            "value": 7,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 10
+            }
+          },
+          {
+            "name": "Basophils",
+            "status": "Normal",
+            "analysis": "Basophils are involved in allergic reactions and inflammation. Your count is within the normal range.",
+            "value": 1,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Platelet Count",
+            "status": "Borderline",
+            "analysis": "Platelets are cell fragments that help your blood clot. Your count is at the very lower end of the normal range, indicating a borderline low level.",
+            "value": 150000,
+            "unit": "cumm",
+            "range": {
+              "min": 150000,
+              "max": 410000
+            }
+          },
+          {
+            "name": "ESR",
+            "status": "Normal",
+            "analysis": "ESR (Erythrocyte Sedimentation Rate) is a measure of inflammation in the body. Your normal ESR suggests no significant active inflammation or infection.",
+            "value": 5,
+            "unit": "mm/hr",
+            "range": {
+              "min": 0,
+              "max": 15
+            }
+          }
+        ],
+        "detailedInsights": [
+          {
+            "category": "Organ Health",
+            "title": "Conflicting Red Blood Cell Indicators Require Further Review",
+            "riskLevel": "Medium",
+            "explanation": "Your Hemoglobin (Hb) is low (12.5 g/dL), which typically points towards anemia. However, your Packed Cell Volume (PCV) is high (57.5%), which represents the percentage of red blood cells in your blood and usually correlates with Hb. A high PCV with low Hb is an unusual and often contradictory finding that requires careful re-evaluation. Your other red blood cell indices (MCV, MCH, MCHC, and Total RBC count) are within normal limits, suggesting that the red cells themselves are of normal size and hemoglobin content, which complicates the interpretation of the low Hb and high PCV.",
+            "whyItMatters": "Low hemoglobin indicates reduced oxygen-carrying capacity, potentially leading to fatigue and weakness. The conflicting results for Hb and PCV are concerning as they suggest a possible measurement error or an underlying condition that needs urgent clarification. It's crucial to understand the true status of your red blood cells to address any potential health issues effectively.",
+            "simplifiedExplanation": "Your blood oxygen-carrying levels seem low, but your blood thickness is high, which is confusing. This needs a doctor's review to understand what's truly going on with your red blood cells."
+          },
+          {
+            "category": "Immunity",
+            "title": "Borderline Low Platelet Count",
+            "riskLevel": "Low",
+            "explanation": "Your Platelet Count is at the absolute lower limit of the normal range (150,000 cumm). Platelets are essential for blood clotting, stopping bleeding from injuries. While your count is technically 'normal', being at the very edge means it's considered borderline.",
+            "whyItMatters": "Although not critically low, a borderline platelet count might slightly increase your risk of bruising or slower clotting for minor cuts. It's usually not a major concern unless it drops further, but it's worth monitoring.",
+            "simplifiedExplanation": "Your blood clotting cells are on the low side of normal. This means you might bruise a little easier or bleed a bit longer, but it's not severe."
+          },
+          {
+            "category": "Immunity",
+            "title": "Healthy Immune System and No Active Inflammation",
+            "riskLevel": "Low",
+            "explanation": "All your white blood cell (WBC) counts, including Neutrophils, Lymphocytes, Eosinophils, Monocytes, and Basophils, are within their respective normal ranges. Additionally, your Erythrocyte Sedimentation Rate (ESR), a marker for inflammation, is also normal. These findings suggest that your immune system is currently functioning well and there are no signs of significant acute infection or systemic inflammation.",
+            "whyItMatters": "Normal WBC counts and ESR are reassuring indicators that your body is effectively managing its immune responses and is not experiencing widespread inflammatory processes. This is a positive sign for your general health and immune resilience.",
+            "simplifiedExplanation": "Your immune cells are all healthy, and there are no signs of infection or inflammation in your body right now. Good news for your immune health!"
+          }
+        ],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [
+              {
+                "title": "Boost Iron Intake",
+                "description": "Given your low hemoglobin, increasing iron-rich foods is crucial to support red blood cell production and oxygen transport.",
+                "steps": [
+                  "Incorporate lean red meat, poultry, and fish into your diet regularly.",
+                  "Eat iron-fortified cereals, bread, and pasta.",
+                  "Include plant-based iron sources like lentils, beans, spinach, and fortified plant milks.",
+                  "Pair iron-rich foods with Vitamin C sources (citrus fruits, bell peppers) to enhance iron absorption."
+                ]
+              },
+              {
+                "title": "Ensure Adequate Hydration",
+                "description": "Staying well-hydrated is essential for overall blood health and can sometimes influence PCV readings. It's a good practice for everyone.",
+                "steps": [
+                  "Drink at least 8-10 glasses of water daily, more if you are active or in a hot climate.",
+                  "Include water-rich foods like fruits and vegetables in your diet.",
+                  "Limit excessive caffeine and sugary drinks, as they can sometimes contribute to dehydration."
+                ]
+              }
+            ],
+            "suggestedMeals": [
+              {
+                "name": "Lentil and Spinach Curry with Brown Rice",
+                "description": "This plant-based meal is packed with non-heme iron from lentils and spinach, combined with Vitamin C from tomatoes and spices to aid absorption. Brown rice adds complex carbohydrates.",
+                "benefits": "Excellent source of iron, fiber, and various vitamins, supporting red blood cell health and digestion.",
+                "searchQuery": "Lentil spinach curry brown rice recipe"
+              },
+              {
+                "name": "Lean Beef Stir-fry with Broccoli and Bell Peppers",
+                "description": "A quick and nutrient-dense meal featuring heme iron from beef, and Vitamin C from broccoli and bell peppers, creating a synergistic effect for iron absorption.",
+                "benefits": "High in easily absorbable iron, protein, and antioxidants, beneficial for combating anemia and overall vitality.",
+                "searchQuery": "Lean beef broccoli bell pepper stir fry recipe"
+              }
+            ]
+          },
+          "exercise": [
+            {
+              "title": "Moderate Aerobic Activity",
+              "description": "Engage in regular moderate-intensity aerobic exercise to improve cardiovascular health and energy levels.",
+              "steps": [
+                "Aim for at least 30 minutes of brisk walking, jogging, cycling, or swimming most days of the week.",
+                "Gradually increase duration and intensity as your stamina improves."
+              ]
+            },
+            {
+              "title": "Strength Training",
+              "description": "Incorporate strength training exercises a few times a week to build muscle mass and support overall metabolism.",
+              "steps": [
+                "Perform bodyweight exercises (e.g., squats, push-ups) or use light weights 2-3 times per week.",
+                "Focus on proper form and listen to your body."
+              ]
+            }
+          ],
+          "sleep": [
+            {
+              "title": "Prioritize Quality Sleep",
+              "description": "Adequate sleep is vital for cellular repair, hormone regulation, and overall well-being, which can be particularly important when addressing conditions like anemia.",
+              "steps": [
+                "Aim for 7-9 hours of uninterrupted sleep per night.",
+                "Establish a consistent sleep schedule, going to bed and waking up at similar times daily.",
+                "Create a relaxing bedtime routine and ensure your sleep environment is dark, quiet, and cool."
+              ]
+            }
+          ],
+          "lifestyle": [
+            {
+              "title": "Manage Stress Effectively",
+              "description": "Chronic stress can impact various bodily functions, including immune health and nutrient absorption. Finding healthy ways to cope is beneficial.",
+              "steps": [
+                "Practice relaxation techniques such as deep breathing, meditation, or yoga.",
+                "Engage in hobbies or activities you enjoy to unwind.",
+                "Ensure you take breaks throughout your day to decompress."
+              ]
+            },
+            {
+              "title": "Seek Medical Consultation for Discrepancy",
+              "description": "Given the conflicting and unusual results (low Hemoglobin with high PCV), it is highly recommended to discuss these findings with your doctor.",
+              "steps": [
+                "Share these results with your primary care physician promptly.",
+                "Discuss the possibility of re-testing to confirm the values, especially Hemoglobin and PCV.",
+                "Follow your doctor's advice for further diagnostic steps or treatment plans."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1771384422229",
+      "timestamp": "2026-02-18T03:13:42.229Z",
+      "type": "PDF Upload",
+      "extracted_markers": [
+        {
+          "id": "rbc_count_123",
+          "name": "RBC Count",
+          "value": 4.2,
+          "unit": "x 10^12/L",
+          "range": {
+            "min": 4.5,
+            "max": 5.9
+          }
+        },
+        {
+          "id": "hemoglobin_hgb_456",
+          "name": "Hemoglobin (Hgb)",
+          "value": 12.5,
+          "unit": "g/dL",
+          "range": {
+            "min": 13.8,
+            "max": 17.2
+          }
+        },
+        {
+          "id": "hematocrit_hct_789",
+          "name": "Hematocrit (Hct)",
+          "value": 37.5,
+          "unit": "%",
+          "range": {
+            "min": 41,
+            "max": 50
+          }
+        },
+        {
+          "id": "mcv_101",
+          "name": "Mean Corpuscular Volume (MCV)",
+          "value": 89,
+          "unit": "fL",
+          "range": {
+            "min": 80,
+            "max": 96
+          }
+        },
+        {
+          "id": "wbc_count_112",
+          "name": "WBC Count",
+          "value": 11.5,
+          "unit": "x 10^9/L",
+          "range": {
+            "min": 4,
+            "max": 10
+          }
+        },
+        {
+          "id": "platelet_count_131",
+          "name": "Platelet Count",
+          "value": 280,
+          "unit": "x 10^9/L",
+          "range": {
+            "min": 150,
+            "max": 450
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "John Doe's blood test indicates mild normocytic anemia, suggesting reduced oxygen-carrying capacity. Additionally, a slightly elevated white blood cell count points towards an active immune response, possibly due to an underlying infection, correlating with his symptoms of fatigue and mild fever.",
+        "results": [
+          {
+            "name": "RBC Count",
+            "status": "Low",
+            "analysis": "A lower than normal red blood cell count indicates that your body may not be producing enough red blood cells or they are being lost/destroyed, contributing to anemia.",
+            "value": 4.2,
+            "unit": "x 10^12/L",
+            "range": {
+              "min": 4.5,
+              "max": 5.9
+            }
+          },
+          {
+            "name": "Hemoglobin (Hgb)",
+            "status": "Low",
+            "analysis": "Hemoglobin is the protein in red blood cells that carries oxygen. A low level means less oxygen is being delivered to your tissues and organs, a key indicator of anemia.",
+            "value": 12.5,
+            "unit": "g/dL",
+            "range": {
+              "min": 13.8,
+              "max": 17.2
+            }
+          },
+          {
+            "name": "Hematocrit (Hct)",
+            "status": "Low",
+            "analysis": "Hematocrit measures the percentage of your blood volume made up of red blood cells. A low percentage reinforces the diagnosis of anemia, as there are fewer red blood cells circulating.",
+            "value": 37.5,
+            "unit": "%",
+            "range": {
+              "min": 41,
+              "max": 50
+            }
+          },
+          {
+            "name": "Mean Corpuscular Volume (MCV)",
+            "status": "Normal",
+            "analysis": "MCV indicates the average size of your red blood cells. A normal MCV despite low RBCs, hemoglobin, and hematocrit suggests 'normocytic anemia,' where red cells are of normal size but there aren't enough of them, or they are diluted.",
+            "value": 89,
+            "unit": "fL",
+            "range": {
+              "min": 80,
+              "max": 96
+            }
+          },
+          {
+            "name": "WBC Count",
+            "status": "High",
+            "analysis": "White blood cells are crucial for your immune system. An elevated count often signals that your body is fighting an infection or experiencing an inflammatory response.",
+            "value": 11.5,
+            "unit": "x 10^9/L",
+            "range": {
+              "min": 4,
+              "max": 10
+            }
+          },
+          {
+            "name": "Platelet Count",
+            "status": "Normal",
+            "analysis": "Platelets are essential for blood clotting. A normal count indicates that your body's clotting ability is likely functioning well.",
+            "value": 280,
+            "unit": "x 10^9/L",
+            "range": {
+              "min": 150,
+              "max": 450
+            }
+          }
+        ],
+        "detailedInsights": [
+          {
+            "category": "Immunity",
+            "title": "Elevated White Blood Cell Count Suggests Active Immune Response",
+            "riskLevel": "Medium",
+            "explanation": "Your white blood cell (WBC) count is slightly above the normal reference range. WBCs are the primary defenders against infections and foreign invaders in your body. An elevated count typically indicates that your immune system is actively working to fight off something, such as an infection or an inflammatory process.",
+            "whyItMatters": "While a mild elevation isn't always cause for alarm, especially with symptoms like mild fever, it warrants further investigation to identify the underlying cause of your body's immune activation. Untreated infections can lead to more serious health issues.",
+            "simplifiedExplanation": "Your body's defense cells are high, likely because you're fighting an infection or inflammation."
+          },
+          {
+            "category": "Other",
+            "title": "Mild Normocytic Anemia Identified",
+            "riskLevel": "Medium",
+            "explanation": "Your Red Blood Cell (RBC) count, Hemoglobin (Hgb), and Hematocrit (Hct) levels are all slightly below the normal range, indicating mild anemia. However, your Mean Corpuscular Volume (MCV) is within normal limits, classifying this as 'normocytic' anemia. This means your red blood cells are of normal size, but there aren't enough of them or they are diluted, which can be caused by various factors including chronic disease, acute blood loss, or inflammation/infection.",
+            "whyItMatters": "Anemia can lead to symptoms like fatigue, dizziness, and shortness of breath due to reduced oxygen delivery to tissues. Identifying the cause of normocytic anemia is crucial, especially in the context of a possible infection, as resolving the underlying issue is key to correcting the anemia.",
+            "simplifiedExplanation": "You have a mild form of anemia where your red blood cells are normal-sized but too few, making you feel tired."
+          }
+        ],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [
+              {
+                "title": "Boost Iron Intake (Focus on Bioavailable Sources)",
+                "description": "While your anemia is normocytic, ensuring adequate iron intake supports overall red blood cell health and can aid recovery. Focus on heme iron for better absorption.",
+                "steps": [
+                  "Include lean red meat, poultry, and fish regularly.",
+                  "Pair plant-based iron sources (beans, lentils, spinach) with Vitamin C-rich foods (citrus, bell peppers) to enhance absorption.",
+                  "Limit consumption of tea, coffee, and calcium supplements around iron-rich meals, as they can inhibit absorption."
+                ]
+              },
+              {
+                "title": "Support Your Immune System with Nutrient-Dense Foods",
+                "description": "Given your elevated WBC count, prioritize foods rich in vitamins, minerals, and antioxidants to strengthen your body's defenses.",
+                "steps": [
+                  "Consume a variety of colorful fruits and vegetables daily (e.g., berries, spinach, broccoli, sweet potatoes).",
+                  "Incorporate immune-boosting nutrients like Vitamin C, Vitamin D, Zinc (found in nuts, seeds, lean meats), and probiotics (yogurt, kefir).",
+                  "Stay well-hydrated by drinking plenty of water throughout the day."
+                ]
+              }
+            ],
+            "suggestedMeals": [
+              {
+                "name": "Spinach and Lentil Stew with Citrus Salad",
+                "description": "A hearty stew packed with plant-based iron from lentils and spinach, combined with a side salad dressed with lemon or orange for vitamin C to aid iron absorption.",
+                "benefits": "High in iron, fiber, vitamins C and K, and antioxidants. Supports red blood cell production and immune function.",
+                "searchQuery": "lentil spinach stew vitamin c salad recipe"
+              },
+              {
+                "name": "Chicken and Vegetable Stir-fry with Brown Rice",
+                "description": "Lean chicken provides heme iron and protein, while a colorful array of vegetables (broccoli, bell peppers, carrots) offers a wide range of vitamins and antioxidants.",
+                "benefits": "Excellent source of lean protein, iron, Vitamin C, and various B vitamins, supporting energy and immune health.",
+                "searchQuery": "chicken vegetable stir fry brown rice healthy recipe"
+              }
+            ]
+          },
+          "exercise": [
+            {
+              "title": "Gentle Movement and Rest",
+              "description": "With symptoms of fatigue and a possible infection, prioritize rest. When feeling up to it, incorporate light, low-impact activities.",
+              "steps": [
+                "Opt for gentle walks (15-30 minutes) if energy levels allow, avoiding overexertion.",
+                "Practice light stretching or yoga to maintain flexibility without straining your body.",
+                "Listen to your body and take rest days whenever needed, especially if symptoms like fever persist."
+              ]
+            }
+          ],
+          "sleep": [
+            {
+              "title": "Prioritize Restorative Sleep",
+              "description": "Adequate sleep is vital for immune function, energy restoration, and overall recovery, especially when your body is fighting a potential infection and dealing with anemia.",
+              "steps": [
+                "Aim for 7-9 hours of quality sleep per night, even more if you feel fatigued.",
+                "Establish a consistent sleep schedule, going to bed and waking up at the same time daily, even on weekends.",
+                "Create a relaxing bedtime routine (e.g., warm bath, reading, meditation) and ensure your bedroom is dark, quiet, and cool."
+              ]
+            }
+          ],
+          "lifestyle": [
+            {
+              "title": "Follow Medical Advice and Monitor Symptoms",
+              "description": "Your current health status warrants close medical attention. Following up with your physician is the most crucial step.",
+              "steps": [
+                "Adhere strictly to your doctor's recommendations for further testing (e.g., blood culture, chest X-ray, urinalysis) to identify the source of infection and cause of anemia.",
+                "Monitor your symptoms (fatigue, fever, dizziness) and report any changes or worsening to your healthcare provider promptly.",
+                "Avoid self-medicating or starting new supplements without consulting your doctor, as this could interfere with diagnosis or treatment."
+              ]
+            },
+            {
+              "title": "Practice Good Hygiene and Stress Management",
+              "description": "Supporting your immune system extends beyond diet; managing stress and preventing spread of potential infection are key.",
+              "steps": [
+                "Wash hands frequently with soap and water for at least 20 seconds, especially after coughing, sneezing, or being in public.",
+                "Implement stress-reduction techniques like mindfulness, deep breathing exercises, or spending time in nature to support overall immune health.",
+                "Avoid close contact with others if you suspect an infectious illness to prevent transmission."
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

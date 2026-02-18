@@ -49,13 +49,37 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
     const handleFileSelect = async (e: React.ChangeEvent<HTMLInputElement>) => {
         if (e.target.files && e.target.files[0]) {
             const file = e.target.files[0];
+            
+            // Validate file type
+            const validTypes = ['application/pdf', 'image/png', 'image/jpeg', 'image/jpg'];
+            if (!validTypes.includes(file.type)) {
+                alert('Invalid file type. Please upload a PDF or image file (PNG/JPG).');
+                if (fileInputRef.current) fileInputRef.current.value = '';
+                return;
+            }
+
+            // Validate file size (max 100MB)
+            const maxSize = 100 * 1024 * 1024; // 100MB
+            if (file.size > maxSize) {
+                alert('File is too large. Please upload a file smaller than 10MB.');
+                if (fileInputRef.current) fileInputRef.current.value = '';
+                return;
+            }
+
             setUploading(true);
             try {
                 const result = await uploadBloodReport(file);
+                
+                // Validate result before using it
+                if (!result || !result.extracted_markers || !result.analysis) {
+                    throw new Error('Invalid response from server');
+                }
+                
                 onAnalyzeComplete(result);
-            } catch (err) {
+            } catch (err: any) {
                 console.error("Upload error", err);
-                alert("Failed to upload/analyze file.");
+                const errorMessage = err?.message || 'Failed to upload/analyze file. Please try again.';
+                alert(errorMessage);
             } finally {
                 setUploading(false);
                 // Reset input

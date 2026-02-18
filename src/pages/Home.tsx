@@ -9,7 +9,6 @@ const categoryIcons: Record<string, string> = {
   'Metabolism': '/images/metabolism.png',
   'Immunity': '/images/immune.png',
   'Hormones': '/images/dna.png',
-  'Organ Health': '/images/liver.png',
   'Other': '/images/cardiogram.png'
 };
 
@@ -31,7 +30,10 @@ export function Home() {
       <div className="p-10 text-center border-2 border-dashed border-gray-300 rounded-xl">
         <h2 className="text-xl font-bold text-gray-700">No Health Reports Found</h2>
         <p className="text-gray-500 mt-2">Upload a blood test report or enter data in the Client App to see analysis here.</p>
-        <a href="http://localhost" className="mt-4 inline-block bg-primary-600 text-white px-4 py-2 rounded-lg font-bold">
+        <a
+          href="http://localhost"
+          className="mt-4 inline-block bg-primary-600 text-white px-4 py-2 rounded-lg font-bold"
+        >
           Go to Upload
         </a>
       </div>
@@ -41,12 +43,24 @@ export function Home() {
   // Calculate score based on markers status (Mock logic since we don't have a real score model yet)
   const markers = report.analysis.results;
   const normalCount = markers.filter(m => m.status === 'Normal').length;
-  const overallScore = Math.round((normalCount / markers.length) * 100) || 0;
+  // Use AI score if available, otherwise fallback to simple calc
+  const overallScore = (report.analysis as any).score || Math.round((normalCount / markers.length) * 100) || 0;
 
   const insights = report.analysis.detailedInsights || [];
 
+  // Helper to render **bold** markdown as <strong> elements
+  const renderBoldText = (text: string) => {
+    const parts = text.split(/(\*\*[^*]+\*\*)/g);
+    return parts.map((part, i) => {
+      if (part.startsWith('**') && part.endsWith('**')) {
+        return <strong key={i} className="font-bold text-gray-900">{part.slice(2, -2)}</strong>;
+      }
+      return <span key={i}>{part}</span>;
+    });
+  };
+
   const getIcon = (category: string) => {
-    return categoryIcons[category] || categoryIcons['Other'];
+    return categoryIcons[category] || '/images/cardiogram.png';
   };
 
   return (
@@ -68,7 +82,7 @@ export function Home() {
         <h2 className="mb-6 font-serif text-xl font-bold text-gray-900">
           Overall Health Score
         </h2>
-        <Card className="border-l-4 border-l-primary-500 bg-gradient-to-br from-primary-50 to-white">
+        <Card className="border-l-4 border-l-primary-500 bg-linear-to-br from-primary-50 to-white">
           <div className="flex items-center justify-between">
             <div>
               <p className="text-sm font-bold text-gray-700">
@@ -79,7 +93,7 @@ export function Home() {
                 {markers.length} biomarkers analyzed
               </p>
               <p className="mt-1 text-sm font-medium text-gray-500">
-                Summary: {report.analysis.summary.substring(0, 100)}...
+                Summary: {renderBoldText(report.analysis.summary.substring(0, 150))}
               </p>
             </div>
             <div className="flex h-28 w-28 items-center justify-center rounded-full bg-primary-100 text-5xl">

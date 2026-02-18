@@ -11,6 +11,7 @@ services:
       - PORT=3000
     volumes:
       - ./server/uploads:/app/uploads
+      - ./server/database.json:/app/database.json
 
   client:
     build: ./client

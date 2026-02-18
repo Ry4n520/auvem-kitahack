@@ -26,8 +26,20 @@ function App() {
 
 
   const handleAnalyzeComplete = (response: UploadResponse) => {
-    setMarkers(response.extracted_markers);
-    setAnalysis(response.analysis);
+    try {
+      // Validate response structure
+      if (!response || !response.extracted_markers || !response.analysis) {
+        setError('Invalid response from server');
+        return;
+      }
+
+      setMarkers(response.extracted_markers);
+      setAnalysis(response.analysis);
+      setError(null); // Clear any previous errors
+    } catch (err: any) {
+      console.error('Error processing upload response:', err);
+      setError(err?.message || 'Failed to process upload response');
+    }
   };
 
   const handleAnalyze = async () => {
@@ -62,7 +74,7 @@ function App() {
         <header className="mb-8">
           <a
             href="http://localhost:5173/"
-            className="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-white shadow-sm border border-slate-200 hover:bg-slate-50 hover:shadow transition-all mb-6 group gap-2"
+            className="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-white shadow-sm border border-slate-200 hover:bg-slate-50 hover:shadow transition-all mb-6 group gap-2 font-medium text-slate-700 hover:text-blue-600"
             title="Go to Home Dashboard"
           >
             <img
@@ -70,6 +82,7 @@ function App() {
               alt="Home"
               className="w-5 h-5 object-contain opacity-70 group-hover:opacity-100 transition-opacity"
             />
+            <span className="text-xl"></span> Back to Dashboard
           </a>
           <div className="flex items-center gap-3 mb-2">
             <div className="bg-blue-600 p-2 rounded-lg shadow-lg shadow-blue-200">

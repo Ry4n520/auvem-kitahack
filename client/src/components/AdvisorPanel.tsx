@@ -50,7 +50,7 @@ export const AdvisorPanel: React.FC<AdvisorPanelProps> = ({ analysis, loading, e
                     <>
                         <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 rounded-xl text-center shadow-sm">
                             <div className="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-3">
-                                <img src="/images/loading.png" alt="Success" className="w-6 h-6 object-contain opacity-60" />
+                                <img src="/images/loading.png" alt="Success" className="w-16 h-16 object-contain opacity-60" />
                             </div>
                             <h3 className="text-emerald-800 font-bold text-lg mb-1">Analysis Complete!</h3>
                             <p className="text-emerald-700 text-sm mb-4">Your report has been saved directly to your dashboard.</p>

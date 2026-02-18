@@ -99,8 +99,20 @@ export function ReportsVault() {
                     title="Download JSON"
                   >
                     <Download className="w-4 h-4" />
-                    Download
+                    Download JSON
                   </button>
+                  {report.file_path && (
+                    <a
+                      href={`http://localhost:3000${report.file_path}`}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="flex items-center gap-2 rounded-lg border-2 border-blue-100 px-3 py-2 font-bold text-blue-600 hover:bg-blue-50 transition-colors"
+                      title="Download Original File"
+                    >
+                      <Download className="w-4 h-4" />
+                      Original File
+                    </a>
+                  )}
                   <button
                     type="button"
                     className="flex items-center gap-2 rounded-lg border-2 border-red-100 px-3 py-2 font-bold text-red-600 hover:bg-red-50 transition-colors"

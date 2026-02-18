@@ -13,23 +13,23 @@ const tabs: { id: TabId; label: string; icon: string }[] = [
 
 const getMealImage = (mealName: string): string => {
   const name = mealName.toLowerCase();
-  
+
   // Map meal keywords to their corresponding images
   if (name.includes('salmon')) return './images/meals/salmon_rice_bowl.jpg';
   if (name.includes('chicken')) return './images/meals/grilled_chicken_salad.jpg';
-  if (name.includes('oatmeal') || name.includes('berries')) return './images/meals/oatmeal_berries.jpg';
+  if (name.includes('oatmeal') || name.includes('berries') || name.includes('berry')) return './images/meals/oatmeal_berries.jpg';
   if (name.includes('quinoa') || name.includes('stir-fry') || name.includes('bell pepper')) return './images/meals/quinoa_vege.jpg';
   if (name.includes('yogurt') || name.includes('parfait')) return './images/meals/greek_yogurt.jpg';
   if (name.includes('shrimp') || name.includes('spinach') || name.includes('omelet')) return './images/meals/shrimp.jpg';
   if (name.includes('avocado') || name.includes('toast')) return './images/meals/avocado.jpg';
-  if (name.includes('chickpea') || name.includes('chili') || name.includes('stew')) return './images/meals/chickpea.jpg';
+  if (name.includes('chickpea') || name.includes('chili') || name.includes('stew')) return './images/meals/chickenpea.jpg';
   if (name.includes('tuna') || name.includes('lettuce wrap')) return './images/meals/tuna.jpg';
   if (name.includes('turkey') || name.includes('cauliflower')) return './images/meals/cauliflower.jpg';
   if (name.includes('sweet potato') || name.includes('beans')) return './images/meals/sweet_potato.jpg';
   if (name.includes('tofu') || name.includes('black bean')) return './images/meals/tofu.jpg';
   if (name.includes('lentil') || name.includes('soup')) return './images/meals/stew.jpg';
   if (name.includes('egg') || name.includes('brown rice')) return './images/meals/brown_rice.jpg';
-  
+
   // Default fallback
   return "Not Available";
 };
@@ -111,7 +111,7 @@ export function DietLifestyle() {
               {meals.map((meal: any, idx: number) => (
                 <Card key={idx} className="overflow-hidden border-l-4 border-l-accent-500">
                   <div className="flex flex-col gap-6 lg:flex-row">
-                  <div className="shrink-0 lg:w-80 bg-gray-100 flex items-center justify-center rounded-lg overflow-hidden min-h-[200px]">
+                    <div className="shrink-0 lg:w-80 bg-gray-100 flex items-center justify-center rounded-lg overflow-hidden min-h-[200px]">
                       {getMealImage(meal.name) ? (
                         <img
                           src={getMealImage(meal.name)}

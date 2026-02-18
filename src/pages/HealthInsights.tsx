@@ -33,7 +33,18 @@ export function HealthInsights() {
 
   const insights = report.analysis.detailedInsights || [];
 
-  // Maps categories to images (simplified logic)
+  // Helper to render **bold** markdown as <strong> elements
+  const renderBoldText = (text: string) => {
+    const parts = text.split(/(\*\*[^*]+\*\*)/g);
+    return parts.map((part, i) => {
+      if (part.startsWith('**') && part.endsWith('**')) {
+        return <strong key={i} className="font-bold text-gray-900">{part.slice(2, -2)}</strong>;
+      }
+      return <span key={i}>{part}</span>;
+    });
+  };
+
+  // Maps categories to images
   const getIcon = (category: string) => {
     const cat = category.toLowerCase();
     if (cat.includes('heart') || cat.includes('cardio')) return '/images/heart.png';
@@ -41,7 +52,6 @@ export function HealthInsights() {
     if (cat.includes('nutri') || cat.includes('vitamin')) return '/images/nutrition.png';
     if (cat.includes('immun') || cat.includes('white blood cell')) return '/images/immune.png';
     if (cat.includes('hormones') || cat.includes('estrogen')) return '/images/hormones.png';
-    if (cat.includes('organ') || cat.includes('liver')) return '/images/organ.png';
     return '/images/cardiogram.png'; // Default
   };
 
@@ -80,14 +90,14 @@ export function HealthInsights() {
                   <div>
                     <p className="text-sm font-bold text-gray-800">What we found</p>
                     <p className="mt-1 text-base font-medium text-gray-700 leading-relaxed">
-                      {insight.explanation}
+                      {renderBoldText(insight.explanation)}
                     </p>
                   </div>
                   {insight.whyItMatters && (
                     <div className="rounded-lg bg-gray-50/80 p-4">
                       <p className="text-sm font-bold text-gray-800">Why it matters</p>
                       <p className="mt-1 text-base font-medium text-gray-700 leading-relaxed">
-                        {insight.whyItMatters}
+                        {renderBoldText(insight.whyItMatters)}
                       </p>
                     </div>
                   )}
