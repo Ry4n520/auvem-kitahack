@@ -73,7 +73,7 @@ function App() {
       <main className="flex-1 p-6 md:p-8 overflow-y-auto">
         <header className="mb-8">
           <a
-            href="http://localhost:5173/"
+            href="http://localhost:5176/"
             className="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-white shadow-sm border border-slate-200 hover:bg-slate-50 hover:shadow transition-all mb-6 group gap-2 font-medium text-slate-700 hover:text-blue-600"
             title="Go to Home Dashboard"
           >

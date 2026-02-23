@@ -1,6 +1,4195 @@
 {
   "reports": [
     {
+      "id": "1771831682868",
+      "timestamp": "2026-02-23T07:28:02.868Z",
+      "type": "Manual Entry",
+      "markers": [
+        {
+          "id": "1771831665667",
+          "name": "Hemoglobin",
+          "value": 1,
+          "unit": "1",
+          "range": {
+            "min": 13.5,
+            "max": 17.5
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "Your **Hemoglobin** level is **critical** at **1** (normal range 13.5-17.5). This indicates **severe anemia**, a serious condition where your blood can't carry enough oxygen. **Immediate medical attention is strongly advised** to determine the cause and appropriate treatment.",
+        "results": [
+          {
+            "name": "Hemoglobin",
+            "status": "Critical",
+            "analysis": "Hemoglobin is a protein in red blood cells that carries oxygen from your lungs to the rest of your body. An extremely low level like this means your body's tissues and organs are not getting enough oxygen, which can be very serious and requires urgent medical evaluation.",
+            "value": 1,
+            "unit": "1",
+            "range": {
+              "min": 13.5,
+              "max": 17.5
+            }
+          }
+        ],
+        "detailedInsights": [
+          {
+            "category": "Nutrition",
+            "title": "Severe Anemia and Potential Nutritional Deficiencies",
+            "riskLevel": "High",
+            "explanation": "A critically low hemoglobin level of 1 is highly indicative of severe anemia. While many causes exist, severe iron deficiency is a common culprit. Other nutritional deficiencies, such as Vitamin B12 or folate, can also contribute to different types of anemia. At this extreme level, the body's ability to produce healthy red blood cells is severely compromised.",
+            "whyItMatters": "Untreated severe anemia can lead to serious health complications, affecting energy levels, cognitive function, and organ health. Identifying and addressing any underlying nutritional deficiencies is crucial for recovery and preventing recurrence.",
+            "simplifiedExplanation": "Your blood is critically low in oxygen-carrying protein, possibly due to not enough iron or other key nutrients."
+          },
+          {
+            "category": "Heart Health",
+            "title": "Significant Strain on the Cardiovascular System",
+            "riskLevel": "High",
+            "explanation": "When hemoglobin is critically low, the heart has to work much harder and faster to pump what little oxygen-carrying blood there is around the body to meet the demands of your tissues and organs. This increased workload can put significant strain on the heart, potentially leading to symptoms like palpitations, shortness of breath, and even heart failure in severe, untreated cases.",
+            "whyItMatters": "Chronic or severe strain on the heart due to anemia can damage heart muscle over time and exacerbate existing heart conditions. It's a serious risk to overall cardiovascular health.",
+            "simplifiedExplanation": "Your heart is working overtime to get oxygen where it needs to go, which can be dangerous."
+          },
+          {
+            "category": "Metabolism",
+            "title": "Impaired Energy Production and Cellular Function",
+            "riskLevel": "High",
+            "explanation": "Oxygen is fundamental for cellular respiration, the process by which cells convert glucose into energy (ATP). With critically low hemoglobin, oxygen delivery to cells throughout the body is severely hampered. This leads to profound fatigue, weakness, and impaired function across all body systems, as cells cannot produce energy efficiently.",
+            "whyItMattes": "Long-term oxygen deprivation at the cellular level can lead to organ dysfunction and widespread metabolic slowdown, significantly impacting quality of life and overall health.",
+            "simplifiedExplanation": "Your body's cells aren't getting enough oxygen to make energy, causing severe tiredness and weakness."
+          },
+          {
+            "category": "Immunity",
+            "title": "Compromised Immune System Function",
+            "riskLevel": "High",
+            "explanation": "Severe anemia can negatively impact the immune system. Optimal immune cell function, including the production and activity of white blood cells, relies on adequate oxygen and nutrient delivery. When these are compromised, the body's ability to fight off infections can be reduced, making you more susceptible to illness.",
+            "whyItMatters": "A weakened immune system increases the risk of frequent and more severe infections, potentially slowing recovery and complicating underlying health issues.",
+            "simplifiedExplanation": "Low hemoglobin can weaken your body's ability to fight off sickness."
+          },
+          {
+            "category": "Hormones",
+            "title": "Systemic Stress Response and Potential Hormonal Imbalance",
+            "riskLevel": "High",
+            "explanation": "A critically low hemoglobin level represents a severe physiological stressor on the body. This can trigger a significant stress response, leading to increased production of stress hormones like cortisol. While not a direct hormonal deficiency, chronic stress from severe anemia can disrupt the delicate balance of other hormones, potentially affecting sleep, mood, and overall endocrine function.",
+            "whyItMatters": "Persistent high stress hormone levels can have widespread negative effects, impacting metabolism, immune function, and mental well-being, complicating recovery from anemia.",
+            "simplifiedExplanation": "Severe anemia puts your body under extreme stress, which can upset your body's hormone balance."
+          },
+          {
+            "category": "Other",
+            "title": "Urgent Need for Medical Intervention",
+            "riskLevel": "Critical",
+            "explanation": "A hemoglobin level of 1 is extremely low and is considered a medical emergency. This level of anemia is life-threatening and requires immediate attention from a healthcare professional to diagnose the underlying cause and initiate appropriate treatment, which may include blood transfusions.",
+            "whyItMatters": "Delaying treatment for severe anemia can lead to critical organ damage, further compromise health, and can be fatal. Prompt medical evaluation is paramount.",
+            "simplifiedExplanation": "This is a very serious result. You need to see a doctor immediately."
+          }
+        ],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [
+              {
+                "title": "Prioritize Iron-Rich Foods (as part of medical treatment)",
+                "description": "While dietary changes alone will not resolve a critical hemoglobin level of 1, incorporating iron-rich foods can support your body's recovery once medical treatment has begun. Focus on heme iron (from animal sources, more easily absorbed) and non-heme iron (from plant sources, absorption boosted by Vitamin C).",
+                "steps": [
+                  "Consult your doctor about iron supplementation, as dietary intake alone is insufficient for critical anemia.",
+                  "Include lean red meat, poultry, and fish in your diet (if appropriate and approved by your doctor).",
+                  "Pair plant-based iron sources like spinach, lentils, and beans with Vitamin C-rich foods (e.g., citrus fruits, bell peppers).",
+                  "Avoid consuming calcium-rich foods or coffee/tea with iron-rich meals, as they can inhibit iron absorption."
+                ]
+              },
+              {
+                "title": "Ensure Adequate Folate and Vitamin B12 Intake",
+                "description": "Certain anemias are caused by deficiencies in folate and Vitamin B12. Including foods rich in these vitamins can support overall red blood cell health, in conjunction with medical guidance for your specific condition.",
+                "steps": [
+                  "Eat leafy green vegetables (spinach, kale), citrus fruits, and fortified cereals for folate.",
+                  "Include dairy products, eggs, fish, and fortified foods for Vitamin B12 (especially important for vegetarians/vegans)."
+                ]
+              }
+            ],
+            "suggestedMeals": [
+              {
+                "name": "Spinach and Mushroom Omelet",
+                "description": "Eggs provide protein, and spinach is an excellent source of non-heme iron. Adding mushrooms and pairing with a side of bell peppers (rich in Vitamin C) can enhance iron absorption.",
+                "benefits": "Good source of iron, protein, and potentially Vitamin C to aid absorption.",
+                "searchQuery": "spinach mushroom omelet recipe with bell peppers"
+              },
+              {
+                "name": "Brown Rice Bowl with Soft-Boiled Egg and Spinach",
+                "description": "This meal offers non-heme iron from spinach and whole grains from brown rice, complemented by protein from the egg. A squeeze of lemon juice can help with iron absorption.",
+                "benefits": "Provides iron, protein, fiber, and supports iron absorption.",
+                "searchQuery": "brown rice bowl soft boiled egg spinach recipe"
+              },
+              {
+                "name": "Chickpea Salad with Lemon-Tahini Dressing",
+                "description": "Chickpeas are a good source of non-heme iron and fiber. The lemon in the dressing provides Vitamin C, which significantly boosts iron absorption from plant sources.",
+                "benefits": "Plant-based iron, fiber, and Vitamin C for enhanced absorption.",
+                "searchQuery": "chickpea salad lemon tahini dressing recipe"
+              },
+              {
+                "name": "Salmon Rice Bowl",
+                "description": "Salmon is a good source of protein and essential fatty acids. While not a primary source of iron, it contributes to overall nutritional well-being, which is vital for recovery from severe anemia.",
+                "benefits": "Rich in protein and omega-3 fatty acids, supporting overall health.",
+                "searchQuery": "salmon rice bowl recipe healthy"
+              }
+            ]
+          },
+          "exercise": [
+            {
+              "title": "Prioritize Rest and Consult Your Doctor",
+              "description": "With a critically low hemoglobin level of 1, any form of strenuous exercise is unsafe and strongly discouraged. Your body is severely deprived of oxygen, and exertion could place dangerous strain on your heart and other organs.",
+              "steps": [
+                "Absolutely avoid strenuous physical activity.",
+                "Focus on complete rest and minimize all physical exertion.",
+                "Do not resume or begin any exercise program without direct approval and guidance from your medical doctor, who will assess your recovery and current health status."
+              ]
+            }
+          ],
+          "sleep": [
+            {
+              "title": "Maximize Restful Sleep for Recovery",
+              "description": "Adequate and restful sleep is crucial for your body's healing and recovery process, especially when dealing with severe anemia. Prioritizing sleep allows your body to conserve energy and focus on repair.",
+              "steps": [
+                "Aim for 7-9 hours of quality sleep per night.",
+                "Establish a consistent sleep schedule, going to bed and waking up around the same time each day.",
+                "Create a comfortable and dark sleep environment, free from distractions.",
+                "Avoid caffeine and heavy meals close to bedtime."
+              ]
+            }
+          ],
+          "lifestyle": [
+            {
+              "title": "Seek Immediate Medical Attention",
+              "description": "A hemoglobin level of 1 is a medical emergency. The most important lifestyle action you can take right now is to seek immediate medical attention from a healthcare professional.",
+              "steps": [
+                "Contact your doctor or go to an emergency room without delay.",
+                "Follow all medical advice regarding diagnosis, treatment (e.g., blood transfusions, iron infusions), and follow-up care.",
+                "Communicate any symptoms you are experiencing (fatigue, shortness of breath, dizziness) clearly to your healthcare provider."
+              ]
+            },
+            {
+              "title": "Manage Stress and Prioritize Mental Well-being",
+              "description": "Dealing with a critical health condition can be stressful. Managing stress is important for overall recovery, even if it doesn't directly raise hemoglobin.",
+              "steps": [
+                "Practice gentle relaxation techniques like deep breathing or very light meditation (if medically cleared).",
+                "Seek support from friends, family, or a counselor.",
+                "Avoid activities that cause additional stress during this critical period."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1771831609818",
+      "timestamp": "2026-02-23T07:26:49.818Z",
+      "type": "Manual Entry",
+      "markers": [
+        {
+          "id": "1771831583094",
+          "name": "Glucose",
+          "value": 1,
+          "unit": "1",
+          "range": {
+            "min": 70,
+            "max": 99
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "Your **Glucose** level is **normal** at **90 mg/dL**, indicating healthy blood sugar regulation. Maintaining this balance is crucial for your overall **metabolic health** and **energy** levels.",
+        "results": [
+          {
+            "name": "Glucose",
+            "status": "Normal",
+            "analysis": "Your blood glucose level is within the healthy range. This indicates good blood sugar control, which is essential for energy, metabolic health, and reducing the risk of conditions like type 2 diabetes.",
+            "value": 90,
+            "unit": "mg/dL",
+            "range": {
+              "min": 70,
+              "max": 99
+            }
+          }
+        ],
+        "detailedInsights": [
+          {
+            "category": "Metabolism",
+            "title": "Excellent Blood Sugar Control",
+            "riskLevel": "Low",
+            "explanation": "Your blood glucose level falls perfectly within the healthy reference range. This suggests that your body is effectively regulating blood sugar, which is a key indicator of good metabolic health.",
+            "whyItMatters": "Stable blood sugar levels are crucial for sustained energy throughout the day, optimal organ function, and significantly reduce the long-term risk of developing conditions like type 2 diabetes, insulin resistance, and related cardiovascular issues.",
+            "simplifiedExplanation": "Your body is doing a great job keeping your blood sugar steady, which means good energy and lower risk for health problems later."
+          },
+          {
+            "category": "Nutrition",
+            "title": "Sustaining Healthy Eating Habits",
+            "riskLevel": "Low",
+            "explanation": "Your normal glucose levels often reflect a balanced diet that helps prevent sharp spikes and drops in blood sugar. This usually involves consuming a good mix of complex carbohydrates, lean proteins, and healthy fats.",
+            "whyItMatters": "Continuing a nutritious eating pattern is vital for long-term health, weight management, and preventing metabolic disorders, even when current markers are optimal. Good nutrition supports stable energy and cellular health.",
+            "simplifiedExplanation": "Your diet seems to be working well to keep your blood sugar steady. Keep up the good eating!"
+          },
+          {
+            "category": "Heart Health",
+            "title": "Positive Indicator for Cardiovascular Well-being",
+            "riskLevel": "Low",
+            "explanation": "While not a direct heart marker, healthy blood glucose levels are indirectly beneficial for cardiovascular health. High blood sugar can damage blood vessels over time, contributing to hardening of the arteries and heart disease. Your normal level suggests this risk factor is well-managed.",
+            "whyItMatters": "Maintaining normal glucose helps protect your blood vessels and heart from damage, reducing your risk of heart attacks, strokes, and other cardiovascular diseases.",
+            "simplifiedExplanation": "Good blood sugar is also good for your heart, helping to keep your blood vessels healthy."
+          },
+          {
+            "category": "Immunity",
+            "title": "Supporting Immune System Function",
+            "riskLevel": "Low",
+            "explanation": "While not a direct immune marker, stable blood sugar levels are conducive to a healthy immune system. Chronic high blood sugar can impair immune cell function, making the body more susceptible to infections. Your normal levels help maintain optimal immune response.",
+            "whyItMatters": "A robust immune system is essential for fighting off infections and maintaining overall health. Good glucose control contributes to its efficient functioning.",
+            "simplifiedExplanation": "Steady blood sugar helps your immune system stay strong and fight off sickness better."
+          },
+          {
+            "category": "Hormones",
+            "title": "Balanced Insulin Response",
+            "riskLevel": "Low",
+            "explanation": "Normal blood glucose levels imply that your body's hormone insulin is functioning effectively. Insulin is responsible for moving glucose from your blood into your cells for energy. A balanced insulin response is a sign of healthy endocrine system function.",
+            "whyItMatters": "Proper insulin function is critical for energy production, nutrient storage, and preventing hormonal imbalances that can lead to weight gain, fatigue, and other metabolic issues.",
+            "simplifiedExplanation": "Your body's hormone that handles sugar (insulin) is working well, meaning good energy and balance."
+          },
+          {
+            "category": "Other",
+            "title": "Consistent Energy Levels",
+            "riskLevel": "Low",
+            "explanation": "Stable blood glucose levels ensure a steady supply of energy to your cells and brain. This helps prevent energy crashes, fatigue, and mood swings often associated with fluctuating blood sugar.",
+            "whyItMatters": "Consistent energy levels are fundamental for productivity, mood stability, cognitive function, and overall quality of life.",
+            "simplifiedExplanation": "Stable blood sugar means you likely have more consistent energy and better mood throughout the day."
+          }
+        ],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [
+              {
+                "title": "Maintain Balanced Meals",
+                "description": "Continue to combine complex carbohydrates with lean proteins and healthy fats at each meal to sustain energy and blood sugar levels.",
+                "steps": [
+                  "Prioritize whole grains over refined carbohydrates.",
+                  "Include a source of lean protein (e.g., chicken, fish, legumes) with every meal.",
+                  "Add healthy fats like avocado, nuts, or olive oil to your diet."
+                ]
+              },
+              {
+                "title": "Hydrate Adequately",
+                "description": "Drinking enough water supports metabolic processes and overall health.",
+                "steps": [
+                  "Aim for 8-10 glasses of water daily.",
+                  "Carry a reusable water bottle to encourage consistent hydration."
+                ]
+              }
+            ],
+            "suggestedMeals": [
+              {
+                "name": "Oatmeal with Berries",
+                "description": "A breakfast of whole-grain oats topped with fresh berries, providing sustained energy.",
+                "benefits": "Sustained energy, gut health, antioxidant support.",
+                "searchQuery": "Healthy oatmeal with berries recipe"
+              },
+              {
+                "name": "Grilled Chicken Salad",
+                "description": "Lean grilled chicken breast served on a bed of mixed greens with various vegetables and a light vinaigrette, offering high protein and fiber.",
+                "benefits": "Muscle maintenance, weight management, nutrient-dense.",
+                "searchQuery": "Grilled chicken salad healthy recipe"
+              },
+              {
+                "name": "Quinoa Vegetable Stir-fry",
+                "description": "A colorful mix of vegetables stir-fried with quinoa, a complete protein and whole grain, for balanced energy.",
+                "benefits": "Gut health, satiety, rich in micronutrients.",
+                "searchQuery": "Quinoa vegetable stir-fry healthy recipe"
+              },
+              {
+                "name": "Greek Yogurt Parfait",
+                "description": "Layers of plain Greek yogurt, berries, and a sprinkle of nuts or seeds for a protein-rich and balanced snack or light meal.",
+                "benefits": "Gut health, protein intake, bone health.",
+                "searchQuery": "Healthy Greek yogurt parfait recipe"
+              },
+              {
+                "name": "Salmon Rice Bowl",
+                "description": "Cooked salmon with brown rice and mixed vegetables, providing omega-3 fatty acids, lean protein, and complex carbohydrates.",
+                "benefits": "Heart health, anti-inflammatory, sustained energy.",
+                "searchQuery": "Healthy salmon brown rice bowl recipe"
+              }
+            ]
+          },
+          "exercise": [
+            {
+              "title": "Maintain Regular Physical Activity",
+              "description": "Regular exercise helps improve insulin sensitivity and glucose uptake by cells, even when levels are already normal.",
+              "steps": [
+                "Aim for at least 150 minutes of moderate-intensity aerobic exercise per week (e.g., brisk walking, cycling).",
+                "Incorporate strength training exercises 2-3 times per week to build muscle, which helps with glucose metabolism."
+              ]
+            },
+            {
+              "title": "Stay Active Throughout the Day",
+              "description": "Break up long periods of sitting with short bursts of activity.",
+              "steps": [
+                "Take short walking breaks every hour during work.",
+                "Use stairs instead of elevators."
+              ]
+            }
+          ],
+          "sleep": [
+            {
+              "title": "Prioritize Quality Sleep",
+              "description": "Good sleep is crucial for hormone regulation, including those involved in blood sugar control.",
+              "steps": [
+                "Aim for 7-9 hours of uninterrupted sleep per night.",
+                "Establish a consistent sleep schedule, going to bed and waking up at the same time daily, even on weekends."
+              ]
+            }
+          ],
+          "lifestyle": [
+            {
+              "title": "Manage Stress Effectively",
+              "description": "Chronic stress can affect blood sugar levels by triggering the release of hormones that raise glucose.",
+              "steps": [
+                "Incorporate stress-reducing activities like meditation, yoga, or deep breathing exercises into your routine.",
+                "Spend time in nature or engage in hobbies you enjoy to relax."
+              ]
+            },
+            {
+              "title": "Regular Health Check-ups",
+              "description": "Continue monitoring your health markers to ensure long-term well-being.",
+              "steps": [
+                "Schedule annual check-ups with your doctor.",
+                "Discuss your blood test results and any health concerns you may have."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1771830486145",
+      "timestamp": "2026-02-23T07:08:06.145Z",
+      "type": "PDF Upload",
+      "extracted_markers": [
+        {
+          "id": "cbc_hemoglobin",
+          "name": "Hemoglobin",
+          "value": 14.5,
+          "unit": "g/dL",
+          "range": {
+            "min": 13,
+            "max": 16.5
+          }
+        },
+        {
+          "id": "cbc_rbc_count",
+          "name": "RBC Count",
+          "value": 4.79,
+          "unit": "million/cmm",
+          "range": {
+            "min": 4.5,
+            "max": 5.5
+          }
+        },
+        {
+          "id": "cbc_hematocrit",
+          "name": "Hematocrit",
+          "value": 43.3,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 49
+          }
+        },
+        {
+          "id": "cbc_mcv",
+          "name": "MCV",
+          "value": 90.3,
+          "unit": "fL",
+          "range": {
+            "min": 83,
+            "max": 101
+          }
+        },
+        {
+          "id": "cbc_mch",
+          "name": "MCH",
+          "value": 30.2,
+          "unit": "pg",
+          "range": {
+            "min": 27.1,
+            "max": 32.5
+          }
+        },
+        {
+          "id": "cbc_mchc",
+          "name": "MCHC",
+          "value": 33.4,
+          "unit": "g/dL",
+          "range": {
+            "min": 32.5,
+            "max": 36.7
+          }
+        },
+        {
+          "id": "cbc_rdw_cv",
+          "name": "RDW CV",
+          "value": 13.6,
+          "unit": "%",
+          "range": {
+            "min": 11.6,
+            "max": 14
+          }
+        },
+        {
+          "id": "cbc_wbc_count",
+          "name": "WBC Count",
+          "value": 10570,
+          "unit": "/cmm",
+          "range": {
+            "min": 4000,
+            "max": 10000
+          }
+        },
+        {
+          "id": "cbc_neutrophils_percent",
+          "name": "Neutrophils %",
+          "value": 73,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 80
+          }
+        },
+        {
+          "id": "cbc_neutrophils_absolute",
+          "name": "Neutrophils Absolute",
+          "value": 7716,
+          "unit": "/cmm",
+          "range": {
+            "min": 2000,
+            "max": 6700
+          }
+        },
+        {
+          "id": "cbc_lymphocytes_percent",
+          "name": "Lymphocytes %",
+          "value": 19,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 40
+          }
+        },
+        {
+          "id": "cbc_lymphocytes_absolute",
+          "name": "Lymphocytes Absolute",
+          "value": 2008,
+          "unit": "/cmm",
+          "range": {
+            "min": 1100,
+            "max": 3300
+          }
+        },
+        {
+          "id": "cbc_eosinophils_percent",
+          "name": "Eosinophils %",
+          "value": 2,
+          "unit": "%",
+          "range": {
+            "min": 1,
+            "max": 6
+          }
+        },
+        {
+          "id": "cbc_eosinophils_absolute",
+          "name": "Eosinophils Absolute",
+          "value": 211,
+          "unit": "/cmm",
+          "range": {
+            "min": 0,
+            "max": 400
+          }
+        },
+        {
+          "id": "cbc_monocytes_percent",
+          "name": "Monocytes %",
+          "value": 6,
+          "unit": "%",
+          "range": {
+            "min": 2,
+            "max": 10
+          }
+        },
+        {
+          "id": "cbc_monocytes_absolute",
+          "name": "Monocytes Absolute",
+          "value": 634,
+          "unit": "/cmm",
+          "range": {
+            "min": 200,
+            "max": 700
+          }
+        },
+        {
+          "id": "cbc_basophils_percent",
+          "name": "Basophils %",
+          "value": 0,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "cbc_basophils_absolute",
+          "name": "Basophils Absolute",
+          "value": 0,
+          "unit": "/cmm",
+          "range": {
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "id": "cbc_platelet_count",
+          "name": "Platelet Count",
+          "value": 150000,
+          "unit": "/cmm",
+          "range": {
+            "min": 150000,
+            "max": 410000
+          }
+        },
+        {
+          "id": "cbc_mpv",
+          "name": "MPV",
+          "value": 14,
+          "unit": "fL",
+          "range": {
+            "min": 7.5,
+            "max": 10.3
+          }
+        },
+        {
+          "id": "cbc_rbc_morphology",
+          "name": "RBC Morphology",
+          "value": "Normochromic Normocytic",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "cbc_wbc_morphology",
+          "name": "WBC Morphology",
+          "value": "WBCs Series Shows Normal Morphology",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "cbc_platelets_morphology",
+          "name": "Platelets Morphology",
+          "value": "Platelets are adequate with normal morphology.",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "cbc_parasites",
+          "name": "Parasites",
+          "value": "Malarial parasite is not detected.",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "esr",
+          "name": "ESR",
+          "value": 7,
+          "unit": "mm/1hr",
+          "range": {
+            "min": 0,
+            "max": 14
+          }
+        },
+        {
+          "id": "blood_group_abo",
+          "name": "ABO Type",
+          "value": "A",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "blood_group_rh",
+          "name": "Rh (D) Type",
+          "value": "Positive",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "lipid_cholesterol",
+          "name": "Cholesterol",
+          "value": 189,
+          "unit": "mg/dL",
+          "range": {
+            "max": 200
+          }
+        },
+        {
+          "id": "lipid_triglyceride",
+          "name": "Triglyceride",
+          "value": 168,
+          "unit": "mg/dL",
+          "range": {
+            "max": 150
+          }
+        },
+        {
+          "id": "lipid_hdl",
+          "name": "HDL Cholesterol",
+          "value": 60,
+          "unit": "mg/dL",
+          "range": {
+            "min": 40,
+            "max": 60
+          }
+        },
+        {
+          "id": "lipid_ldl",
+          "name": "Direct LDL",
+          "value": 100.39,
+          "unit": "mg/dL",
+          "range": {
+            "max": 100
+          }
+        },
+        {
+          "id": "lipid_vldl",
+          "name": "VLDL",
+          "value": 33.6,
+          "unit": "mg/dL",
+          "range": {
+            "min": 15,
+            "max": 35
+          }
+        },
+        {
+          "id": "lipid_chol_hdl_ratio",
+          "name": "CHOL/HDL Ratio",
+          "value": 3.1,
+          "unit": "",
+          "range": {
+            "max": 5
+          }
+        },
+        {
+          "id": "lipid_ldl_hdl_ratio",
+          "name": "LDL/HDL Ratio",
+          "value": 1.7,
+          "unit": "",
+          "range": {
+            "max": 3.5
+          }
+        },
+        {
+          "id": "biochem_fbs",
+          "name": "Fasting Blood Sugar",
+          "value": 141,
+          "unit": "mg/dL",
+          "range": {
+            "min": 74,
+            "max": 106
+          }
+        },
+        {
+          "id": "hba1c",
+          "name": "HbA1c",
+          "value": 7.1,
+          "unit": "%",
+          "range": {
+            "max": 5.7
+          }
+        },
+        {
+          "id": "mean_blood_glucose",
+          "name": "Mean Blood Glucose",
+          "value": 157.07,
+          "unit": "mg/dL",
+          "range": null
+        },
+        {
+          "id": "thyroid_t3",
+          "name": "T3 - Triiodothyronine",
+          "value": 1.01,
+          "unit": "ng/mL",
+          "range": {
+            "min": 0.58,
+            "max": 1.59
+          }
+        },
+        {
+          "id": "thyroid_t4",
+          "name": "T4 - Thyroxine",
+          "value": 7.84,
+          "unit": "mg/mL",
+          "range": {
+            "min": 4.87,
+            "max": 11.72
+          }
+        },
+        {
+          "id": "thyroid_tsh",
+          "name": "TSH - Thyroid Stimulating Hormone",
+          "value": 0.8199,
+          "unit": "microIU/mL",
+          "range": {
+            "min": 0.35,
+            "max": 4.94
+          }
+        },
+        {
+          "id": "urine_microalbumin",
+          "name": "Microalbumin (per urine volume)",
+          "value": 10.5,
+          "unit": "mg/L",
+          "range": {
+            "max": 16.7
+          }
+        },
+        {
+          "id": "protein_total",
+          "name": "Total Protein",
+          "value": 7,
+          "unit": "g/dL",
+          "range": {
+            "min": 6.3,
+            "max": 8.2
+          }
+        },
+        {
+          "id": "protein_albumin",
+          "name": "Albumin",
+          "value": 4.2,
+          "unit": "g/dL",
+          "range": {
+            "min": 3.5,
+            "max": 5
+          }
+        },
+        {
+          "id": "protein_globulin",
+          "name": "Globulin",
+          "value": 2.8,
+          "unit": "g/dL",
+          "range": {
+            "min": 2.3,
+            "max": 3.5
+          }
+        },
+        {
+          "id": "protein_ag_ratio",
+          "name": "A/G Ratio",
+          "value": 1.5,
+          "unit": "",
+          "range": {
+            "min": 1.3,
+            "max": 1.7
+          }
+        },
+        {
+          "id": "bilirubin_total",
+          "name": "Total Bilirubin",
+          "value": 0.7,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0.2,
+            "max": 1.3
+          }
+        },
+        {
+          "id": "bilirubin_conjugated",
+          "name": "Conjugated Bilirubin",
+          "value": 0.3,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 0.3
+          }
+        },
+        {
+          "id": "bilirubin_unconjugated",
+          "name": "Unconjugated Bilirubin",
+          "value": 0.2,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 1.1
+          }
+        },
+        {
+          "id": "bilirubin_delta",
+          "name": "Delta Bilirubin",
+          "value": 0.2,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 0.2
+          }
+        },
+        {
+          "id": "iron_iron",
+          "name": "Iron",
+          "value": 103,
+          "unit": "micro g/dL",
+          "range": {
+            "min": 49,
+            "max": 181
+          }
+        },
+        {
+          "id": "iron_tibc",
+          "name": "Total Iron Binding Capacity (TIBC)",
+          "value": 352,
+          "unit": "",
+          "range": {
+            "min": 261,
+            "max": 462
+          }
+        },
+        {
+          "id": "iron_transferrin_saturation",
+          "name": "Transferrin Saturation",
+          "value": 29.26,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 50
+          }
+        },
+        {
+          "id": "homocysteine",
+          "name": "Homocysteine, Serum",
+          "value": 23.86,
+          "unit": "micromol/L",
+          "range": {
+            "min": 6,
+            "max": 14.8
+          }
+        },
+        {
+          "id": "kidney_creatinine",
+          "name": "Creatinine, Serum",
+          "value": 0.83,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0.66,
+            "max": 1.25
+          }
+        },
+        {
+          "id": "kidney_urea",
+          "name": "Urea",
+          "value": 18,
+          "unit": "mg/dL",
+          "range": {
+            "min": 19.3,
+            "max": 43
+          }
+        },
+        {
+          "id": "kidney_bun",
+          "name": "Blood Urea Nitrogen",
+          "value": 8.41,
+          "unit": "mg/dL",
+          "range": {
+            "min": 9,
+            "max": 20
+          }
+        },
+        {
+          "id": "kidney_uric_acid",
+          "name": "Uric Acid",
+          "value": 4.9,
+          "unit": "mg/dL",
+          "range": {
+            "min": 3.5,
+            "max": 8.5
+          }
+        },
+        {
+          "id": "calcium",
+          "name": "Calcium",
+          "value": 9.1,
+          "unit": "mg/dL",
+          "range": {
+            "min": 8.4,
+            "max": 10.2
+          }
+        },
+        {
+          "id": "liver_sgpt",
+          "name": "SGPT",
+          "value": 48,
+          "unit": "U/L",
+          "range": {
+            "min": 0,
+            "max": 50
+          }
+        },
+        {
+          "id": "liver_sgot",
+          "name": "SGOT",
+          "value": 27,
+          "unit": "U/L",
+          "range": {
+            "min": 17,
+            "max": 59
+          }
+        },
+        {
+          "id": "electrolytes_sodium",
+          "name": "Sodium (Na+)",
+          "value": 143,
+          "unit": "mmol/L",
+          "range": {
+            "min": 136,
+            "max": 145
+          }
+        },
+        {
+          "id": "electrolytes_potassium",
+          "name": "Potassium (K+)",
+          "value": 4.9,
+          "unit": "mmol/L",
+          "range": {
+            "min": 3.5,
+            "max": 5.1
+          }
+        },
+        {
+          "id": "electrolytes_chloride",
+          "name": "Chloride (Cl-)",
+          "value": 105,
+          "unit": "mmol/L",
+          "range": {
+            "min": 98,
+            "max": 107
+          }
+        },
+        {
+          "id": "vitamin_d",
+          "name": "25(OH) Vitamin D",
+          "value": 8.98,
+          "unit": "ng/mL",
+          "range": {
+            "min": 30,
+            "max": 100
+          }
+        },
+        {
+          "id": "vitamin_b12",
+          "name": "Vitamin B12",
+          "value": "< 148",
+          "unit": "pg/mL",
+          "range": {
+            "min": 187,
+            "max": 833
+          }
+        },
+        {
+          "id": "psa_total",
+          "name": "PSA-Prostate Specific Antigen, Total",
+          "value": 0.573,
+          "unit": "ng/mL",
+          "range": {
+            "min": 0,
+            "max": 4
+          }
+        },
+        {
+          "id": "ige",
+          "name": "IgE",
+          "value": 492.3,
+          "unit": "IU/mL",
+          "range": {
+            "min": 0,
+            "max": 87
+          }
+        },
+        {
+          "id": "hiv_ab_ag",
+          "name": "HIV I & II Ab/Ag with P24 Ag",
+          "value": 0.07,
+          "unit": "S/Co",
+          "range": {
+            "max": 1
+          }
+        },
+        {
+          "id": "hbsag",
+          "name": "HBsAg",
+          "value": 0.29,
+          "unit": "S/Co",
+          "range": {
+            "max": 1
+          }
+        },
+        {
+          "id": "hb_electrophoresis_al",
+          "name": "Hb AL",
+          "value": 84.4,
+          "unit": "%",
+          "range": {
+            "min": 96.8,
+            "max": 97.8
+          }
+        },
+        {
+          "id": "hb_electrophoresis_a2",
+          "name": "Hb A2",
+          "value": 2.8,
+          "unit": "%",
+          "range": {
+            "min": 2.2,
+            "max": 3.2
+          }
+        },
+        {
+          "id": "hb_electrophoresis_p2_peak",
+          "name": "P2 Peak",
+          "value": 5.5,
+          "unit": "%",
+          "range": null
+        },
+        {
+          "id": "hb_electrophoresis_p3_peak",
+          "name": "P3 Peak",
+          "value": 5.2,
+          "unit": "%",
+          "range": null
+        },
+        {
+          "id": "hb_electrophoresis_foetal_hb",
+          "name": "Foetal Hb",
+          "value": 0.3,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "id": "urine_colour",
+          "name": "Urine Colour",
+          "value": "Pale Yellow",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "urine_clearity",
+          "name": "Urine Clearity",
+          "value": "Clear",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "urine_ph",
+          "name": "Urine pH",
+          "value": 6,
+          "unit": "",
+          "range": {
+            "min": 4.6,
+            "max": 8
+          }
+        },
+        {
+          "id": "urine_specific_gravity",
+          "name": "Urine Specific Gravity",
+          "value": 1.03,
+          "unit": "",
+          "range": {
+            "min": 1.005,
+            "max": 1.03
+          }
+        },
+        {
+          "id": "urine_glucose",
+          "name": "Urine Glucose",
+          "value": "Present (+)",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_protein",
+          "name": "Urine Protein",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_bilirubin",
+          "name": "Urine Bilirubin",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_urobilinogen",
+          "name": "Urine Urobilinogen",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_ketone",
+          "name": "Urine Ketone",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_nitrite",
+          "name": "Urine Nitrite",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_pus_cells",
+          "name": "Urine Pus Cells",
+          "value": "1-2",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_red_cells",
+          "name": "Urine Red Cells/hpf",
+          "value": "Nil",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "urine_epithelial_cells",
+          "name": "Urine Epithelial Cells/hpf",
+          "value": "1-2",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "urine_casts",
+          "name": "Urine Casts/hpf",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_crystals",
+          "name": "Urine Crystals/hpf",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "min": 0,
+            "max": 0
+          }
+        },
+        {
+          "id": "urine_amorphous_material",
+          "name": "Urine Amorphous Material",
+          "value": "Absent",
+          "unit": "",
+          "range": null
+        }
+      ],
+      "analysis": {
+        "summary": "Your results show significant **metabolic concerns**, including **diabetes** indicated by **high HbA1c (7.10%)** and **Fasting Blood Sugar (141.0 mg/dL)**, along with **elevated triglycerides** and **LDL**. You also have **critical deficiencies** in **Vitamin D (8.98 ng/mL)** and **Vitamin B12 (<148 pg/mL)**, and **high homocysteine**, requiring immediate attention. Additionally, **elevated IgE (492.30 IU/mL)** suggests potential allergies or inflammation.",
+        "results": [
+          {
+            "name": "Hemoglobin",
+            "status": "Normal",
+            "analysis": "Hemoglobin levels are within the healthy range, indicating adequate oxygen-carrying capacity of your blood.",
+            "value": 14.5,
+            "unit": "g/dL",
+            "range": {
+              "min": 13,
+              "max": 16.5
+            }
+          },
+          {
+            "name": "RBC Count",
+            "status": "Normal",
+            "analysis": "Your red blood cell count is within the normal range, important for oxygen transport throughout the body.",
+            "value": 4.79,
+            "unit": "million/cmm",
+            "range": {
+              "min": 4.5,
+              "max": 5.5
+            }
+          },
+          {
+            "name": "Hematocrit",
+            "status": "Normal",
+            "analysis": "Hematocrit, the percentage of red blood cells in your blood, is normal.",
+            "value": 43.3,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 49
+            }
+          },
+          {
+            "name": "MCV",
+            "status": "Normal",
+            "analysis": "Mean Corpuscular Volume (MCV) is normal, indicating red blood cells are of average size.",
+            "value": 90.3,
+            "unit": "fL",
+            "range": {
+              "min": 83,
+              "max": 101
+            }
+          },
+          {
+            "name": "MCH",
+            "status": "Normal",
+            "analysis": "Mean Corpuscular Hemoglobin (MCH) is normal, indicating an average amount of hemoglobin per red blood cell.",
+            "value": 30.2,
+            "unit": "pg",
+            "range": {
+              "min": 27.1,
+              "max": 32.5
+            }
+          },
+          {
+            "name": "MCHC",
+            "status": "Normal",
+            "analysis": "Mean Corpuscular Hemoglobin Concentration (MCHC) is normal, indicating adequate hemoglobin concentration within red blood cells.",
+            "value": 33.4,
+            "unit": "g/dL",
+            "range": {
+              "min": 32.5,
+              "max": 36.7
+            }
+          },
+          {
+            "name": "RDW CV",
+            "status": "Normal",
+            "analysis": "Red Cell Distribution Width (RDW) is normal, suggesting uniformity in red blood cell size.",
+            "value": 13.6,
+            "unit": "%",
+            "range": {
+              "min": 11.6,
+              "max": 14
+            }
+          },
+          {
+            "name": "WBC Count",
+            "status": "High",
+            "analysis": "Your total white blood cell count is slightly elevated, which can indicate an ongoing infection, inflammation, or stress in the body.",
+            "value": 10570,
+            "unit": "/cmm",
+            "range": {
+              "min": 4000,
+              "max": 10000
+            }
+          },
+          {
+            "name": "Neutrophils %",
+            "status": "Normal",
+            "analysis": "The percentage of neutrophils is within the normal range, but the absolute count is high.",
+            "value": 73,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 80
+            }
+          },
+          {
+            "name": "Neutrophils Absolute",
+            "status": "High",
+            "analysis": "Your absolute neutrophil count is elevated, which is the primary driver for the high total WBC count, suggesting an immune response to infection or inflammation.",
+            "value": 7716,
+            "unit": "/cmm",
+            "range": {
+              "min": 2000,
+              "max": 6700
+            }
+          },
+          {
+            "name": "Lymphocytes %",
+            "status": "Low",
+            "analysis": "The percentage of lymphocytes is slightly low. While the absolute count is normal, this relative decrease is likely due to the elevated neutrophils.",
+            "value": 19,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 40
+            }
+          },
+          {
+            "name": "Lymphocytes Absolute",
+            "status": "Normal",
+            "analysis": "Your absolute lymphocyte count is within the healthy range.",
+            "value": 2008,
+            "unit": "/cmm",
+            "range": {
+              "min": 1100,
+              "max": 3300
+            }
+          },
+          {
+            "name": "Eosinophils %",
+            "status": "Normal",
+            "analysis": "Eosinophil percentage is within the normal range.",
+            "value": 2,
+            "unit": "%",
+            "range": {
+              "min": 1,
+              "max": 6
+            }
+          },
+          {
+            "name": "Eosinophils Absolute",
+            "status": "Normal",
+            "analysis": "Your absolute eosinophil count is normal.",
+            "value": 211,
+            "unit": "/cmm",
+            "range": {
+              "min": 0,
+              "max": 400
+            }
+          },
+          {
+            "name": "Monocytes %",
+            "status": "Normal",
+            "analysis": "Monocyte percentage is within the normal range.",
+            "value": 6,
+            "unit": "%",
+            "range": {
+              "min": 2,
+              "max": 10
+            }
+          },
+          {
+            "name": "Monocytes Absolute",
+            "status": "Normal",
+            "analysis": "Your absolute monocyte count is normal.",
+            "value": 634,
+            "unit": "/cmm",
+            "range": {
+              "min": 200,
+              "max": 700
+            }
+          },
+          {
+            "name": "Basophils %",
+            "status": "Normal",
+            "analysis": "Basophil percentage is at the lower end of the normal range, which is typically not concerning in isolation.",
+            "value": 0,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Basophils Absolute",
+            "status": "Normal",
+            "analysis": "Your absolute basophil count is normal.",
+            "value": 0,
+            "unit": "/cmm",
+            "range": {
+              "min": 0,
+              "max": 100
+            }
+          },
+          {
+            "name": "Platelet Count",
+            "status": "Normal",
+            "analysis": "Your platelet count is at the lower end of the normal range, but still adequate for blood clotting.",
+            "value": 150000,
+            "unit": "/cmm",
+            "range": {
+              "min": 150000,
+              "max": 410000
+            }
+          },
+          {
+            "name": "MPV",
+            "status": "High",
+            "analysis": "Mean Platelet Volume (MPV) is high, indicating that your platelets are larger than average. This can sometimes be associated with increased platelet turnover or inflammation.",
+            "value": 14,
+            "unit": "fL",
+            "range": {
+              "min": 7.5,
+              "max": 10.3
+            }
+          },
+          {
+            "name": "RBC Morphology",
+            "status": "Normal",
+            "analysis": "Red blood cells appear normal in size and color.",
+            "value": "Normochromic Normocytic",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "WBC Morphology",
+            "status": "Normal",
+            "analysis": "White blood cells show normal morphology.",
+            "value": "WBCs Series Shows Normal Morphology",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Platelets Morphology",
+            "status": "Normal",
+            "analysis": "Platelets are adequate in number and have normal morphology.",
+            "value": "Platelets are adequate with normal morphology.",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Parasites",
+            "status": "Normal",
+            "analysis": "No malarial parasites were detected.",
+            "value": "Malarial parasite is not detected.",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "ESR",
+            "status": "Normal",
+            "analysis": "Erythrocyte Sedimentation Rate (ESR) is normal, which is a general marker for inflammation.",
+            "value": 7,
+            "unit": "mm/1hr",
+            "range": {
+              "min": 0,
+              "max": 14
+            }
+          },
+          {
+            "name": "ABO Type",
+            "status": "Normal",
+            "analysis": "Your blood type is A positive.",
+            "value": "A",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Rh (D) Type",
+            "status": "Normal",
+            "analysis": "Your Rh factor is positive.",
+            "value": "Positive",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Cholesterol",
+            "status": "Normal",
+            "analysis": "Your total cholesterol level is desirable, below the 200 mg/dL threshold.",
+            "value": 189,
+            "unit": "mg/dL",
+            "range": {
+              "max": 200
+            }
+          },
+          {
+            "name": "Triglyceride",
+            "status": "High",
+            "analysis": "Your triglyceride level is borderline high, indicating an increased risk for heart disease. This warrants dietary and lifestyle modifications.",
+            "value": 168,
+            "unit": "mg/dL",
+            "range": {
+              "max": 150
+            }
+          },
+          {
+            "name": "HDL Cholesterol",
+            "status": "Normal",
+            "analysis": "Your 'good' HDL cholesterol is at a high, protective level.",
+            "value": 60,
+            "unit": "mg/dL",
+            "range": {
+              "min": 40,
+              "max": 60
+            }
+          },
+          {
+            "name": "Direct LDL",
+            "status": "High",
+            "analysis": "Your 'bad' LDL cholesterol is slightly above the optimal range, falling into the 'Near to above Optimal' category, increasing cardiovascular risk.",
+            "value": 100.39,
+            "unit": "mg/dL",
+            "range": {
+              "max": 100
+            }
+          },
+          {
+            "name": "VLDL",
+            "status": "Normal",
+            "analysis": "Your VLDL cholesterol is within the normal range, though at the higher end.",
+            "value": 33.6,
+            "unit": "mg/dL",
+            "range": {
+              "min": 15,
+              "max": 35
+            }
+          },
+          {
+            "name": "CHOL/HDL Ratio",
+            "status": "Normal",
+            "analysis": "This ratio is a good indicator of heart disease risk and yours is within the healthy range.",
+            "value": 3.1,
+            "unit": "",
+            "range": {
+              "max": 5
+            }
+          },
+          {
+            "name": "LDL/HDL Ratio",
+            "status": "Normal",
+            "analysis": "This ratio is a good indicator of heart disease risk and yours is within the healthy range.",
+            "value": 1.7,
+            "unit": "",
+            "range": {
+              "max": 3.5
+            }
+          },
+          {
+            "name": "Fasting Blood Sugar",
+            "status": "High",
+            "analysis": "Your Fasting Blood Sugar is significantly elevated, indicating hyperglycemia and suggesting a diagnosis of diabetes. This requires medical attention.",
+            "value": 141,
+            "unit": "mg/dL",
+            "range": {
+              "min": 74,
+              "max": 106
+            }
+          },
+          {
+            "name": "HbA1c",
+            "status": "Critical",
+            "analysis": "Your HbA1c level is very high, confirming a diagnosis of diabetes and indicating poor blood sugar control over the past 2-3 months. Urgent management is needed.",
+            "value": 7.1,
+            "unit": "%",
+            "range": {
+              "max": 5.7
+            }
+          },
+          {
+            "name": "Mean Blood Glucose",
+            "status": "High",
+            "analysis": "This calculated value reflects your average blood glucose, which is high due to uncontrolled diabetes.",
+            "value": 157.07,
+            "unit": "mg/dL",
+            "range": null
+          },
+          {
+            "name": "T3 - Triiodothyronine",
+            "status": "Normal",
+            "analysis": "Your T3 level is normal, indicating healthy thyroid hormone production.",
+            "value": 1.01,
+            "unit": "ng/mL",
+            "range": {
+              "min": 0.58,
+              "max": 1.59
+            }
+          },
+          {
+            "name": "T4 - Thyroxine",
+            "status": "Normal",
+            "analysis": "Your T4 level is normal, indicating healthy thyroid hormone production.",
+            "value": 7.84,
+            "unit": "mg/mL",
+            "range": {
+              "min": 4.87,
+              "max": 11.72
+            }
+          },
+          {
+            "name": "TSH - Thyroid Stimulating Hormone",
+            "status": "Normal",
+            "analysis": "Your TSH level is normal, indicating that your pituitary gland is signaling your thyroid appropriately.",
+            "value": 0.8199,
+            "unit": "microIU/mL",
+            "range": {
+              "min": 0.35,
+              "max": 4.94
+            }
+          },
+          {
+            "name": "Microalbumin (per urine volume)",
+            "status": "Normal",
+            "analysis": "Your urine microalbumin is currently within the normal range, which is good for kidney health, especially with diabetes.",
+            "value": 10.5,
+            "unit": "mg/L",
+            "range": {
+              "max": 16.7
+            }
+          },
+          {
+            "name": "Total Protein",
+            "status": "Normal",
+            "analysis": "Your total protein levels are healthy.",
+            "value": 7,
+            "unit": "g/dL",
+            "range": {
+              "min": 6.3,
+              "max": 8.2
+            }
+          },
+          {
+            "name": "Albumin",
+            "status": "Normal",
+            "analysis": "Your albumin levels are healthy, indicating good liver function and nutritional status.",
+            "value": 4.2,
+            "unit": "g/dL",
+            "range": {
+              "min": 3.5,
+              "max": 5
+            }
+          },
+          {
+            "name": "Globulin",
+            "status": "Normal",
+            "analysis": "Your globulin levels are healthy.",
+            "value": 2.8,
+            "unit": "g/dL",
+            "range": {
+              "min": 2.3,
+              "max": 3.5
+            }
+          },
+          {
+            "name": "A/G Ratio",
+            "status": "Normal",
+            "analysis": "Your albumin-to-globulin ratio is healthy.",
+            "value": 1.5,
+            "unit": "",
+            "range": {
+              "min": 1.3,
+              "max": 1.7
+            }
+          },
+          {
+            "name": "Total Bilirubin",
+            "status": "Normal",
+            "analysis": "Your total bilirubin is within the healthy range.",
+            "value": 0.7,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0.2,
+              "max": 1.3
+            }
+          },
+          {
+            "name": "Conjugated Bilirubin",
+            "status": "Normal",
+            "analysis": "Your conjugated bilirubin is at the upper limit of normal, suggesting efficient processing by the liver.",
+            "value": 0.3,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 0.3
+            }
+          },
+          {
+            "name": "Unconjugated Bilirubin",
+            "status": "Normal",
+            "analysis": "Your unconjugated bilirubin is within the healthy range.",
+            "value": 0.2,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 1.1
+            }
+          },
+          {
+            "name": "Delta Bilirubin",
+            "status": "Normal",
+            "analysis": "Your delta bilirubin is at the upper limit of normal.",
+            "value": 0.2,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 0.2
+            }
+          },
+          {
+            "name": "Iron",
+            "status": "Normal",
+            "analysis": "Your iron levels are normal.",
+            "value": 103,
+            "unit": "micro g/dL",
+            "range": {
+              "min": 49,
+              "max": 181
+            }
+          },
+          {
+            "name": "Total Iron Binding Capacity (TIBC)",
+            "status": "Normal",
+            "analysis": "Your TIBC, a measure of iron transport, is normal.",
+            "value": 352,
+            "unit": "",
+            "range": {
+              "min": 261,
+              "max": 462
+            }
+          },
+          {
+            "name": "Transferrin Saturation",
+            "status": "Normal",
+            "analysis": "Your transferrin saturation, indicating how much iron is bound to transferrin, is normal.",
+            "value": 29.26,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 50
+            }
+          },
+          {
+            "name": "Homocysteine, Serum",
+            "status": "High",
+            "analysis": "Your homocysteine level is elevated. High homocysteine is an independent risk factor for cardiovascular and cerebrovascular diseases, often linked to deficiencies in Vitamin B12 and folate.",
+            "value": 23.86,
+            "unit": "micromol/L",
+            "range": {
+              "min": 6,
+              "max": 14.8
+            }
+          },
+          {
+            "name": "Creatinine, Serum",
+            "status": "Normal",
+            "analysis": "Your creatinine level is normal, indicating healthy kidney function.",
+            "value": 0.83,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0.66,
+              "max": 1.25
+            }
+          },
+          {
+            "name": "Urea",
+            "status": "Low",
+            "analysis": "Your urea level is slightly low. While not always clinically significant in isolation, it can sometimes indicate low protein intake or overhydration.",
+            "value": 18,
+            "unit": "mg/dL",
+            "range": {
+              "min": 19.3,
+              "max": 43
+            }
+          },
+          {
+            "name": "Blood Urea Nitrogen",
+            "status": "Low",
+            "analysis": "Your BUN is slightly low, consistent with the low urea level. This warrants monitoring but is often less concerning than high levels if kidney function is otherwise normal.",
+            "value": 8.41,
+            "unit": "mg/dL",
+            "range": {
+              "min": 9,
+              "max": 20
+            }
+          },
+          {
+            "name": "Uric Acid",
+            "status": "Normal",
+            "analysis": "Your uric acid level is normal.",
+            "value": 4.9,
+            "unit": "mg/dL",
+            "range": {
+              "min": 3.5,
+              "max": 8.5
+            }
+          },
+          {
+            "name": "Calcium",
+            "status": "Normal",
+            "analysis": "Your calcium level is normal, important for bone health, muscle function, and nerve transmission.",
+            "value": 9.1,
+            "unit": "mg/dL",
+            "range": {
+              "min": 8.4,
+              "max": 10.2
+            }
+          },
+          {
+            "name": "SGPT",
+            "status": "Normal",
+            "analysis": "Your SGPT (ALT) is at the upper end of the normal range, indicating good liver function, but warrants monitoring with other metabolic concerns.",
+            "value": 48,
+            "unit": "U/L",
+            "range": {
+              "min": 0,
+              "max": 50
+            }
+          },
+          {
+            "name": "SGOT",
+            "status": "Normal",
+            "analysis": "Your SGOT (AST) is normal, indicating healthy liver function.",
+            "value": 27,
+            "unit": "U/L",
+            "range": {
+              "min": 17,
+              "max": 59
+            }
+          },
+          {
+            "name": "Sodium (Na+)",
+            "status": "Normal",
+            "analysis": "Your sodium level is normal, essential for fluid balance and nerve function.",
+            "value": 143,
+            "unit": "mmol/L",
+            "range": {
+              "min": 136,
+              "max": 145
+            }
+          },
+          {
+            "name": "Potassium (K+)",
+            "status": "Normal",
+            "analysis": "Your potassium level is normal, important for muscle and heart function.",
+            "value": 4.9,
+            "unit": "mmol/L",
+            "range": {
+              "min": 3.5,
+              "max": 5.1
+            }
+          },
+          {
+            "name": "Chloride (Cl-)",
+            "status": "Normal",
+            "analysis": "Your chloride level is normal, important for fluid and electrolyte balance.",
+            "value": 105,
+            "unit": "mmol/L",
+            "range": {
+              "min": 98,
+              "max": 107
+            }
+          },
+          {
+            "name": "25(OH) Vitamin D",
+            "status": "Critical",
+            "analysis": "Your Vitamin D level is critically low, indicating severe deficiency. This is important for bone health, immune function, mood, and potentially contributes to diabetes management.",
+            "value": 8.98,
+            "unit": "ng/mL",
+            "range": {
+              "min": 30,
+              "max": 100
+            }
+          },
+          {
+            "name": "Vitamin B12",
+            "status": "Critical",
+            "analysis": "Your Vitamin B12 level is critically low. This is essential for nerve function, red blood cell production, and can contribute to high homocysteine levels. Prompt medical evaluation and supplementation are crucial.",
+            "value": "< 148",
+            "unit": "pg/mL",
+            "range": {
+              "min": 187,
+              "max": 833
+            }
+          },
+          {
+            "name": "PSA-Prostate Specific Antigen, Total",
+            "status": "Normal",
+            "analysis": "Your PSA level is normal for your age, which is reassuring for prostate health.",
+            "value": 0.573,
+            "unit": "ng/mL",
+            "range": {
+              "min": 0,
+              "max": 4
+            }
+          },
+          {
+            "name": "IgE",
+            "status": "High",
+            "analysis": "Your IgE level is significantly elevated, strongly suggesting an active allergic condition (e.g., environmental allergies, asthma, eczema) or potentially a parasitic infection. Further investigation is recommended.",
+            "value": 492.3,
+            "unit": "IU/mL",
+            "range": {
+              "min": 0,
+              "max": 87
+            }
+          },
+          {
+            "name": "HIV I & II Ab/Ag with P24 Ag",
+            "status": "Normal",
+            "analysis": "The test for HIV antibodies and antigens is non-reactive.",
+            "value": 0.07,
+            "unit": "S/Co",
+            "range": {
+              "max": 1
+            }
+          },
+          {
+            "name": "HBsAg",
+            "status": "Normal",
+            "analysis": "The test for Hepatitis B surface antigen is non-reactive.",
+            "value": 0.29,
+            "unit": "S/Co",
+            "range": {
+              "max": 1
+            }
+          },
+          {
+            "name": "Hb AL",
+            "status": "Low",
+            "analysis": "Your Hb AL (likely refers to Adult Hemoglobin, HbA) is lower than the reference range. While other red blood cell parameters are normal and beta thalassemia is ruled out, this warrants further clinical correlation, especially with the high HbA1c values, as some hemoglobin variants can interfere with HbA1c measurement.",
+            "value": 84.4,
+            "unit": "%",
+            "range": {
+              "min": 96.8,
+              "max": 97.8
+            }
+          },
+          {
+            "name": "Hb A2",
+            "status": "Normal",
+            "analysis": "Your Hb A2 level is normal, which helps rule out beta thalassemia trait.",
+            "value": 2.8,
+            "unit": "%",
+            "range": {
+              "min": 2.2,
+              "max": 3.2
+            }
+          },
+          {
+            "name": "P2 Peak",
+            "status": "Normal",
+            "analysis": "The P2 peak is within expected limits, not indicative of significant glycated hemoglobin outside of HbA1c or abnormal hemoglobin variant.",
+            "value": 5.5,
+            "unit": "%",
+            "range": null
+          },
+          {
+            "name": "P3 Peak",
+            "status": "Normal",
+            "analysis": "The P3 peak is within expected limits, not indicative of denatured hemoglobin or abnormal variants.",
+            "value": 5.2,
+            "unit": "%",
+            "range": null
+          },
+          {
+            "name": "Foetal Hb",
+            "status": "Normal",
+            "analysis": "Your Fetal Hemoglobin level is normal for an adult.",
+            "value": 0.3,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          {
+            "name": "Urine Colour",
+            "status": "Normal",
+            "analysis": "Your urine color is within normal parameters.",
+            "value": "Pale Yellow",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Urine Clearity",
+            "status": "Normal",
+            "analysis": "Your urine is clear, which is normal.",
+            "value": "Clear",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Urine pH",
+            "status": "Normal",
+            "analysis": "Your urine pH is within the normal range.",
+            "value": 6,
+            "unit": "",
+            "range": {
+              "min": 4.6,
+              "max": 8
+            }
+          },
+          {
+            "name": "Urine Specific Gravity",
+            "status": "Normal",
+            "analysis": "Your urine specific gravity is at the upper limit of normal, suggesting adequately concentrated urine.",
+            "value": 1.03,
+            "unit": "",
+            "range": {
+              "min": 1.005,
+              "max": 1.03
+            }
+          },
+          {
+            "name": "Urine Glucose",
+            "status": "Critical",
+            "analysis": "The presence of glucose in your urine is abnormal and confirms very high blood sugar levels (hyperglycemia), typically seen in uncontrolled diabetes. This is a critical finding.",
+            "value": "Present (+)",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Protein",
+            "status": "Normal",
+            "analysis": "No protein was detected in your urine, which is a good indicator for kidney health.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Bilirubin",
+            "status": "Normal",
+            "analysis": "No bilirubin was detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Urobilinogen",
+            "status": "Normal",
+            "analysis": "No urobilinogen was detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Ketone",
+            "status": "Normal",
+            "analysis": "No ketones were detected in your urine, which is good, especially with high blood sugar levels.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Nitrite",
+            "status": "Normal",
+            "analysis": "No nitrites were detected in your urine, reducing the likelihood of a urinary tract infection.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Pus Cells",
+            "status": "Normal",
+            "analysis": "A small number of pus cells (1-2) were detected, generally considered within normal physiological limits if no other signs of infection.",
+            "value": "1-2",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Red Cells/hpf",
+            "status": "Normal",
+            "analysis": "No red blood cells were found in your urine, which is normal.",
+            "value": "Nil",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Urine Epithelial Cells/hpf",
+            "status": "Normal",
+            "analysis": "A small number of epithelial cells (1-2) were found, which is typical.",
+            "value": "1-2",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Urine Casts/hpf",
+            "status": "Normal",
+            "analysis": "No casts were detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Crystals/hpf",
+            "status": "Normal",
+            "analysis": "No crystals were detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "min": 0,
+              "max": 0
+            }
+          },
+          {
+            "name": "Urine Amorphous Material",
+            "status": "Normal",
+            "analysis": "No amorphous material was detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": null
+          }
+        ],
+        "detailedInsights": [],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [],
+            "suggestedMeals": []
+          },
+          "exercise": [],
+          "sleep": [],
+          "lifestyle": []
+        }
+      }
+    },
+    {
+      "id": "1771830462810",
+      "timestamp": "2026-02-23T07:07:42.810Z",
+      "type": "Manual Entry",
+      "markers": [
+        {
+          "id": "1771830444796",
+          "name": "Hemoglobin",
+          "value": 1,
+          "unit": "1",
+          "range": {
+            "min": 13.5,
+            "max": 17.5
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "Your **Hemoglobin** is **critically low** at **1**, indicating severe **anemia**. This requires immediate medical attention, as it significantly impacts your body's ability to transport oxygen.",
+        "results": [
+          {
+            "name": "Hemoglobin",
+            "status": "Critical",
+            "analysis": "Hemoglobin is a protein in red blood cells that carries oxygen from your lungs to the rest of your body. A critically low level of hemoglobin, such as 1, means your body is not getting enough oxygen, which can lead to severe health problems and requires urgent medical intervention.",
+            "value": 1,
+            "unit": "1",
+            "range": {
+              "min": 13.5,
+              "max": 17.5
+            }
+          }
+        ],
+        "detailedInsights": [
+          {
+            "category": "Nutrition",
+            "title": "Severe Anemia & Nutrient Deficiency Risk",
+            "riskLevel": "High",
+            "explanation": "A critically low hemoglobin level often points to severe anemia, which can be caused by significant deficiencies in essential nutrients like iron, Vitamin B12, or folate. These nutrients are vital for producing healthy red blood cells and hemoglobin. This severe deficiency means your body lacks the building blocks needed for oxygen transport.",
+            "whyItMatters": "Chronic or severe nutrient deficiencies can lead to various forms of anemia, impacting energy levels, cognitive function, and organ health. Identifying and addressing the root cause, whether dietary or malabsorption, is crucial for recovery.",
+            "simplifiedExplanation": "Very low hemoglobin often means you're missing key nutrients like iron or B vitamins, which are needed to make healthy blood."
+          },
+          {
+            "category": "Heart Health",
+            "title": "Increased Cardiac Strain Due to Lack of Oxygen",
+            "riskLevel": "High",
+            "explanation": "With critically low hemoglobin, your heart has to work much harder to pump the reduced oxygen-carrying blood throughout your body to meet its demands. This increased workload can put significant strain on the cardiovascular system, potentially leading to symptoms like shortness of breath, palpitations, and in severe cases, heart failure.",
+            "whyItMatters": "Prolonged cardiac strain due to anemia can weaken the heart muscle over time and exacerbate existing heart conditions or lead to new ones. Urgent correction of hemoglobin levels is vital to protect heart health.",
+            "simplifiedExplanation": "Your heart is working extra hard because there's not enough oxygen in your blood, which can strain it."
+          },
+          {
+            "category": "Metabolism",
+            "title": "Impaired Energy Production and Metabolic Function",
+            "riskLevel": "High",
+            "explanation": "Oxygen is fundamental to cellular respiration, the process by which your cells generate energy (ATP). A severe lack of hemoglobin means inadequate oxygen delivery to all tissues and organs, severely impairing metabolic processes and leading to profound fatigue, weakness, and reduced organ function.",
+            "whyItMatters": "Efficient metabolism is critical for every bodily function. Impaired energy production affects muscle function, brain activity, and overall vitality, making daily tasks difficult and hindering recovery from illness.",
+            "simplifiedExplanation": "Without enough oxygen, your body can't make energy properly, causing extreme tiredness and affecting how your body works."
+          },
+          {
+            "category": "Immunity",
+            "title": "Weakened Immune Response",
+            "riskLevel": "High",
+            "explanation": "Severe anemia can compromise your immune system. Many immune cells rely on adequate oxygen and nutrients for their development and function. A deficiency can lead to a weaker immune response, making you more susceptible to infections and slowing down recovery times.",
+            "whyItMatters": "A robust immune system is essential for protecting against pathogens and maintaining overall health. A compromised immune system increases your risk of illness and can complicate treatment for underlying conditions.",
+            "simplifiedExplanation": "Low hemoglobin can make your immune system weaker, making it harder for your body to fight off sickness."
+          },
+          {
+            "category": "Hormones",
+            "title": "Potential Hormonal System Interactions and Underlying Causes",
+            "riskLevel": "Medium",
+            "explanation": "While hemoglobin itself is not a hormone, certain hormonal imbalances can contribute to or worsen anemia. For instance, heavy menstrual bleeding (often hormone-related) can lead to significant iron loss, or thyroid disorders can affect red blood cell production. It's crucial to investigate all potential underlying causes.",
+            "whyItMatters": "Addressing hormonal factors, if present, is important for a comprehensive approach to managing anemia and preventing recurrence. Hormonal health plays a role in overall blood cell production and nutrient utilization.",
+            "simplifiedExplanation": "Sometimes, hormone problems, like heavy periods or thyroid issues, can contribute to very low blood counts, so it's good to check everything."
+          },
+          {
+            "category": "Other",
+            "title": "Urgent Medical Intervention Required for Critical Anemia",
+            "riskLevel": "Critical",
+            "explanation": "A hemoglobin level of 1 is extremely low and indicative of severe, life-threatening anemia. This level necessitates immediate medical evaluation and likely intervention, which may include blood transfusions, intravenous iron, or other urgent treatments to stabilize your condition and prevent serious complications.",
+            "whyItMatters": "Ignoring such a critically low hemoglobin level can lead to severe organ damage, cardiovascular collapse, and can be fatal. Rapid diagnosis of the cause and appropriate treatment are paramount to preserve health and life.",
+            "simplifiedExplanation": "Your hemoglobin is dangerously low. You need to see a doctor immediately for urgent treatment to get better and prevent serious health problems."
+          }
+        ],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [
+              {
+                "title": "Focus on Iron, B12, and Folate-Rich Foods",
+                "description": "To support red blood cell production, it's vital to consume foods rich in iron (both heme and non-heme), Vitamin B12, and folate. Pair non-heme iron sources with Vitamin C to enhance absorption.",
+                "steps": [
+                  "Include lean red meats, poultry, and fish (heme iron) regularly in your diet.",
+                  "Incorporate plant-based iron sources like lentils, beans, spinach, and fortified cereals.",
+                  "Consume Vitamin C-rich foods (citrus fruits, bell peppers, broccoli) with iron-rich meals.",
+                  "Eat foods high in Vitamin B12 (meat, fish, dairy, fortified plant milks) and folate (leafy greens, legumes, fortified grains)."
+                ]
+              },
+              {
+                "title": "Avoid Iron Absorption Inhibitors with Meals",
+                "description": "Certain substances can interfere with iron absorption. Be mindful of when you consume them, especially around iron-rich meals.",
+                "steps": [
+                  "Limit consumption of tea and coffee with meals, as their tannins can reduce iron absorption.",
+                  "Avoid excessive calcium supplements or dairy products directly with high-iron meals."
+                ]
+              }
+            ],
+            "suggestedMeals": [
+              {
+                "name": "Salmon Rice Bowl",
+                "description": "A nutritious bowl featuring salmon, rich in B12 and iron, served with brown rice and mixed vegetables for balanced nutrients. Salmon is also high in omega-3 fatty acids.",
+                "benefits": "Excellent source of heme iron, Vitamin B12, and healthy fats. Brown rice provides complex carbohydrates for energy.",
+                "searchQuery": "YouTube salmon rice bowl recipe healthy"
+              },
+              {
+                "name": "Spinach and Mushroom Omelet",
+                "description": "A protein-packed omelet with spinach and mushrooms, offering both heme iron from the egg yolk and non-heme iron from the vegetables, plus folate.",
+                "benefits": "Good source of iron, Vitamin B12 (from eggs), and folate. Spinach adds Vitamin C to aid iron absorption.",
+                "searchQuery": "YouTube spinach mushroom omelet recipe healthy"
+              },
+              {
+                "name": "Grilled Chicken Breast with Steamed Broccoli",
+                "description": "Lean grilled chicken breast provides heme iron, while steamed broccoli offers non-heme iron and a significant amount of Vitamin C to boost absorption.",
+                "benefits": "High in quality protein, heme iron, and Vitamin C, which is crucial for maximizing iron absorption from both animal and plant sources.",
+                "searchQuery": "YouTube grilled chicken breast broccoli healthy recipe"
+              },
+              {
+                "name": "Brown Rice Bowl with Soft-Boiled Egg and Spinach",
+                "description": "A balanced meal with brown rice, a soft-boiled egg for B12 and iron, and fresh spinach, which provides iron and folate. Can be enhanced with other vegetables.",
+                "benefits": "Provides complex carbohydrates, Vitamin B12, iron, and folate. Spinach also offers Vitamin C to aid iron uptake.",
+                "searchQuery": "YouTube brown rice bowl soft boiled egg spinach recipe"
+              },
+              {
+                "name": "Mediterranean Chickpea Stew",
+                "description": "A hearty vegetarian stew with chickpeas, tomatoes, and leafy greens (like spinach or kale), offering non-heme iron, folate, and Vitamin C. Very fiber-rich.",
+                "benefits": "Rich in plant-based iron, folate, and Vitamin C. High in fiber for digestive health and sustained energy.",
+                "searchQuery": "YouTube Mediterranean chickpea stew recipe healthy"
+              }
+            ]
+          },
+          "exercise": [
+            {
+              "title": "Gentle Movement with Caution",
+              "description": "Given your critically low hemoglobin, strenuous exercise is not recommended and can be dangerous. Focus on very gentle movements, if tolerated, and only after consulting your medical doctor.",
+              "steps": [
+                "Consult your doctor before attempting any physical activity.",
+                "If cleared, begin with short, slow walks for 5-10 minutes, listening carefully to your body and stopping if you feel lightheaded, breathless, or fatigued."
+              ]
+            }
+          ],
+          "sleep": [
+            {
+              "title": "Prioritize Rest and Quality Sleep",
+              "description": "Adequate rest is crucial for your body to recover and conserve energy, especially when dealing with severe anemia. Quality sleep supports overall cellular repair and well-being.",
+              "steps": [
+                "Aim for 7-9 hours of uninterrupted sleep per night.",
+                "Establish a consistent sleep schedule, going to bed and waking up around the same time each day."
+              ]
+            }
+          ],
+          "lifestyle": [
+            {
+              "title": "Seek Immediate Medical Attention",
+              "description": "A hemoglobin level of 1 is a medical emergency. Do not delay in seeking urgent medical care to identify the cause and receive appropriate treatment.",
+              "steps": [
+                "Contact your healthcare provider or emergency services immediately.",
+                "Follow all medical advice regarding diagnosis, treatment, and follow-up care."
+              ]
+            },
+            {
+              "title": "Manage Stress for Overall Well-being",
+              "description": "While not a direct cause, chronic stress can exacerbate fatigue and hinder the body's healing processes. Implementing stress-reduction techniques can support your recovery.",
+              "steps": [
+                "Practice deep breathing exercises or meditation for a few minutes daily.",
+                "Engage in light, calming activities like reading or gentle stretching, if medically cleared."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1771830223447",
+      "timestamp": "2026-02-23T07:03:43.447Z",
+      "type": "PDF Upload",
+      "extracted_markers": [
+        {
+          "id": "marker_hb_1",
+          "name": "Hemoglobin",
+          "value": 14.5,
+          "unit": "g/dL",
+          "range": {
+            "min": 13,
+            "max": 16.5
+          }
+        },
+        {
+          "id": "marker_rbc_2",
+          "name": "RBC Count",
+          "value": 4.79,
+          "unit": "million/cmm",
+          "range": {
+            "min": 4.5,
+            "max": 5.5
+          }
+        },
+        {
+          "id": "marker_hct_3",
+          "name": "Hematocrit",
+          "value": 43.3,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 49
+          }
+        },
+        {
+          "id": "marker_mcv_4",
+          "name": "MCV",
+          "value": 90.3,
+          "unit": "fL",
+          "range": {
+            "min": 83,
+            "max": 101
+          }
+        },
+        {
+          "id": "marker_mch_5",
+          "name": "MCH",
+          "value": 30.2,
+          "unit": "pg",
+          "range": {
+            "min": 27.1,
+            "max": 32.5
+          }
+        },
+        {
+          "id": "marker_mchc_6",
+          "name": "MCHC",
+          "value": 33.4,
+          "unit": "g/dL",
+          "range": {
+            "min": 32.5,
+            "max": 36.7
+          }
+        },
+        {
+          "id": "marker_rdwcv_7",
+          "name": "RDW CV",
+          "value": 13.6,
+          "unit": "%",
+          "range": {
+            "min": 11.6,
+            "max": 14
+          }
+        },
+        {
+          "id": "marker_wbc_8",
+          "name": "WBC Count",
+          "value": 10570,
+          "unit": "/cmm",
+          "range": {
+            "min": 4000,
+            "max": 10000
+          }
+        },
+        {
+          "id": "marker_neut_9",
+          "name": "Neutrophils",
+          "value": 73,
+          "unit": "%",
+          "range": {
+            "min": 40,
+            "max": 80
+          }
+        },
+        {
+          "id": "marker_lymph_10",
+          "name": "Lymphocytes",
+          "value": 19,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 40
+          }
+        },
+        {
+          "id": "marker_eosin_11",
+          "name": "Eosinophils",
+          "value": 2,
+          "unit": "%",
+          "range": {
+            "min": 1,
+            "max": 6
+          }
+        },
+        {
+          "id": "marker_mono_12",
+          "name": "Monocytes",
+          "value": 6,
+          "unit": "%",
+          "range": {
+            "min": 2,
+            "max": 10
+          }
+        },
+        {
+          "id": "marker_baso_13",
+          "name": "Basophils",
+          "value": 0,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "marker_neut_abs_14",
+          "name": "Neutrophils Absolute Count",
+          "value": 7716,
+          "unit": "/cmm",
+          "range": {
+            "min": 2000,
+            "max": 6700
+          }
+        },
+        {
+          "id": "marker_lymph_abs_15",
+          "name": "Lymphocytes Absolute Count",
+          "value": 2008,
+          "unit": "/cmm",
+          "range": {
+            "min": 1100,
+            "max": 3300
+          }
+        },
+        {
+          "id": "marker_eosin_abs_16",
+          "name": "Eosinophils Absolute Count",
+          "value": 211,
+          "unit": "/cmm",
+          "range": {
+            "min": 0,
+            "max": 400
+          }
+        },
+        {
+          "id": "marker_mono_abs_17",
+          "name": "Monocytes Absolute Count",
+          "value": 634,
+          "unit": "/cmm",
+          "range": {
+            "min": 200,
+            "max": 700
+          }
+        },
+        {
+          "id": "marker_baso_abs_18",
+          "name": "Basophils Absolute Count",
+          "value": 0,
+          "unit": "/cmm",
+          "range": {
+            "min": 0,
+            "max": 100
+          }
+        },
+        {
+          "id": "marker_plat_19",
+          "name": "Platelet Count",
+          "value": 150000,
+          "unit": "/cmm",
+          "range": {
+            "min": 150000,
+            "max": 410000
+          }
+        },
+        {
+          "id": "marker_mpv_20",
+          "name": "MPV",
+          "value": 14,
+          "unit": "fL",
+          "range": {
+            "min": 7.5,
+            "max": 10.3
+          }
+        },
+        {
+          "id": "marker_rbc_morph_21",
+          "name": "RBC Morphology",
+          "value": "Normochromic Normocytic",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "marker_wbc_morph_22",
+          "name": "WBC Morphology",
+          "value": "WBCs Series Shows Normal Morphology",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "marker_plat_morph_23",
+          "name": "Platelets Morphology",
+          "value": "Platelets are adequate with normal morphology.",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "marker_parasites_24",
+          "name": "Malarial Parasites",
+          "value": "not detected",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "marker_esr_25",
+          "name": "ESR",
+          "value": 7,
+          "unit": "mm/1hr",
+          "range": {
+            "min": 0,
+            "max": 14
+          }
+        },
+        {
+          "id": "marker_blood_group_abo_26",
+          "name": "ABO Type",
+          "value": "A",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "marker_blood_group_rh_27",
+          "name": "Rh (D) Type",
+          "value": "Positive",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "marker_cholesterol_28",
+          "name": "Cholesterol",
+          "value": 189,
+          "unit": "mg/dL",
+          "range": {
+            "max": 200,
+            "description": "Desirable: <200, Borderline High: 200-239, High: >240"
+          }
+        },
+        {
+          "id": "marker_triglyceride_29",
+          "name": "Triglyceride",
+          "value": 168,
+          "unit": "mg/dL",
+          "range": {
+            "max": 150,
+            "description": "Normal: <150, Borderline: 150-199, High: 200-499, Very High: >500"
+          }
+        },
+        {
+          "id": "marker_hdl_30",
+          "name": "HDL Cholesterol",
+          "value": 60,
+          "unit": "mg/dL",
+          "range": {
+            "min": 40,
+            "max": 60,
+            "description": "Low: <40.0, High: >60.0"
+          }
+        },
+        {
+          "id": "marker_ldl_31",
+          "name": "Direct LDL",
+          "value": 100.39,
+          "unit": "mg/dL",
+          "range": {
+            "max": 100,
+            "description": "Optimal: <100, Near to above Optimal: 100–129, Borderline High: 130-159, High: 160–189, Very High: >=190"
+          }
+        },
+        {
+          "id": "marker_vldl_32",
+          "name": "VLDL",
+          "value": 33.6,
+          "unit": "mg/dL",
+          "range": {
+            "min": 15,
+            "max": 35
+          }
+        },
+        {
+          "id": "marker_chol_hdl_ratio_33",
+          "name": "CHOL/HDL Ratio",
+          "value": 3.1,
+          "unit": "",
+          "range": {
+            "max": 5
+          }
+        },
+        {
+          "id": "marker_ldl_hdl_ratio_34",
+          "name": "LDL/HDL Ratio",
+          "value": 1.7,
+          "unit": "",
+          "range": {
+            "max": 3.5
+          }
+        },
+        {
+          "id": "marker_fbs_35",
+          "name": "Fasting Blood Sugar",
+          "value": 141,
+          "unit": "mg/dL",
+          "range": {
+            "min": 74,
+            "max": 106
+          }
+        },
+        {
+          "id": "marker_hba1c_36",
+          "name": "HbA1c",
+          "value": 7.1,
+          "unit": "%",
+          "range": {
+            "min": 5.7,
+            "max": 6.4,
+            "description": "For Screening: Diabetes: >6.5%, Pre-Diabetes: 5.7% - 6.4%, Non-Diabetes: < 5.7%. For Diabetic Patient: Poor Control: > 7.0 %, Good Control: 6.0-7.0 %"
+          }
+        },
+        {
+          "id": "marker_mbg_37",
+          "name": "Mean Blood Glucose",
+          "value": 157.07,
+          "unit": "mg/dL",
+          "range": null
+        },
+        {
+          "id": "marker_t3_38",
+          "name": "T3 - Triiodothyronine",
+          "value": 1.01,
+          "unit": "ng/mL",
+          "range": {
+            "min": 0.58,
+            "max": 1.59
+          }
+        },
+        {
+          "id": "marker_t4_39",
+          "name": "T4 - Thyroxine",
+          "value": 7.84,
+          "unit": "mg/mL",
+          "range": {
+            "min": 4.87,
+            "max": 11.72
+          }
+        },
+        {
+          "id": "marker_tsh_40",
+          "name": "TSH - Thyroid Stimulating Hormone",
+          "value": 0.8199,
+          "unit": "microIU/mL",
+          "range": {
+            "min": 0.35,
+            "max": 4.94
+          }
+        },
+        {
+          "id": "marker_microalbumin_41",
+          "name": "Microalbumin (per urine volume)",
+          "value": 10.5,
+          "unit": "mg/L",
+          "range": {
+            "max": 16.7
+          }
+        },
+        {
+          "id": "marker_total_protein_42",
+          "name": "Total Protein",
+          "value": 7,
+          "unit": "g/dL",
+          "range": {
+            "min": 6.3,
+            "max": 8.2
+          }
+        },
+        {
+          "id": "marker_albumin_43",
+          "name": "Albumin",
+          "value": 4.2,
+          "unit": "g/dL",
+          "range": {
+            "min": 3.5,
+            "max": 5
+          }
+        },
+        {
+          "id": "marker_globulin_44",
+          "name": "Globulin",
+          "value": 2.8,
+          "unit": "g/dL",
+          "range": {
+            "min": 2.3,
+            "max": 3.5
+          }
+        },
+        {
+          "id": "marker_ag_ratio_45",
+          "name": "A/G Ratio",
+          "value": 1.5,
+          "unit": "",
+          "range": {
+            "min": 1.3,
+            "max": 1.7
+          }
+        },
+        {
+          "id": "marker_total_bilirubin_46",
+          "name": "Total Bilirubin",
+          "value": 0.7,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0.2,
+            "max": 1.3
+          }
+        },
+        {
+          "id": "marker_conjugated_bilirubin_47",
+          "name": "Conjugated Bilirubin",
+          "value": 0.3,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 0.3
+          }
+        },
+        {
+          "id": "marker_unconjugated_bilirubin_48",
+          "name": "Unconjugated Bilirubin",
+          "value": 0.2,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 1.1
+          }
+        },
+        {
+          "id": "marker_delta_bilirubin_49",
+          "name": "Delta Bilirubin",
+          "value": 0.2,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0,
+            "max": 0.2
+          }
+        },
+        {
+          "id": "marker_iron_50",
+          "name": "Iron",
+          "value": 103,
+          "unit": "micro g/dL",
+          "range": {
+            "min": 49,
+            "max": 181
+          }
+        },
+        {
+          "id": "marker_tibc_51",
+          "name": "Total Iron Binding Capacity (TIBC)",
+          "value": 352,
+          "unit": "",
+          "range": {
+            "min": 261,
+            "max": 462
+          }
+        },
+        {
+          "id": "marker_transferrin_sat_52",
+          "name": "Transferrin Saturation",
+          "value": 29.26,
+          "unit": "%",
+          "range": {
+            "min": 20,
+            "max": 50,
+            "description": "Adult: 20-50"
+          }
+        },
+        {
+          "id": "marker_homocysteine_53",
+          "name": "Homocysteine, Serum",
+          "value": 23.86,
+          "unit": "micromol/L",
+          "range": {
+            "min": 6,
+            "max": 14.8
+          }
+        },
+        {
+          "id": "marker_creatinine_54",
+          "name": "Creatinine, Serum",
+          "value": 0.83,
+          "unit": "mg/dL",
+          "range": {
+            "min": 0.66,
+            "max": 1.25
+          }
+        },
+        {
+          "id": "marker_urea_55",
+          "name": "Urea",
+          "value": 18,
+          "unit": "mg/dL",
+          "range": {
+            "min": 19.3,
+            "max": 43
+          }
+        },
+        {
+          "id": "marker_bun_56",
+          "name": "Blood Urea Nitrogen",
+          "value": 8.41,
+          "unit": "mg/dL",
+          "range": {
+            "min": 9,
+            "max": 20
+          }
+        },
+        {
+          "id": "marker_uric_acid_57",
+          "name": "Uric Acid",
+          "value": 4.9,
+          "unit": "mg/dL",
+          "range": {
+            "min": 3.5,
+            "max": 8.5
+          }
+        },
+        {
+          "id": "marker_calcium_58",
+          "name": "Calcium",
+          "value": 9.1,
+          "unit": "mg/dL",
+          "range": {
+            "min": 8.4,
+            "max": 10.2
+          }
+        },
+        {
+          "id": "marker_sgpt_59",
+          "name": "SGPT",
+          "value": 48,
+          "unit": "U/L",
+          "range": {
+            "min": 0,
+            "max": 50
+          }
+        },
+        {
+          "id": "marker_sgot_60",
+          "name": "SGOT",
+          "value": 27,
+          "unit": "U/L",
+          "range": {
+            "min": 17,
+            "max": 59
+          }
+        },
+        {
+          "id": "marker_sodium_61",
+          "name": "Sodium (Na+)",
+          "value": 143,
+          "unit": "mmol/L",
+          "range": {
+            "min": 136,
+            "max": 145
+          }
+        },
+        {
+          "id": "marker_potassium_62",
+          "name": "Potassium (K+)",
+          "value": 4.9,
+          "unit": "mmol/L",
+          "range": {
+            "min": 3.5,
+            "max": 5.1
+          }
+        },
+        {
+          "id": "marker_chloride_63",
+          "name": "Chloride (Cl-)",
+          "value": 105,
+          "unit": "mmol/L",
+          "range": {
+            "min": 98,
+            "max": 107
+          }
+        },
+        {
+          "id": "marker_vitd_64",
+          "name": "25(OH) Vitamin D",
+          "value": 8.98,
+          "unit": "ng/mL",
+          "range": {
+            "min": 10,
+            "max": 30,
+            "description": "Deficiency: <10, Insufficiency: 10-30, Sufficiency: 30-100, Toxicity: >100"
+          }
+        },
+        {
+          "id": "marker_vitb12_65",
+          "name": "Vitamin B12",
+          "value": 148,
+          "unit": "pg/mL",
+          "range": {
+            "min": 187,
+            "max": 833,
+            "description": "< 148 means 'Less than 148'"
+          }
+        },
+        {
+          "id": "marker_psa_66",
+          "name": "PSA-Prostate Specific Antigen, Total",
+          "value": 0.573,
+          "unit": "ng/mL",
+          "range": {
+            "min": 0,
+            "max": 4
+          }
+        },
+        {
+          "id": "marker_ige_67",
+          "name": "IgE",
+          "value": 492.3,
+          "unit": "IU/mL",
+          "range": {
+            "min": 0,
+            "max": 87
+          }
+        },
+        {
+          "id": "marker_hiv_68",
+          "name": "HIV I & II Ab/Ag with P24 Ag",
+          "value": 0.07,
+          "unit": "S/Co",
+          "range": {
+            "max": 1,
+            "description": "Non Reactive: <1.0, Reactive: >1.0"
+          }
+        },
+        {
+          "id": "marker_hbsag_69",
+          "name": "HBsAg",
+          "value": 0.29,
+          "unit": "S/Co",
+          "range": {
+            "max": 1,
+            "description": "Non Reactive: <1.0, Reactive: >1.0"
+          }
+        },
+        {
+          "id": "marker_hbal_70",
+          "name": "Hb AL",
+          "value": 84.4,
+          "unit": "%",
+          "range": {
+            "min": 96.8,
+            "max": 97.8
+          }
+        },
+        {
+          "id": "marker_hba2_71",
+          "name": "Hb A2",
+          "value": 2.8,
+          "unit": "%",
+          "range": {
+            "min": 2.2,
+            "max": 3.2
+          }
+        },
+        {
+          "id": "marker_p2peak_72",
+          "name": "P2 Peak",
+          "value": 5.5,
+          "unit": "%",
+          "range": {
+            "max": 10,
+            "description": "Above 10% is indicative of glycated hemoglobin or abnormal variant"
+          }
+        },
+        {
+          "id": "marker_p3peak_73",
+          "name": "P3 Peak",
+          "value": 5.2,
+          "unit": "%",
+          "range": {
+            "max": 10,
+            "description": "Above 10% is indicative of denatured hemoglobin or abnormal variant"
+          }
+        },
+        {
+          "id": "marker_foetal_hb_74",
+          "name": "Foetal Hb",
+          "value": 0.3,
+          "unit": "%",
+          "range": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "id": "marker_urine_color_75",
+          "name": "Urine Colour",
+          "value": "Pale Yellow",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "marker_urine_clearity_76",
+          "name": "Urine Clearity",
+          "value": "Clear",
+          "unit": "",
+          "range": null
+        },
+        {
+          "id": "marker_urine_ph_77",
+          "name": "Urine pH",
+          "value": 6,
+          "unit": "",
+          "range": {
+            "min": 4.6,
+            "max": 8
+          }
+        },
+        {
+          "id": "marker_urine_sg_78",
+          "name": "Urine Specific Gravity",
+          "value": 1.03,
+          "unit": "",
+          "range": {
+            "min": 1.005,
+            "max": 1.03
+          }
+        },
+        {
+          "id": "marker_urine_glucose_79",
+          "name": "Urine Glucose",
+          "value": "Present (+)",
+          "unit": "",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_protein_80",
+          "name": "Urine Protein",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_bilirubin_81",
+          "name": "Urine Bilirubin",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_urobilinogen_82",
+          "name": "Urine Urobilinogen",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_ketone_83",
+          "name": "Urine Ketone",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_nitrite_84",
+          "name": "Urine Nitrite",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_pus_cells_85",
+          "name": "Urine Pus Cells",
+          "value": "1-2",
+          "unit": "/hpf",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_red_cells_86",
+          "name": "Urine Red Cells",
+          "value": "Nil",
+          "unit": "/hpf",
+          "range": {
+            "min": 0,
+            "max": 2
+          }
+        },
+        {
+          "id": "marker_urine_epithelial_cells_87",
+          "name": "Urine Epithelial Cells",
+          "value": "1-2",
+          "unit": "/hpf",
+          "range": null
+        },
+        {
+          "id": "marker_urine_casts_88",
+          "name": "Urine Casts",
+          "value": "Absent",
+          "unit": "/hpf",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_crystals_89",
+          "name": "Urine Crystals",
+          "value": "Absent",
+          "unit": "/hpf",
+          "range": {
+            "description": "Absent"
+          }
+        },
+        {
+          "id": "marker_urine_amorphous_90",
+          "name": "Urine Amorphous Material",
+          "value": "Absent",
+          "unit": "",
+          "range": {
+            "description": "Absent"
+          }
+        }
+      ],
+      "analysis": {
+        "summary": "Your results indicate **uncontrolled diabetes** with **high Fasting Blood Sugar** at **141 mg/dL** and **HbA1c** at **7.1%**, alongside significant deficiencies in **Vitamin D** (**8.98 ng/mL**) and **Vitamin B12** (below **148 pg/mL**). You also show **elevated IgE** suggesting allergic tendencies, and increased cardiovascular risk factors from **borderline high triglycerides** and **elevated homocysteine**.",
+        "results": [
+          {
+            "name": "Hemoglobin",
+            "status": "Normal",
+            "analysis": "Your red blood cell oxygen-carrying capacity is within the healthy range.",
+            "value": 14.5,
+            "unit": "g/dL",
+            "range": {
+              "min": 13,
+              "max": 16.5
+            }
+          },
+          {
+            "name": "RBC Count",
+            "status": "Normal",
+            "analysis": "The number of red blood cells, which transport oxygen, is healthy.",
+            "value": 4.79,
+            "unit": "million/cmm",
+            "range": {
+              "min": 4.5,
+              "max": 5.5
+            }
+          },
+          {
+            "name": "Hematocrit",
+            "status": "Normal",
+            "analysis": "The percentage of red blood cells in your blood is normal.",
+            "value": 43.3,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 49
+            }
+          },
+          {
+            "name": "MCV",
+            "status": "Normal",
+            "analysis": "The average size of your red blood cells is within the normal range.",
+            "value": 90.3,
+            "unit": "fL",
+            "range": {
+              "min": 83,
+              "max": 101
+            }
+          },
+          {
+            "name": "MCH",
+            "status": "Normal",
+            "analysis": "The average amount of hemoglobin in your red blood cells is healthy.",
+            "value": 30.2,
+            "unit": "pg",
+            "range": {
+              "min": 27.1,
+              "max": 32.5
+            }
+          },
+          {
+            "name": "MCHC",
+            "status": "Normal",
+            "analysis": "The average concentration of hemoglobin inside your red blood cells is normal.",
+            "value": 33.4,
+            "unit": "g/dL",
+            "range": {
+              "min": 32.5,
+              "max": 36.7
+            }
+          },
+          {
+            "name": "RDW CV",
+            "status": "Normal",
+            "analysis": "The variation in the size of your red blood cells is normal, indicating no significant issues with red cell production.",
+            "value": 13.6,
+            "unit": "%",
+            "range": {
+              "min": 11.6,
+              "max": 14
+            }
+          },
+          {
+            "name": "WBC Count",
+            "status": "High",
+            "analysis": "Your total white blood cell count is slightly elevated, which can indicate your body is fighting an infection, inflammation, or experiencing stress.",
+            "value": 10570,
+            "unit": "/cmm",
+            "range": {
+              "min": 4000,
+              "max": 10000
+            }
+          },
+          {
+            "name": "Neutrophils",
+            "status": "Normal",
+            "analysis": "The percentage of neutrophils, a type of white blood cell, is within the expected range.",
+            "value": 73,
+            "unit": "%",
+            "range": {
+              "min": 40,
+              "max": 80
+            }
+          },
+          {
+            "name": "Lymphocytes",
+            "status": "Low",
+            "analysis": "The percentage of lymphocytes is slightly low, though the absolute count is normal. This may be related to the higher proportion of neutrophils or other factors, and usually not clinically significant in isolation.",
+            "value": 19,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 40
+            }
+          },
+          {
+            "name": "Eosinophils",
+            "status": "Normal",
+            "analysis": "The percentage of eosinophils, often associated with allergies or parasitic infections, is normal.",
+            "value": 2,
+            "unit": "%",
+            "range": {
+              "min": 1,
+              "max": 6
+            }
+          },
+          {
+            "name": "Monocytes",
+            "status": "Normal",
+            "analysis": "The percentage of monocytes, involved in fighting infections and inflammation, is normal.",
+            "value": 6,
+            "unit": "%",
+            "range": {
+              "min": 2,
+              "max": 10
+            }
+          },
+          {
+            "name": "Basophils",
+            "status": "Normal",
+            "analysis": "The percentage of basophils, involved in allergic reactions, is normal.",
+            "value": 0,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Neutrophils Absolute Count",
+            "status": "High",
+            "analysis": "The absolute number of neutrophils is elevated, consistent with the overall high white blood cell count, suggesting an ongoing immune response.",
+            "value": 7716,
+            "unit": "/cmm",
+            "range": {
+              "min": 2000,
+              "max": 6700
+            }
+          },
+          {
+            "name": "Lymphocytes Absolute Count",
+            "status": "Normal",
+            "analysis": "The absolute number of lymphocytes, key immune cells, is within the normal range.",
+            "value": 2008,
+            "unit": "/cmm",
+            "range": {
+              "min": 1100,
+              "max": 3300
+            }
+          },
+          {
+            "name": "Eosinophils Absolute Count",
+            "status": "Normal",
+            "analysis": "The absolute count of eosinophils is normal.",
+            "value": 211,
+            "unit": "/cmm",
+            "range": {
+              "min": 0,
+              "max": 400
+            }
+          },
+          {
+            "name": "Monocytes Absolute Count",
+            "status": "Normal",
+            "analysis": "The absolute count of monocytes is normal.",
+            "value": 634,
+            "unit": "/cmm",
+            "range": {
+              "min": 200,
+              "max": 700
+            }
+          },
+          {
+            "name": "Basophils Absolute Count",
+            "status": "Normal",
+            "analysis": "The absolute count of basophils is normal.",
+            "value": 0,
+            "unit": "/cmm",
+            "range": {
+              "min": 0,
+              "max": 100
+            }
+          },
+          {
+            "name": "Platelet Count",
+            "status": "Normal",
+            "analysis": "Your platelet count, important for blood clotting, is at the lower end of the normal range, but still healthy.",
+            "value": 150000,
+            "unit": "/cmm",
+            "range": {
+              "min": 150000,
+              "max": 410000
+            }
+          },
+          {
+            "name": "MPV",
+            "status": "High",
+            "analysis": "Your Mean Platelet Volume (MPV) is elevated, suggesting that your platelets are larger than average. This can indicate increased platelet production or destruction, or may be a normal variation.",
+            "value": 14,
+            "unit": "fL",
+            "range": {
+              "min": 7.5,
+              "max": 10.3
+            }
+          },
+          {
+            "name": "RBC Morphology",
+            "status": "Normal",
+            "analysis": "Your red blood cells appear normal in size and color.",
+            "value": "Normochromic Normocytic",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "WBC Morphology",
+            "status": "Normal",
+            "analysis": "Your white blood cells show normal morphology.",
+            "value": "WBCs Series Shows Normal Morphology",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Platelets Morphology",
+            "status": "Normal",
+            "analysis": "Your platelets are adequate and appear normal.",
+            "value": "Platelets are adequate with normal morphology.",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Malarial Parasites",
+            "status": "Normal",
+            "analysis": "No malarial parasites were detected in your blood smear.",
+            "value": "not detected",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "ESR",
+            "status": "Normal",
+            "analysis": "Your erythrocyte sedimentation rate, a general marker of inflammation, is normal.",
+            "value": 7,
+            "unit": "mm/1hr",
+            "range": {
+              "min": 0,
+              "max": 14
+            }
+          },
+          {
+            "name": "ABO Type",
+            "status": "Normal",
+            "analysis": "Your blood type is A.",
+            "value": "A",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Rh (D) Type",
+            "status": "Normal",
+            "analysis": "Your Rh factor is positive.",
+            "value": "Positive",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Cholesterol",
+            "status": "Normal",
+            "analysis": "Your total cholesterol level is desirable, indicating a lower risk for heart disease.",
+            "value": 189,
+            "unit": "mg/dL",
+            "range": {
+              "max": 200,
+              "description": "Desirable: <200, Borderline High: 200-239, High: >240"
+            }
+          },
+          {
+            "name": "Triglyceride",
+            "status": "High",
+            "analysis": "Your triglyceride level is borderline high, which can increase your risk for heart disease.",
+            "value": 168,
+            "unit": "mg/dL",
+            "range": {
+              "max": 150,
+              "description": "Normal: <150, Borderline: 150-199, High: 200-499, Very High: >500"
+            }
+          },
+          {
+            "name": "HDL Cholesterol",
+            "status": "Normal",
+            "analysis": "Your 'good' cholesterol level is at the high end of normal, which is protective for heart health.",
+            "value": 60,
+            "unit": "mg/dL",
+            "range": {
+              "min": 40,
+              "max": 60,
+              "description": "Low: <40.0, High: >60.0"
+            }
+          },
+          {
+            "name": "Direct LDL",
+            "status": "High",
+            "analysis": "Your 'bad' cholesterol level is near to above optimal, indicating a slight elevation that can contribute to plaque buildup in arteries.",
+            "value": 100.39,
+            "unit": "mg/dL",
+            "range": {
+              "max": 100,
+              "description": "Optimal: <100, Near to above Optimal: 100–129, Borderline High: 130-159, High: 160–189, Very High: >=190"
+            }
+          },
+          {
+            "name": "VLDL",
+            "status": "Normal",
+            "analysis": "Your VLDL cholesterol, which carries triglycerides, is within the normal range.",
+            "value": 33.6,
+            "unit": "mg/dL",
+            "range": {
+              "min": 15,
+              "max": 35
+            }
+          },
+          {
+            "name": "CHOL/HDL Ratio",
+            "status": "Normal",
+            "analysis": "This ratio, an indicator of cardiovascular risk, is within the healthy range.",
+            "value": 3.1,
+            "unit": "",
+            "range": {
+              "max": 5
+            }
+          },
+          {
+            "name": "LDL/HDL Ratio",
+            "status": "Normal",
+            "analysis": "This ratio, another indicator of cardiovascular risk, is within the healthy range.",
+            "value": 1.7,
+            "unit": "",
+            "range": {
+              "max": 3.5
+            }
+          },
+          {
+            "name": "Fasting Blood Sugar",
+            "status": "High",
+            "analysis": "Your fasting blood sugar is significantly elevated, indicating diabetes.",
+            "value": 141,
+            "unit": "mg/dL",
+            "range": {
+              "min": 74,
+              "max": 106
+            }
+          },
+          {
+            "name": "HbA1c",
+            "status": "High",
+            "analysis": "Your HbA1c is high, falling into the 'poor control' category for diabetes, reflecting an average high blood sugar level over the past 2-3 months.",
+            "value": 7.1,
+            "unit": "%",
+            "range": {
+              "min": 5.7,
+              "max": 6.4,
+              "description": "For Screening: Diabetes: >6.5%, Pre-Diabetes: 5.7% - 6.4%, Non-Diabetes: < 5.7%. For Diabetic Patient: Poor Control: > 7.0 %, Good Control: 6.0-7.0 %"
+            }
+          },
+          {
+            "name": "Mean Blood Glucose",
+            "status": "High",
+            "analysis": "Your calculated average blood glucose level is elevated, consistent with your HbA1c result.",
+            "value": 157.07,
+            "unit": "mg/dL",
+            "range": null
+          },
+          {
+            "name": "T3 - Triiodothyronine",
+            "status": "Normal",
+            "analysis": "Your T3 hormone levels are normal, indicating healthy thyroid function.",
+            "value": 1.01,
+            "unit": "ng/mL",
+            "range": {
+              "min": 0.58,
+              "max": 1.59
+            }
+          },
+          {
+            "name": "T4 - Thyroxine",
+            "status": "Normal",
+            "analysis": "Your T4 hormone levels are normal, indicating healthy thyroid function.",
+            "value": 7.84,
+            "unit": "mg/mL",
+            "range": {
+              "min": 4.87,
+              "max": 11.72
+            }
+          },
+          {
+            "name": "TSH - Thyroid Stimulating Hormone",
+            "status": "Normal",
+            "analysis": "Your TSH level is normal, indicating that your thyroid gland is functioning correctly.",
+            "value": 0.8199,
+            "unit": "microIU/mL",
+            "range": {
+              "min": 0.35,
+              "max": 4.94
+            }
+          },
+          {
+            "name": "Microalbumin (per urine volume)",
+            "status": "Normal",
+            "analysis": "The level of albumin in your urine is normal, suggesting no signs of early kidney damage.",
+            "value": 10.5,
+            "unit": "mg/L",
+            "range": {
+              "max": 16.7
+            }
+          },
+          {
+            "name": "Total Protein",
+            "status": "Normal",
+            "analysis": "Your total protein levels in the blood are healthy.",
+            "value": 7,
+            "unit": "g/dL",
+            "range": {
+              "min": 6.3,
+              "max": 8.2
+            }
+          },
+          {
+            "name": "Albumin",
+            "status": "Normal",
+            "analysis": "Your albumin levels, crucial for various bodily functions, are normal.",
+            "value": 4.2,
+            "unit": "g/dL",
+            "range": {
+              "min": 3.5,
+              "max": 5
+            }
+          },
+          {
+            "name": "Globulin",
+            "status": "Normal",
+            "analysis": "Your globulin levels are within the normal range.",
+            "value": 2.8,
+            "unit": "g/dL",
+            "range": {
+              "min": 2.3,
+              "max": 3.5
+            }
+          },
+          {
+            "name": "A/G Ratio",
+            "status": "Normal",
+            "analysis": "Your albumin to globulin ratio is normal.",
+            "value": 1.5,
+            "unit": "",
+            "range": {
+              "min": 1.3,
+              "max": 1.7
+            }
+          },
+          {
+            "name": "Total Bilirubin",
+            "status": "Normal",
+            "analysis": "Your total bilirubin, a waste product from red blood cell breakdown, is within the normal range.",
+            "value": 0.7,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0.2,
+              "max": 1.3
+            }
+          },
+          {
+            "name": "Conjugated Bilirubin",
+            "status": "High",
+            "analysis": "Your conjugated bilirubin is at the upper limit of normal. While still considered normal, this warrants observation, especially in conjunction with Delta Bilirubin.",
+            "value": 0.3,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 0.3
+            }
+          },
+          {
+            "name": "Unconjugated Bilirubin",
+            "status": "Normal",
+            "analysis": "Your unconjugated bilirubin level is normal.",
+            "value": 0.2,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 1.1
+            }
+          },
+          {
+            "name": "Delta Bilirubin",
+            "status": "High",
+            "analysis": "Your delta bilirubin is at the upper limit of normal. This can sometimes indicate longer-term exposure to conjugated bilirubin, and should be monitored with liver function.",
+            "value": 0.2,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0,
+              "max": 0.2
+            }
+          },
+          {
+            "name": "Iron",
+            "status": "Normal",
+            "analysis": "Your iron levels are healthy.",
+            "value": 103,
+            "unit": "micro g/dL",
+            "range": {
+              "min": 49,
+              "max": 181
+            }
+          },
+          {
+            "name": "Total Iron Binding Capacity (TIBC)",
+            "status": "Normal",
+            "analysis": "Your body's capacity to bind iron is normal.",
+            "value": 352,
+            "unit": "",
+            "range": {
+              "min": 261,
+              "max": 462
+            }
+          },
+          {
+            "name": "Transferrin Saturation",
+            "status": "Normal",
+            "analysis": "The percentage of iron-binding proteins saturated with iron is normal.",
+            "value": 29.26,
+            "unit": "%",
+            "range": {
+              "min": 20,
+              "max": 50,
+              "description": "Adult: 20-50"
+            }
+          },
+          {
+            "name": "Homocysteine, Serum",
+            "status": "High",
+            "analysis": "Your homocysteine level is elevated, which is an independent risk factor for cardiovascular disease and may indicate deficiencies in B vitamins (B12, folate).",
+            "value": 23.86,
+            "unit": "micromol/L",
+            "range": {
+              "min": 6,
+              "max": 14.8
+            }
+          },
+          {
+            "name": "Creatinine, Serum",
+            "status": "Normal",
+            "analysis": "Your creatinine level is normal, indicating healthy kidney function.",
+            "value": 0.83,
+            "unit": "mg/dL",
+            "range": {
+              "min": 0.66,
+              "max": 1.25
+            }
+          },
+          {
+            "name": "Urea",
+            "status": "Low",
+            "analysis": "Your urea level is slightly low. This is usually not concerning if other kidney and liver functions are normal, but can sometimes be seen with low protein intake or overhydration.",
+            "value": 18,
+            "unit": "mg/dL",
+            "range": {
+              "min": 19.3,
+              "max": 43
+            }
+          },
+          {
+            "name": "Blood Urea Nitrogen (BUN)",
+            "status": "Low",
+            "analysis": "Your BUN level is slightly low, correlating with your urea result and having similar potential implications.",
+            "value": 8.41,
+            "unit": "mg/dL",
+            "range": {
+              "min": 9,
+              "max": 20
+            }
+          },
+          {
+            "name": "Uric Acid",
+            "status": "Normal",
+            "analysis": "Your uric acid level is normal.",
+            "value": 4.9,
+            "unit": "mg/dL",
+            "range": {
+              "min": 3.5,
+              "max": 8.5
+            }
+          },
+          {
+            "name": "Calcium",
+            "status": "Normal",
+            "analysis": "Your blood calcium level is healthy.",
+            "value": 9.1,
+            "unit": "mg/dL",
+            "range": {
+              "min": 8.4,
+              "max": 10.2
+            }
+          },
+          {
+            "name": "SGPT",
+            "status": "Normal",
+            "analysis": "Your SGPT (ALT) level, an indicator of liver health, is normal.",
+            "value": 48,
+            "unit": "U/L",
+            "range": {
+              "min": 0,
+              "max": 50
+            }
+          },
+          {
+            "name": "SGOT",
+            "status": "Normal",
+            "analysis": "Your SGOT (AST) level, another indicator of liver health, is normal.",
+            "value": 27,
+            "unit": "U/L",
+            "range": {
+              "min": 17,
+              "max": 59
+            }
+          },
+          {
+            "name": "Sodium (Na+)",
+            "status": "Normal",
+            "analysis": "Your sodium level, important for fluid balance, is normal.",
+            "value": 143,
+            "unit": "mmol/L",
+            "range": {
+              "min": 136,
+              "max": 145
+            }
+          },
+          {
+            "name": "Potassium (K+)",
+            "status": "Normal",
+            "analysis": "Your potassium level, important for muscle and nerve function, is normal.",
+            "value": 4.9,
+            "unit": "mmol/L",
+            "range": {
+              "min": 3.5,
+              "max": 5.1
+            }
+          },
+          {
+            "name": "Chloride (Cl-)",
+            "status": "Normal",
+            "analysis": "Your chloride level, important for fluid and electrolyte balance, is normal.",
+            "value": 105,
+            "unit": "mmol/L",
+            "range": {
+              "min": 98,
+              "max": 107
+            }
+          },
+          {
+            "name": "25(OH) Vitamin D",
+            "status": "Critical",
+            "analysis": "Your Vitamin D level is critically deficient, which can affect bone health, immune function, and overall well-being. This requires immediate attention.",
+            "value": 8.98,
+            "unit": "ng/mL",
+            "range": {
+              "min": 10,
+              "max": 30,
+              "description": "Deficiency: <10, Insufficiency: 10-30, Sufficiency: 30-100, Toxicity: >100"
+            }
+          },
+          {
+            "name": "Vitamin B12",
+            "status": "Critical",
+            "analysis": "Your Vitamin B12 level is critically low. This deficiency can lead to anemia, neurological issues, and contribute to elevated homocysteine.",
+            "value": 148,
+            "unit": "pg/mL",
+            "range": {
+              "min": 187,
+              "max": 833,
+              "description": "< 148 means 'Less than 148'"
+            }
+          },
+          {
+            "name": "PSA-Prostate Specific Antigen, Total",
+            "status": "Normal",
+            "analysis": "Your PSA level is normal, suggesting no current concerns for prostate health.",
+            "value": 0.573,
+            "unit": "ng/mL",
+            "range": {
+              "min": 0,
+              "max": 4
+            }
+          },
+          {
+            "name": "IgE",
+            "status": "High",
+            "analysis": "Your IgE level is significantly elevated, strongly suggesting allergic reactions or possibly a parasitic infection.",
+            "value": 492.3,
+            "unit": "IU/mL",
+            "range": {
+              "min": 0,
+              "max": 87
+            }
+          },
+          {
+            "name": "HIV I & II Ab/Ag with P24 Ag",
+            "status": "Normal",
+            "analysis": "The test for HIV I & II antibodies and p24 antigen is non-reactive, indicating no detectable HIV infection at the time of testing.",
+            "value": 0.07,
+            "unit": "S/Co",
+            "range": {
+              "max": 1,
+              "description": "Non Reactive: <1.0, Reactive: >1.0"
+            }
+          },
+          {
+            "name": "HBsAg",
+            "status": "Normal",
+            "analysis": "The test for Hepatitis B surface antigen is non-reactive, indicating no active Hepatitis B infection.",
+            "value": 0.29,
+            "unit": "S/Co",
+            "range": {
+              "max": 1,
+              "description": "Non Reactive: <1.0, Reactive: >1.0"
+            }
+          },
+          {
+            "name": "Hb AL",
+            "status": "Low",
+            "analysis": "Your Hb AL (likely HbA0, the main adult hemoglobin fraction) is lower than the reference range. This often reflects that other hemoglobin fractions (like HbA1c or minor variants) are taking up a higher proportion of total hemoglobin. This is consistent with your high HbA1c.",
+            "value": 84.4,
+            "unit": "%",
+            "range": {
+              "min": 96.8,
+              "max": 97.8
+            }
+          },
+          {
+            "name": "Hb A2",
+            "status": "Normal",
+            "analysis": "Your HbA2 level is normal, and the electrophoresis interpretation states no typical beta thalassemia trait.",
+            "value": 2.8,
+            "unit": "%",
+            "range": {
+              "min": 2.2,
+              "max": 3.2
+            }
+          },
+          {
+            "name": "P2 Peak",
+            "status": "Normal",
+            "analysis": "Your P2 Peak is within normal limits, not suggesting significant glycated hemoglobin or abnormal variants beyond what's indicated by HbA1c.",
+            "value": 5.5,
+            "unit": "%",
+            "range": {
+              "max": 10,
+              "description": "Above 10% is indicative of glycated hemoglobin or abnormal variant"
+            }
+          },
+          {
+            "name": "P3 Peak",
+            "status": "Normal",
+            "analysis": "Your P3 Peak is within normal limits, not suggesting significant denatured hemoglobin forms or abnormal variants.",
+            "value": 5.2,
+            "unit": "%",
+            "range": {
+              "max": 10,
+              "description": "Above 10% is indicative of denatured hemoglobin or abnormal variant"
+            }
+          },
+          {
+            "name": "Foetal Hb",
+            "status": "Normal",
+            "analysis": "Your foetal hemoglobin (HbF) levels are normal.",
+            "value": 0.3,
+            "unit": "%",
+            "range": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          {
+            "name": "Urine Colour",
+            "status": "Normal",
+            "analysis": "Your urine color is healthy.",
+            "value": "Pale Yellow",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Urine Clearity",
+            "status": "Normal",
+            "analysis": "Your urine is clear, which is normal.",
+            "value": "Clear",
+            "unit": "",
+            "range": null
+          },
+          {
+            "name": "Urine pH",
+            "status": "Normal",
+            "analysis": "Your urine pH is within the normal range.",
+            "value": 6,
+            "unit": "",
+            "range": {
+              "min": 4.6,
+              "max": 8
+            }
+          },
+          {
+            "name": "Urine Specific Gravity",
+            "status": "Normal",
+            "analysis": "Your urine specific gravity is at the upper limit of normal, suggesting adequate concentration of solutes, possibly indicating slight dehydration or normal variations.",
+            "value": 1.03,
+            "unit": "",
+            "range": {
+              "min": 1.005,
+              "max": 1.03
+            }
+          },
+          {
+            "name": "Urine Glucose",
+            "status": "High",
+            "analysis": "Glucose is present in your urine, which is abnormal and indicates very high blood sugar levels exceeding the kidney's reabsorption capacity. This is common in uncontrolled diabetes.",
+            "value": "Present (+)",
+            "unit": "",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Protein",
+            "status": "Normal",
+            "analysis": "No protein was detected in your urine, which is a good sign for kidney health.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Bilirubin",
+            "status": "Normal",
+            "analysis": "No bilirubin was detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Urobilinogen",
+            "status": "Normal",
+            "analysis": "No urobilinogen was detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Ketone",
+            "status": "Normal",
+            "analysis": "No ketones were detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Nitrite",
+            "status": "Normal",
+            "analysis": "No nitrites were detected in your urine, which often suggests no bacterial infection.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Pus Cells",
+            "status": "High",
+            "analysis": "A small number of pus cells were detected in your urine (1-2 /hpf), which may suggest a minor urinary tract inflammation or infection.",
+            "value": "1-2",
+            "unit": "/hpf",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Red Cells",
+            "status": "Normal",
+            "analysis": "No red blood cells were detected in your urine, which is normal.",
+            "value": "Nil",
+            "unit": "/hpf",
+            "range": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          {
+            "name": "Urine Epithelial Cells",
+            "status": "Normal",
+            "analysis": "A normal number of epithelial cells were detected in your urine.",
+            "value": "1-2",
+            "unit": "/hpf",
+            "range": null
+          },
+          {
+            "name": "Urine Casts",
+            "status": "Normal",
+            "analysis": "No casts were detected in your urine, indicating healthy kidney filtration.",
+            "value": "Absent",
+            "unit": "/hpf",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Crystals",
+            "status": "Normal",
+            "analysis": "No crystals were detected in your urine.",
+            "value": "Absent",
+            "unit": "/hpf",
+            "range": {
+              "description": "Absent"
+            }
+          },
+          {
+            "name": "Urine Amorphous Material",
+            "status": "Normal",
+            "analysis": "No amorphous material was detected in your urine.",
+            "value": "Absent",
+            "unit": "",
+            "range": {
+              "description": "Absent"
+            }
+          }
+        ],
+        "detailedInsights": [],
+        "dietLifestyle": {
+          "diet": {
+            "recommendations": [],
+            "suggestedMeals": []
+          },
+          "exercise": [],
+          "sleep": [],
+          "lifestyle": []
+        }
+      }
+    },
+    {
       "id": "1771388037003",
       "timestamp": "2026-02-18T04:13:57.003Z",
       "type": "PDF Upload",
