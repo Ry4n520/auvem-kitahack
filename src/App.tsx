@@ -13,7 +13,7 @@ import { mainnet, polygon, optimism, arbitrum, base } from 'wagmi/chains';
 import { QueryClientProvider, QueryClient } from "@tanstack/react-query";
 
 const config = getDefaultConfig({
-  appName: 'VitaSense',
+  appName: 'Auvem-KitaHack',
   projectId: 'faa4ae1143c6b90b304ed7824e8bc848',
   chains: [mainnet, polygon, optimism, arbitrum, base],
   ssr: false,
