@@ -1,18 +1,19 @@
 import { NavLink } from 'react-router-dom';
 import { useState } from 'react';
-
+import { useAccount } from 'wagmi';
 const navItems = [
-  { path: '/', label: 'Home', icon: '/images/house.png' },
+  { path: '/', label: 'Home', icon: '/images/house.png', requiresAuth: false },
   // point upload to the client analyzer (served at http://localhost)
-  { path: 'http://localhost', label: 'Upload Report', icon: 'images/cloud.png ' },
-  { path: '/insights', label: 'Health Insights', icon: 'images/cardiogram.png' },
-  { path: '/diet', label: 'Diet & Lifestyle', icon: 'images/vegetables.png' },
-  { path: '/vault', label: 'Reports Vault', icon: 'images/safe.png' },
-  { path: '/tracking', label: 'Tracking', icon: 'images/bar-graph.png' },
+  { path: 'http://localhost:5177', label: 'Upload Report', icon: 'images/cloud.png ', requiresAuth: true },
+  { path: '/insights', label: 'Health Insights', icon: 'images/cardiogram.png', requiresAuth: true },
+  { path: '/diet', label: 'Diet & Lifestyle', icon: 'images/vegetables.png', requiresAuth: true },
+  { path: '/vault', label: 'Reports Vault', icon: 'images/safe.png', requiresAuth: true },
+  { path: '/tracking', label: 'Tracking', icon: 'images/bar-graph.png', requiresAuth: true },
 ];
 
 export function Sidebar() {
   const [isCollapsed, setIsCollapsed] = useState(false);
+  const { isConnected } = useAccount();
 
   return (
     <aside
@@ -22,9 +23,7 @@ export function Sidebar() {
     >
       <div className={`flex h-40 items-center gap-2 border-b border-gray-200 px-4 ${isCollapsed ? 'justify-center' : ''}`}>
         {!isCollapsed && (
-
-        <img src="./images/logo.png" alt="VitaSense Logo" className='w-35 h-35'/>
-
+          <img src="./images/logo.png" alt="VitaSense Logo" className='w-35 h-35' />
         )}
         <button
           onClick={() => setIsCollapsed(!isCollapsed)}
@@ -41,15 +40,44 @@ export function Sidebar() {
       <nav className="flex-1 space-y-0.5 p-4 overflow-auto">
         {navItems.map((item) => {
           const isExternal = item.path.startsWith('http');
+          const isDisabled = item.requiresAuth && !isConnected; // <-- 4. Check if we need to lock it
+
           const baseClass =
             'flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2';
 
           const content = (
             <>
-              <img src={item.icon} alt={item.label} className="w-5 h-5 object-contain shrink-0" />
-              {!isCollapsed && <span className="truncate">{item.label}</span>}
+              {/* 5. Add visual lock indicators */}
+              <div className="relative flex-shrink-0">
+                <img
+                  src={item.icon}
+                  alt={item.label}
+                  className={`w-5 h-5 object-contain ${isDisabled ? 'opacity-40 grayscale' : ''}`}
+                />
+                {isDisabled && (
+                  <span className="absolute -top-1 -right-2 text-[10px]">🔒</span>
+                )}
+              </div>
+              {!isCollapsed && (
+                <span className={`truncate ${isDisabled ? 'text-gray-400' : ''}`}>
+                  {item.label}
+                </span>
+              )}
             </>
           );
+
+          // 6. Return a non-clickable div if it's locked
+          if (isDisabled) {
+            return (
+              <div
+                key={item.path}
+                className={`${baseClass} cursor-not-allowed opacity-70 ${isCollapsed ? 'justify-center px-0' : ''}`}
+                title="Connect wallet to access"
+              >
+                {content}
+              </div>
+            );
+          }
 
           if (isExternal) {
             // Render a regular anchor for the client analyzer so it opens the client app
