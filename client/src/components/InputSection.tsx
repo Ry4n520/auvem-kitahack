@@ -4,11 +4,12 @@ import { REFERENCE_RANGES } from '../data/markers';
 import { Card, CardContent } from './ui/card';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
-import { UploadCloud, Plus } from 'lucide-react';
+import { UploadCloud, Plus, Loader2 } from 'lucide-react';
 import { cn } from '../lib/utils';
-
 import { uploadBloodReport } from '../services/api';
 import type { UploadResponse } from '../services/api';
+
+const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5MB — matches server Multer limit
 
 interface InputSectionProps {
     onAddMarker: (marker: BloodMarker) => void;
@@ -27,7 +28,6 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
     const handleAdd = () => {
         if (!name || !value) return;
 
-        // Try to find default range if known name, else use generic
         const defaultRange = REFERENCE_RANGES[name] || { min: 0, max: 100, unit: unit || 'units' };
 
         const newMarker: BloodMarker = {
@@ -35,7 +35,7 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
             name,
             value: parseFloat(value),
             unit: unit || defaultRange.unit,
-            range: { min: defaultRange.min, max: defaultRange.max }
+            range: { min: defaultRange.min, max: defaultRange.max },
         };
 
         onAddMarker(newMarker);
@@ -49,19 +49,17 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
     const handleFileSelect = async (e: React.ChangeEvent<HTMLInputElement>) => {
         if (e.target.files && e.target.files[0]) {
             const file = e.target.files[0];
-            
+
             // Validate file type
-            const validTypes = ['application/pdf', 'image/png', 'image/jpeg', 'image/jpg'];
-            if (!validTypes.includes(file.type)) {
-                alert('Invalid file type. Please upload a PDF or image file (PNG/JPG).');
+            if (file.type !== 'application/pdf') {
+                alert('Invalid file type. Please upload a PDF file.');
                 if (fileInputRef.current) fileInputRef.current.value = '';
                 return;
             }
 
-            // Validate file size (max 100MB)
-            const maxSize = 100 * 1024 * 1024; // 100MB
-            if (file.size > maxSize) {
-                alert('File is too large. Please upload a file smaller than 10MB.');
+            // Validate file size (must match server limit)
+            if (file.size > MAX_FILE_SIZE) {
+                alert('File is too large. Please upload a file smaller than 5MB.');
                 if (fileInputRef.current) fileInputRef.current.value = '';
                 return;
             }
@@ -69,20 +67,18 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
             setUploading(true);
             try {
                 const result = await uploadBloodReport(file);
-                
-                // Validate result before using it
+
                 if (!result || !result.extracted_markers || !result.analysis) {
                     throw new Error('Invalid response from server');
                 }
-                
+
                 onAnalyzeComplete(result);
             } catch (err: any) {
-                console.error("Upload error", err);
+                console.error('Upload error', err);
                 const errorMessage = err?.message || 'Failed to upload/analyze file. Please try again.';
                 alert(errorMessage);
             } finally {
                 setUploading(false);
-                // Reset input
                 if (fileInputRef.current) fileInputRef.current.value = '';
             }
         }
@@ -156,7 +152,7 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
                                 type="file"
                                 ref={fileInputRef}
                                 className="hidden"
-                                accept=".pdf,image/png,image/jpeg,image/jpg"
+                                accept=".pdf"
                                 onChange={handleFileSelect}
                             />
                             <div className="bg-blue-50 p-4 rounded-full mb-4">
@@ -170,7 +166,7 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
                             ) : (
                                 <div>
                                     <p className="font-medium text-slate-900">Click to Upload Blood Report</p>
-                                    <p className="text-sm text-slate-500 mt-1">Supports PDF & Images (PNG/JPG)</p>
+                                    <p className="text-sm text-slate-500 mt-1">Supports PDF files (max 5MB)</p>
                                 </div>
                             )}
                         </div>
@@ -180,23 +176,3 @@ export const InputSection: React.FC<InputSectionProps> = ({ onAddMarker, onAnaly
         </Card>
     );
 };
-
-function Loader2(props: any) {
-    return (
-        <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            className={cn("animate-spin", props.className)}
-            {...props}
-        >
-            <path d="M21 12a9 9 0 1 1-6.219-8.56" />
-        </svg>
-    )
-}
